@@ -1,147 +1,146 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-11-28T04:59:26+00:00*
+*Last Updated: 2026-11-28T10:12:18+00:00*
 
 ---
 
-### 2026-11-28T04:59:26+00:00
-DRT Issuing Recovery Certificate Can Execute It Against Property Outside Its Jurisdiction : Supreme Court
-https://www.livelaw.in/supreme-court/drt-issuing-recovery-certificate-can-execute-it-against-property-outside-its-jurisdiction-supreme-court-560352
+### 2026-11-28T10:12:18+00:00
+Pendency Of Civil Suit Cannot Be Basis For Quashing Criminal Proceedings If Prima Facie Cognizable Offence Is Made Out: J&K&L High Court
+https://www.livelaw.in/high-court/jammu-kashmir/pendency-of-civil-suit-cannot-be-a-basis-for-quashing-criminal-proceedings-if-prima-facie-cognizable-offence-is-made-out-jk-high-court-560392
 
-[Read on Telegram](https://t.me/livelawindia/125572)
-
----
-### 2026-11-28T05:00:26+00:00
-2026 LiveLaw (SC) 1218 | ASST. GENERAL MANAGER, STATE BANK OF INDIA VERSUS S. LOGANATHAN & ORS.
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1218-asst-general-manager-state-bank-of-india-versus-s-loganathan-ors-560353
-
-[Read on Telegram](https://t.me/livelawindia/125573)
+[Read on Telegram](https://t.me/livelawindia/125604)
 
 ---
-### 2026-11-28T05:00:46+00:00
-Knowingly Selling Contaminated Food Can Constitute Cheating Even If No Actual Harm Is Caused To Consumers: Rajasthan High Court
-https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-food-adulteration-attract-cheating-charges-560354
+### 2026-11-28T10:13:18+00:00
+Chhattisgarh High Court Upholds Cancellation Of Departmental Exam For State Tax Inspectors, Says Curable Irregularities Cannot Set Aside Decision
+https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-hc-upholds-cancellation-departmental-exam-state-tax-inspectors-560384
 
-[Read on Telegram](https://t.me/livelawindia/125574)
-
----
-### 2026-11-28T05:07:36+00:00
-Rajasthan High Court Stays Consumer Case Against Salman Khan Over Allegedly Misleading Pan Masala Ad
-https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-stays-consumer-case-salman-khan-rajshree-pan-masala-ad-560355
-
-[Read on Telegram](https://t.me/livelawindia/125575)
+[Read on Telegram](https://t.me/livelawindia/125605)
 
 ---
-### 2026-11-28T05:09:16+00:00
-Warehouse Owner Stores Farmers' Produce As Bailee, Insurance Policy Covers Them : Supreme Court
-https://www.livelaw.in/top-stories/supreme-court-insurance-cover-extends-farmers-produce-stored-warehouse-560356
+### 2026-11-28T10:33:08+00:00
+Disputed Society Dues Can Disqualify Members From Contesting Housing Society Elections: Bombay High Court
+https://www.livelaw.in/high-court/bombay-high-court/disputed-society-dues-still-disqualify-members-contesting-housing-society-elections-560385
 
-[Read on Telegram](https://t.me/livelawindia/125576)
-
----
-### 2026-11-28T05:10:36+00:00
-2026 LiveLaw (SC) 1218 | Ramsakhi Gupta v ICICI Lombard General Insurance Co. Ltd. & Anr
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1218-ramsakhi-gupta-v-icici-lombard-general-insurance-co-ltd-anr-560357
-
-[Read on Telegram](https://t.me/livelawindia/125577)
+[Read on Telegram](https://t.me/livelawindia/125606)
 
 ---
-### 2026-11-28T05:18:36+00:00
-Drinking Water Supply Must Take Precedence Over All Other Uses Of Water: Rajasthan High Court
-https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-disposes-pil-seeking-water-reservation-rajsamand-lake-560359
+### 2026-11-28T11:35:18+00:00
+Candidate Appointed From Waiting List Can't Claim Seniority Over Earlier Appointees Based On Higher Merit: J&K High Court
+https://www.livelaw.in/high-court/jammu-kashmir/candidate-appointed-from-waiting-list-cant-claim-seniority-over-earlier-appointees-based-on-higher-merit-jk-high-court-560423
 
-[Read on Telegram](https://t.me/livelawindia/125578)
-
----
-### 2026-11-28T05:22:57+00:00
-Unregistered Association Can File Writ Petition To Enforce Fundamental Rights Of Its Members: Rajasthan High Court Five-Judge Bench
-https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-unregistered-association-can-file-writ-petition-560361
-
-[Read on Telegram](https://t.me/livelawindia/125579)
+[Read on Telegram](https://t.me/livelawindia/125607)
 
 ---
-### 2026-11-28T05:32:36+00:00
-Public Servant Can't Be Prosecuted Under S. 166 IPC For Mere Administrative Lapses In Complying With Court Orders: Rajasthan High Court
-https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-quashes-charges-ias-officer-non-compliance-civil-court-decree-560360
+### 2026-11-28T11:51:18+00:00
+Allahabad High Court Questions SP's Reward Against Man Named In FIR Days After His Facebook Criticism Of UP Police
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-sp-reward-facebook-criticism-560429
 
-[Read on Telegram](https://t.me/livelawindia/125580)
-
----
-### 2026-11-28T05:41:36+00:00
-Period Spent By Foreign National In Detention Centre Despite Grant Of Bail Can Be Set Off Against Prison Sentence: Rajasthan High Court
-https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-allows-iranian-ndps-convicts-plea-560362
-
-[Read on Telegram](https://t.me/livelawindia/125581)
+[Read on Telegram](https://t.me/livelawindia/125608)
 
 ---
-### 2026-11-28T05:48:36+00:00
-Chandigarh Court Rejects Punjab CM Bhagwant Mann's Wife's Defamation Suit Against Retired High Court Judge
-https://www.livelaw.in/news-updates/chandigarh-court-rejects-cm-manns-wife-defamation-suit-over-retired-judge-560363
+### 2026-11-28T12:02:28+00:00
+'Lack Of Prior State Approval No Ground To Terminate Employees Appointed Against Sanctioned University Posts': Patna High Court
+https://www.livelaw.in/high-court/patna-high-court/patna-high-court-patna-high-court-quashes-termination-directives-560386
 
-[Read on Telegram](https://t.me/livelawindia/125582)
-
----
-### 2026-11-28T05:57:26+00:00
-No Writ Against BSF School: J&K High Court Rules Service Disputes Over Pay Parity Are Private Contracts, Not Public Law
-https://www.livelaw.in/high-court/jammu-kashmir/no-writ-against-bsf-school-jk-high-court-rules-service-disputes-over-pay-parity-are-private-contracts-not-public-law-560349
-
-[Read on Telegram](https://t.me/livelawindia/125583)
+[Read on Telegram](https://t.me/livelawindia/125609)
 
 ---
-### 2026-11-28T05:59:06+00:00
-#TheLawChallenge
- : A Weekly Quiz For The Legally Curious By LiveLaw & QShala, Attractive Prizes For Winners
-https://www.livelaw.in/top-stories/livelaw-and-qshala-weekly-quiz-560364
+### 2026-11-28T12:02:38+00:00
+“Would Be For Nobody's Benefit To Annul Her Admission”: J&K&L High Court Regularises MBBS Course Completed Under Court Orders
+https://www.livelaw.in/high-court/jammu-kashmir/it-would-be-for-nobodys-benefit-to-annul-her-admission-jk-high-court-regularises-mbbs-course-completed-under-court-orders-560389
 
-[Read on Telegram](https://t.me/livelawindia/125584)
-
----
-### 2026-11-28T06:31:47+00:00
-Supreme Court Extends Interim Bail Of Khalid Saifi and Tasleem Ahmad In Delhi Riots Larger Conspiracy Case
-https://www.livelaw.in/news-updates/supreme-court-extends-interim-bail-of-khalid-saifi-and-tasleem-ahmad-in-delhi-riots-larger-conspiracy-case-560369
-
-[Read on Telegram](https://t.me/livelawindia/125585)
+[Read on Telegram](https://t.me/livelawindia/125610)
 
 ---
-### 2026-11-28T06:31:57+00:00
-Research Associate Vacancy At National Law School Of India University (NLSIU)
-https://www.livelaw.in/job-updates/research-associate-vacancy-at-national-law-school-of-india-university-nlsiu-560370
+### 2026-11-28T12:04:48+00:00
+Justice Satish Chandra Sharma Retires, Propriety Question Remains
+https://www.livelaw.in/articles/justice-satish-chandra-sharma-retires-propriety-question-remains-560431
 
-[Read on Telegram](https://t.me/livelawindia/125586)
-
----
-### 2026-11-28T06:32:27+00:00
-Constitution Day-2026
-https://www.livelaw.in/articles/constitution-day-2026-560343
-
-[Read on Telegram](https://t.me/livelawindia/125587)
+[Read on Telegram](https://t.me/livelawindia/125611)
 
 ---
-### 2026-11-28T06:36:37+00:00
-Manager (Legal) Vacancy At Uttar Pradesh Medical Supplies Corporation Limited
-https://www.livelaw.in/job-updates/manager-legal-vacancy-at-uttar-pradesh-medical-supplies-corporation-limited-560371
+### 2026-11-28T12:14:28+00:00
+Allahabad High Court Sets Aside BJP MLA's Election From Nehtaur Over Defects In Nomination Affidavit
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-sets-aside-om-kumar-election-nehtaur-560433
 
-[Read on Telegram](https://t.me/livelawindia/125588)
-
----
-### 2026-11-28T06:37:37+00:00
-Legal Consultant Vacancy At Central Government Health Scheme (CGHS) Directorate
-https://www.livelaw.in/job-updates/legal-consultant-vacancy-at-central-government-health-scheme-cghs-directorate-560372
-
-[Read on Telegram](https://t.me/livelawindia/125589)
+[Read on Telegram](https://t.me/livelawindia/125612)
 
 ---
-### 2026-11-28T06:38:37+00:00
-Junior Technical Experts (Legal) Vacancy At National Commission For Women
-https://www.livelaw.in/job-updates/junior-technical-experts-legal-vacancy-at-national-commission-for-women-560373
+### 2026-11-28T12:27:29+00:00
+Police Cannot Transfer Seized Vehicles To Revenue Authorities Without Registering FIR & Following S.106 BNSS: Bombay High Court
+https://www.livelaw.in/high-court/bombay-high-court/police-cannot-transfer-seized-vehicles-revenue-authorities-without-following-sec-106-bnss-560404
 
-[Read on Telegram](https://t.me/livelawindia/125590)
+[Read on Telegram](https://t.me/livelawindia/125613)
 
 ---
-### 2026-11-28T06:51:37+00:00
-LiveLaw Daily | Ex-CJI Gavai's Letter | Vijay's Election Plea | Thiruparankundram Deepam & More
-https://www.livelaw.in/podcast/tmc-thiruparankdundram-cm-vijay-supreme-court-legal-news-news-india-upsc-clat-560375
+### 2026-11-28T12:34:29+00:00
+Support Person Vacancy At District Child Protection Unit, Tiruvallur
+https://www.livelaw.in/job-updates/support-person-vacancy-at-district-child-protection-unit-tiruvallur-560435
 
-[Read on Telegram](https://t.me/livelawindia/125591)
+[Read on Telegram](https://t.me/livelawindia/125614)
+
+---
+### 2026-11-28T12:42:29+00:00
+Conviction Cannot Be Sustained By Drawing Adverse Inference From Accused's Silence: J&K&L High Court Acquits Three In Forest Assault Case
+https://www.livelaw.in/high-court/jammu-kashmir/conviction-cannot-be-sustained-by-drawing-adverse-inference-from-accuseds-silence-jk-high-court-acquits-three-in-forest-assault-case-560388
+
+[Read on Telegram](https://t.me/livelawindia/125615)
+
+---
+### 2026-11-28T13:01:59+00:00
+Courts This Week | Journalist Protection | Thiruparankundram Deepam | Juvenility Age | Hijab Verdict
+https://www.livelaw.in/videos/uapa-sharjeel-imam-umar-khalid-journalists-thiruparankundram-hijab-news-india-clat-judiciary-upsc-560436
+
+[Read on Telegram](https://t.me/livelawindia/125616)
+
+---
+### 2026-11-28T13:03:19+00:00
+Employee Dismissed Solely On Conviction Is Entitled To Reinstatement & Back Wages From Date Of Acquittal & Not Dismissal: Andhra Pradesh High Court
+https://www.livelaw.in/high-court/andhra-pradesh-high-court/employee-dismissed-solely-on-conviction-is-entitled-to-reinstatement-back-wages-from-date-of-acquittal-not-dismissal-andhra-pradesh-high-court-560426
+
+[Read on Telegram](https://t.me/livelawindia/125617)
+
+---
+### 2026-11-28T14:32:39+00:00
+Algorithm Of Silence: How India Is Automating Suppression Of Speech
+https://www.livelaw.in/articles/algorithm-silence-how-india-automating-suppression-speech-560289
+
+[Read on Telegram](https://t.me/livelawindia/125618)
+
+---
+### 2026-11-28T14:47:39+00:00
+“Apprehension Not Imaginary”: J&K&L High Court Upholds Detention After Preventive Measures Failed To Deter Alleged Anti-National Activities
+https://www.livelaw.in/high-court/jammu-kashmir/apprehension-is-not-imaginary-jk-high-court-upholds-psa-detention-after-repeated-preventive-measures-failed-to-deter-alleged-anti-national-activities-560403
+
+[Read on Telegram](https://t.me/livelawindia/125619)
+
+---
+### 2026-11-28T16:17:39+00:00
+Sonia Gandhi's Name Included In Electoral Rolls Before She Was Granted Indian Citizenship: Delhi Police Tell Court
+https://www.livelaw.in/top-stories/sonia-gandhis-name-included-in-electoral-rolls-before-she-was-granted-indian-citizenship-delhi-police-tell-court-560453
+
+[Read on Telegram](https://t.me/livelawindia/125620)
+
+---
+### 2026-11-28T16:21:59+00:00
+2026 LiveLaw (SC) 1222 | THE STATE OF UTTAR PRADESH VERSUS NOIDA POWER COMPANY LIMITED & ANR. (with connected matter)
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1222-the-state-of-uttar-pradesh-versus-noida-power-company-limited-anr-with-connected-matter-560455
+
+[Read on Telegram](https://t.me/livelawindia/125621)
+
+---
+### 2026-11-28T16:36:59+00:00
+Indians Deserve Same Food Quality As US, UK Consumers: Supreme Court Flags 'Double Standards' By Multinational Companies
+https://www.livelaw.in/top-stories/indians-deserve-same-food-quality-as-us-uk-consumers-supreme-court-flags-double-standards-by-multinational-companies-560456
+
+[Read on Telegram](https://t.me/livelawindia/125622)
+
+---
+### 2026-11-28T18:17:49+00:00
+LiveLaw High Courts Daily Highlights: November 28, 2026
+https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-november-28-2026-560457
+
+[Read on Telegram](https://t.me/livelawindia/125623)
 
 ---
