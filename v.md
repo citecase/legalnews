@@ -1,6 +1,94 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-11-28T07:52:26+00:00*
+*Last Updated: 2026-11-28T15:42:54+00:00*
+
+---
+
+### 2026-11-28T15:42:54+00:00
+State Has A Client’s Right To Choose Its Lawyers; May Replace Government Pleaders Subject To Statutory Rules: Kerala High Court
+https://www.verdictum.in/kerala-high-court/kr-rejith-kumar-v-district-collector-and-others-cw-renjith-r-and-another-v-state-of-kerala-and-others-2026ker88751-1626682
+
+[Source Link](https://t.me/verdictumlegalupdates/30522)
+
+---
+
+### 2026-11-28T14:52:33+00:00
+Calcutta HC Quashes Speaker's Recognition Of Expelled TMC MLA Ritabrata Banerjee As Leader Of Opposition, Says Speaker Did Not Act Impartially
+https://www.verdictum.in/calcutta-high-court/quashes-speaker-recognition-expelled-tmc-mla-ritabrata-banerjee-1626681
+
+[Source Link](https://t.me/verdictumlegalupdates/30521)
+
+---
+
+### 2026-11-28T14:02:53+00:00
+No Omnibus Personality Rights: Delhi High Court Restrains Unauthorised Merchandise Misusing Cricketer Abhishek Sharma’s Persona; Protects Lawful Satire
+https://www.verdictum.in/delhi-high-court/abhishek-sharma-v-ashok-kumar-and-others-2026dhc10534-personality-rights-1626680
+
+[Source Link](https://t.me/verdictumlegalupdates/30520)
+
+---
+
+### 2026-11-28T13:12:32+00:00
+Courts Below Took ‘Textbook View’ That Ocular Evidence Prevails Over Medical Evidence: Supreme Court Sets Aside Murder Conviction
+https://www.verdictum.in/supreme-court/prabhu-singh-v-state-of-uttar-pradesh-2026-insc-1266-ocular-evidence-medical-evidence-murder-conviction-1626679
+
+[Source Link](https://t.me/verdictumlegalupdates/30519)
+
+---
+
+### 2026-11-28T13:02:31+00:00
+Delhi High Court Issues Notice On Law Student's Plea Challenging BCI Circular That Restricts Internships To Vacations
+https://www.verdictum.in/delhi-high-court/law-student-bci-circular-restricts-internships-vacations-1626678
+
+[Source Link](https://t.me/verdictumlegalupdates/30518)
+
+---
+
+### 2026-11-28T12:22:30+00:00
+Plea For Handwriting Expert At Argument Stage Meant Only To Delay Trial When Signature On Cheque Is Admitted: Madras High Court
+https://www.verdictum.in/madras-high-court/ms-allites-life-science-private-limited-and-another-v-ms-royal-agency-ni-act-1626674
+
+[Source Link](https://t.me/verdictumlegalupdates/30517)
+
+---
+
+### 2026-11-28T11:32:50+00:00
+Subscription To Trade Association To Persuade Authorities To Favour Endosulfan Manufacture Not Deductible U/S 37(1) IT Act: Bombay High Court
+https://www.verdictum.in/bombay-high-court/sumitomo-chemical-india-limited-successor-in-interest-of-ms-excel-crop-care-limited-v-the-deputy-commissioner-of-income-tax-us-371-it-act-1626673
+
+[Source Link](https://t.me/verdictumlegalupdates/30516)
+
+---
+
+### 2026-11-28T10:42:09+00:00
+DRT Can Execute Recovery Certificate Against Property Outside Its Local Limits, Transmission U/S 19(23) RDB Act Is A Judicial Discretion: Supreme Court
+https://www.verdictum.in/supreme-court/asst-general-manager-state-bank-of-india-v-s-loganathan-recovery-of-debts-and-bankruptcy-act-1993-1626669
+
+[Source Link](https://t.me/verdictumlegalupdates/30515)
+
+---
+
+### 2026-11-28T09:53:08+00:00
+Wife's Qualification As Dentist No Ground To Deny  Maintenance: Madhya Pradesh High Court
+https://www.verdictum.in/madhya-pradesh-high-court/2026-mphc-gwl-33362-divorce-decree-acquittal-498a-1626667
+
+[Source Link](https://t.me/verdictumlegalupdates/30514)
+
+---
+
+### 2026-11-28T09:03:07+00:00
+"Players' Prospects Can't Be Jeopardised": Supreme Court Allows Hockey India Polls on Dec 5
+https://www.verdictum.in/supreme-court/supreme-court-allows-hockey-india-polls-on-dec-5-1626665
+
+[Source Link](https://t.me/verdictumlegalupdates/30513)
+
+---
+
+### 2026-11-28T08:32:46+00:00
+Supreme Court Refuses To Entertain Plea To Reduce Minimum Age For Contesting Elections
+https://www.verdictum.in/supreme-court/supreme-court-refuses-to-entertain-plea-to-reduce-minimum-age-for-contesting-elections-1626662
+
+[Source Link](https://t.me/verdictumlegalupdates/30512)
 
 ---
 
@@ -73,94 +161,6 @@ Do Not Place Courts In An Adversarial Role: Supreme Court Criticises Senior Advo
 https://www.verdictum.in/supreme-court/p-kathirvel-v-state-the-manner-in-which-senior-counsel-responded-to-its-queries-belligerently-1626614
 
 [Source Link](https://t.me/verdictumlegalupdates/30503)
-
----
-
-### 2026-11-27T13:32:47+00:00
-Do Secured Creditors Under SARFAESI Have Priority Over MPID Depositors? Supreme Court Refers Issue To Three-Judge Bench
-https://www.verdictum.in/supreme-court/state-bank-of-india-v-state-of-maharashtra-and-others-2026-insc-1279-1626600
-
-[Source Link](https://t.me/verdictumlegalupdates/30502)
-
----
-
-### 2026-11-27T13:02:46+00:00
-Work Rather Than Facing Wrath Of Court: Supreme Court Raps Rajasthan Over Jojari-Bandi-Luni Contamination
-https://www.verdictum.in/supreme-court/supreme-court-raps-rajasthan-over-jojari-bandi-luni-contamination-1626604
-
-[Source Link](https://t.me/verdictumlegalupdates/30501)
-
----
-
-### 2026-11-27T12:32:45+00:00
-Non-Believers Among Trustees Of Thiruparankundram Temple: Solicitor General Tells Supreme Court, All Trustees Ordered To Appear In Person
-https://www.verdictum.in/supreme-court/asks-trustees-thiruparankundram-temple-appear-person-1626610
-
-[Source Link](https://t.me/verdictumlegalupdates/30500)
-
----
-
-### 2026-11-27T12:02:41+00:00
-Sanctioning Authority Cannot Change Opinion On Same Materials Merely On A Nudge By Vigilance Commission: Supreme Court Quashes Prosecution Of Customs Examiner
-https://www.verdictum.in/supreme-court/p-kathirvel-v-state-criminal-culpability-of-customs-officers-1626601
-
-[Source Link](https://t.me/verdictumlegalupdates/30499)
-
----
-
-### 2026-11-27T11:32:40+00:00
-Supreme Court Directs Sale Certificates For Eligible Buyers, Refund With 8% Interest For Others In Decade Old PACL Plot-Allotment Dispute
-https://www.verdictum.in/supreme-court/subrata-bhattacharya-v-securities-and-exchange-board-of-india-and-others-1626598
-
-[Source Link](https://t.me/verdictumlegalupdates/30498)
-
----
-
-### 2026-11-27T10:50:40+00:00
-Seem To Have Acted At Dictates Of Political Bosses: Apex Court Directs TN Chief Secretary To Disclose Emails, Calls & Texts Between Officials
-https://www.verdictum.in/supreme-court/directs-tn-chief-secretary-to-disclose-emails-calls-texts-exchanged-between-officials-1626599
-
-[Source Link](https://t.me/verdictumlegalupdates/30497)
-
----
-
-### 2026-11-27T10:32:39+00:00
-Supreme Court Grants Bail To Former AAP MLA Naresh Balyan In MCOCA Case
-https://www.verdictum.in/supreme-court/bail-to-former-aap-mla-naresh-balyan-in-mcoca-case-1626593
-
-[Source Link](https://t.me/verdictumlegalupdates/30496)
-
----
-
-### 2026-11-27T09:51:38+00:00
-Breaking: Supreme Court Directs Lighting Of Lamp At Deepathoon Tomorrow, Appoints Two Former Judges As Receivers Of Temple, Hands Security To CRPF
-https://www.verdictum.in/supreme-court/directs-lighting-of-lamp-at-deepathoon-november-28-two-former-judges-receivers-hands-security-crpf-1626597
-
-[Source Link](https://t.me/verdictumlegalupdates/30495)
-
----
-
-### 2026-11-27T09:33:17+00:00
-'Who Is Stopping You?': Supreme Court Junks Plea Against Videos Of European Socialist Leader's 'Vote Chor' Slogan
-https://www.verdictum.in/supreme-court/plea-against-videos-of-european-socialist-leaders-vote-chor-slogan-1626592
-
-[Source Link](https://t.me/verdictumlegalupdates/30494)
-
----
-
-### 2026-11-27T09:02:36+00:00
-Apex Court Grants 3-Week Interim Bail To AAP Leader Deepak Singla In Rs 155-Crore Bank Fraud Money Laundering Case
-https://www.verdictum.in/supreme-court/3-week-interim-bail-to-aap-leader-deepak-singla-in-rs-155-crore-bank-fraud-money-laundering-case-1626591
-
-[Source Link](https://t.me/verdictumlegalupdates/30493)
-
----
-
-### 2026-11-27T08:31:20+00:00
-MHA Can’t Withhold Security Inputs From Court When Relying On Them To Cancel FCRA Registration: Delhi High Court
-https://www.verdictum.in/delhi-high-court/socio-legal-information-centre-v-union-of-india-2026dhc10474-mha-fcra-1626590
-
-[Source Link](https://t.me/verdictumlegalupdates/30492)
 
 ---
 
