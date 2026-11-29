@@ -1,6 +1,22 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-11-29T07:32:17+00:00*
+*Last Updated: 2026-11-29T11:32:59+00:00*
+
+---
+
+### 2026-11-29T11:32:59+00:00
+Government Ban On TikTok App Does Not Make Mark Available To Others: Delhi High Court
+https://www.verdictum.in/delhi-high-court/tiktok-ltd-v-sandeep-singh-govt-ban-on-tiktok-app-sewing-machine-maker-1626698
+
+[Source Link](https://t.me/verdictumlegalupdates/30527)
+
+---
+
+### 2026-11-29T09:02:58+00:00
+Strong Suspicion Regarding Accused’s Involvement Is Sufficient To Negate Plea Of Discharge Even In Absence Of Prima Facie Material: Kerala High Court Reiterates
+https://www.verdictum.in/kerala-high-court/pm-rajan-v-state-of-kerala-2026ker87764-suspicion-accused-involvement-plea-discharge-1626697
+
+[Source Link](https://t.me/verdictumlegalupdates/30526)
 
 ---
 
@@ -145,22 +161,6 @@ Article 227 Constitution| High Court Can't Act Like Appellate Court Over Charity
 https://www.verdictum.in/supreme-court/destini-realpro-developers-llp-formerly-known-as-ms-fenkin-infotech-llp-v-aniruddh-nikhil-makhecha-section-36-maharashtra-public-trusts-act-1950-1626644
 
 [Source Link](https://t.me/verdictumlegalupdates/30508)
-
----
-
-### 2026-11-28T04:33:08+00:00
-Banks Must Ensure Hassle-Free Transactions For Senior Citizens: Bombay High Court
-https://www.verdictum.in/bombay-high-court/ashwin-shantilal-khandwala-v-the-reserve-bank-of-india-ors-senior-citizens-1626634
-
-[Source Link](https://t.me/verdictumlegalupdates/30507)
-
----
-
-### 2026-11-27T16:02:50+00:00
-Deputy Manager (Law) vacancy At National Small Industries Corporation Ltd. (NSIC)
-https://www.verdictum.in/job-updates/national-small-industries-corporation-ltd-1626606
-
-[Source Link](https://t.me/verdictumlegalupdates/30506)
 
 ---
 
