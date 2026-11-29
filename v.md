@@ -1,6 +1,30 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-11-28T15:42:54+00:00*
+*Last Updated: 2026-11-29T07:32:17+00:00*
+
+---
+
+### 2026-11-29T07:32:17+00:00
+Court Cannot Grant Relief Neither Sought Nor Argued: Supreme Court Quashes Appointment Of BKTC As Trust Receiver
+https://www.verdictum.in/supreme-court/bktc-as-trust-receiver-court-cannot-grant-relief-neither-sought-1626690
+
+[Source Link](https://t.me/verdictumlegalupdates/30525)
+
+---
+
+### 2026-11-29T06:02:16+00:00
+Fair Trial Not Confined To Accused, Victim Must Not Face Avoidable Hardship: Supreme Court Transfers Custodial Violence Case To Srinagar
+https://www.verdictum.in/supreme-court/khursheed-ahmad-chowhan-v-union-territory-of-j-and-k-custodial-violence-case-kupwara-to-srinagar-1626686
+
+[Source Link](https://t.me/verdictumlegalupdates/30524)
+
+---
+
+### 2026-11-29T04:32:55+00:00
+Resignation As Director Before Issuance Of Cheque Not 'Exceptional Circumstance' For Exemption From Deposit U/s. 148 NI Act: Delhi High Court
+https://www.verdictum.in/delhi-high-court/2026-dhc-10483-rajesh-khanna-v-olam-agro-1626683
+
+[Source Link](https://t.me/verdictumlegalupdates/30523)
 
 ---
 
@@ -137,30 +161,6 @@ Deputy Manager (Law) vacancy At National Small Industries Corporation Ltd. (NSIC
 https://www.verdictum.in/job-updates/national-small-industries-corporation-ltd-1626606
 
 [Source Link](https://t.me/verdictumlegalupdates/30506)
-
----
-
-### 2026-11-27T15:12:29+00:00
-Revised Petrol-Pump Site Plan Requires Fresh ADM NOC Despite PESO Approval: Kerala High Court
-https://www.verdictum.in/kerala-high-court/naseef-meethale-paingol-v-sreekandhan-r-territory-manager-bharat-petroleum-corporation-neutral-citation-2026ker86683-1626616
-
-[Source Link](https://t.me/verdictumlegalupdates/30505)
-
----
-
-### 2026-11-27T14:32:48+00:00
-Judicial Member Need Not Chair PMLA Adjudicating Authority But Must Sit On Bench Adjudicating Under Sections 8(2) & 8(3) Of The Act: Supreme Court
-https://www.verdictum.in/supreme-court/union-of-india-and-others-v-j-sekar-with-connected-matters-2026-insc-1277-1626615
-
-[Source Link](https://t.me/verdictumlegalupdates/30504)
-
----
-
-### 2026-11-27T14:02:48+00:00
-Do Not Place Courts In An Adversarial Role: Supreme Court Criticises Senior Advocate Who Responded Acrimoniously To Its Queries
-https://www.verdictum.in/supreme-court/p-kathirvel-v-state-the-manner-in-which-senior-counsel-responded-to-its-queries-belligerently-1626614
-
-[Source Link](https://t.me/verdictumlegalupdates/30503)
 
 ---
 
