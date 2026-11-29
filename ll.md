@@ -1,79 +1,9 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-11-28T13:01:59+00:00*
+*Last Updated: 2026-11-29T04:27:45+00:00*
 
 ---
 
-### 2026-11-28T13:01:59+00:00
-Courts This Week | Journalist Protection | Thiruparankundram Deepam | Juvenility Age | Hijab Verdict
-https://www.livelaw.in/videos/uapa-sharjeel-imam-umar-khalid-journalists-thiruparankundram-hijab-news-india-clat-judiciary-upsc-560436
-
-[Read on Telegram](https://t.me/livelawindia/125616)
-
----
-### 2026-11-28T13:03:19+00:00
-Employee Dismissed Solely On Conviction Is Entitled To Reinstatement & Back Wages From Date Of Acquittal & Not Dismissal: Andhra Pradesh High Court
-https://www.livelaw.in/high-court/andhra-pradesh-high-court/employee-dismissed-solely-on-conviction-is-entitled-to-reinstatement-back-wages-from-date-of-acquittal-not-dismissal-andhra-pradesh-high-court-560426
-
-[Read on Telegram](https://t.me/livelawindia/125617)
-
----
-### 2026-11-28T14:32:39+00:00
-Algorithm Of Silence: How India Is Automating Suppression Of Speech
-https://www.livelaw.in/articles/algorithm-silence-how-india-automating-suppression-speech-560289
-
-[Read on Telegram](https://t.me/livelawindia/125618)
-
----
-### 2026-11-28T14:47:39+00:00
-“Apprehension Not Imaginary”: J&K&L High Court Upholds Detention After Preventive Measures Failed To Deter Alleged Anti-National Activities
-https://www.livelaw.in/high-court/jammu-kashmir/apprehension-is-not-imaginary-jk-high-court-upholds-psa-detention-after-repeated-preventive-measures-failed-to-deter-alleged-anti-national-activities-560403
-
-[Read on Telegram](https://t.me/livelawindia/125619)
-
----
-### 2026-11-28T16:17:39+00:00
-Sonia Gandhi's Name Included In Electoral Rolls Before She Was Granted Indian Citizenship: Delhi Police Tell Court
-https://www.livelaw.in/top-stories/sonia-gandhis-name-included-in-electoral-rolls-before-she-was-granted-indian-citizenship-delhi-police-tell-court-560453
-
-[Read on Telegram](https://t.me/livelawindia/125620)
-
----
-### 2026-11-28T16:21:59+00:00
-2026 LiveLaw (SC) 1222 | THE STATE OF UTTAR PRADESH VERSUS NOIDA POWER COMPANY LIMITED & ANR. (with connected matter)
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1222-the-state-of-uttar-pradesh-versus-noida-power-company-limited-anr-with-connected-matter-560455
-
-[Read on Telegram](https://t.me/livelawindia/125621)
-
----
-### 2026-11-28T16:36:59+00:00
-Indians Deserve Same Food Quality As US, UK Consumers: Supreme Court Flags 'Double Standards' By Multinational Companies
-https://www.livelaw.in/top-stories/indians-deserve-same-food-quality-as-us-uk-consumers-supreme-court-flags-double-standards-by-multinational-companies-560456
-
-[Read on Telegram](https://t.me/livelawindia/125622)
-
----
-### 2026-11-28T18:17:49+00:00
-LiveLaw High Courts Daily Highlights: November 28, 2026
-https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-november-28-2026-560457
-
-[Read on Telegram](https://t.me/livelawindia/125623)
-
----
-### 2026-11-29T04:06:15+00:00
-Call For Papers: RGNUL Student Research Review (RSRR) [Volume 12, Issue 1]: Submit By January 15 2027
-https://www.livelaw.in/lawschool/call-for-papers/call-for-papers-rgnul-student-research-review-rsrr-volume-12-issue-1-submit-by-january-15-2027-560460
-
-[Read on Telegram](https://t.me/livelawindia/125624)
-
----
-### 2026-11-29T04:12:55+00:00
-Allahabad High Court Launches Upgraded Digital Law Reports Dashboard 'AHC-DLR' On Constitution Day
-https://www.livelaw.in/news-updates/allahabad-high-court-launches-upgraded-digital-law-reports-dashboard-ahc-dlr-on-constitution-day-560461
-
-[Read on Telegram](https://t.me/livelawindia/125625)
-
----
 ### 2026-11-29T04:27:45+00:00
 Electricity Act Limits Licence Term To 25 Years, Automatic Renewal Under 2023 Rules Prima Facie Questionable : Supreme Court
 https://www.livelaw.in/supreme-court/electricity-act-limits-licence-term-to-25-years-automatic-renewal-under-2023-rules-prima-facie-questionable-supreme-court-560454
@@ -142,5 +72,75 @@ Top 20 High Court Judgments Of The Week
 https://www.livelaw.in/high-court/all-high-courts/most-important-high-court-judgments-of-the-week-560458
 
 [Read on Telegram](https://t.me/livelawindia/125635)
+
+---
+### 2026-11-29T06:59:16+00:00
+Assistant Manager Vacancy At Deloitte Touche Tohmatsu India LLP
+https://www.livelaw.in/job-updates/assistant-manager-vacancy-at-deloitte-touche-tohmatsu-india-llp-560472
+
+[Read on Telegram](https://t.me/livelawindia/125636)
+
+---
+### 2026-11-29T07:03:16+00:00
+Police Constable's Acquittal In Rape Case Doesn't Warrant Reinstatement When Misconduct Is Proved In Departmental Enquiry: Gauhati High Court
+https://www.livelaw.in/high-court/gauhati-high-court/police-constables-acquittal-in-rape-case-doesnt-warrant-reinstatement-when-misconduct-is-proved-in-departmental-enquiry-gauhati-high-court-560463
+
+[Read on Telegram](https://t.me/livelawindia/125637)
+
+---
+### 2026-11-29T07:08:16+00:00
+Senior Associate (Tax) Vacancy At Ernst & Young [Mumbai; Apply Now]
+https://www.livelaw.in/job-updates/senior-associate-tax-vacancy-at-ernst-young-mumbai-560474
+
+[Read on Telegram](https://t.me/livelawindia/125638)
+
+---
+### 2026-11-29T07:11:16+00:00
+Area Recovery Manager Vacancy At Kotak Mahindra Bank Limited
+https://www.livelaw.in/job-updates/area-recovery-manager-vacancy-at-kotak-mahindra-bank-limited-560475
+
+[Read on Telegram](https://t.me/livelawindia/125639)
+
+---
+### 2026-11-29T09:19:47+00:00
+Thiruparankundram Deepathoon: Does Supreme Court's One-Time Permission Satisfy Tests For Interim Relief?
+https://www.livelaw.in/articles/thiruparankundram-deepathoon-does-supreme-courts-one-time-permission-satisfy-tests-for-interim-relief-560478
+
+[Read on Telegram](https://t.me/livelawindia/125640)
+
+---
+### 2026-11-29T09:33:07+00:00
+Algorithmic Justice In Tax Administration
+https://www.livelaw.in/articles/algorithmic-justice-tax-administration-560418
+
+[Read on Telegram](https://t.me/livelawindia/125641)
+
+---
+### 2026-11-29T11:54:57+00:00
+CCPA Imposes ₹1 Lakh Penalty On Shangri-La Eros For Automatically Levying Service Charge On Restaurant Bills
+https://www.livelaw.in/consumer-cases/ccpa-imposes-1-lakh-penalty-on-shangri-la-eros-for-automatically-levying-service-charge-on-restaurant-bills-560479
+
+[Read on Telegram](https://t.me/livelawindia/125642)
+
+---
+### 2026-11-29T13:19:37+00:00
+Programme Manager Vacancy At West Bengal National University Of Juridical Sciences
+https://www.livelaw.in/job-updates/programme-manager-vacancy-at-west-bengal-national-university-of-juridical-sciences-560480
+
+[Read on Telegram](https://t.me/livelawindia/125643)
+
+---
+### 2026-11-29T14:32:59+00:00
+India's High Courts Need More Judges. But Do They Need More Temporary Judges?
+https://www.livelaw.in/articles/india-high-courts-need-more-judges-need-more-temporary-judges-560416
+
+[Read on Telegram](https://t.me/livelawindia/125644)
+
+---
+### 2026-11-29T14:49:59+00:00
+Constitution (132nd Amendment) Bill & Delimitation Second Bill 2026 To Be Introduced In Lok Sabha Tomorrow
+https://www.livelaw.in/top-stories/constitution-132nd-amendment-bill-delimitation-second-bill-2026-to-be-introduced-in-lok-sabha-tomorrow-560482
+
+[Read on Telegram](https://t.me/livelawindia/125645)
 
 ---
