@@ -1,146 +1,147 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-11-29T04:27:45+00:00*
+*Last Updated: 2026-11-30T05:12:57+00:00*
 
 ---
 
-### 2026-11-29T04:27:45+00:00
-Electricity Act Limits Licence Term To 25 Years, Automatic Renewal Under 2023 Rules Prima Facie Questionable : Supreme Court
-https://www.livelaw.in/supreme-court/electricity-act-limits-licence-term-to-25-years-automatic-renewal-under-2023-rules-prima-facie-questionable-supreme-court-560454
+### 2026-11-30T05:12:57+00:00
+Dental Student Suicide: Kerala High Court Grants Anticipatory Bail To Accused College Principal, Associate Professor
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-dental-student-suicide-anticipatory-bail-560516
 
-[Read on Telegram](https://t.me/livelawindia/125626)
-
----
-### 2026-11-29T04:32:25+00:00
-Four Years Or Five Is The Wrong First Question For Legal Education
-https://www.livelaw.in/articles/four-years-five-wrong-first-question-legal-education-560417
-
-[Read on Telegram](https://t.me/livelawindia/125627)
+[Read on Telegram](https://t.me/livelawindia/125666)
 
 ---
-### 2026-11-29T04:35:25+00:00
-Employee Who Consents To Withdrawal Of Grant-In-Aid & Continues Under Managing Society Can't Later Claim Government Pay Scales: Orissa High Court
-https://www.livelaw.in/high-court/orissa-high-court/employee-who-consents-to-withdrawal-of-grant-in-aid-continues-under-managing-society-cant-later-claim-government-pay-scales-orissa-high-court-560462
+### 2026-11-30T05:17:37+00:00
+'Pursuing PhD Cannot Be Equated With Unemployment': Patna High Court Says Husband's Failure To Become Asst Prof Not Cruelty
+https://www.livelaw.in/high-court/patna-high-court/patna-high-court-husband-phd-working-cruelty-560521
 
-[Read on Telegram](https://t.me/livelawindia/125628)
-
----
-### 2026-11-29T05:36:36+00:00
-Allahabad High Court Restrains An Advocate From Filing RTI Applications In Own Name, PILs Without Direct Grievance
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-advocate-restrained-rtis-pils-direct-grievance-560464
-
-[Read on Telegram](https://t.me/livelawindia/125629)
+[Read on Telegram](https://t.me/livelawindia/125667)
 
 ---
-### 2026-11-29T05:42:16+00:00
-Deputy Registrar And Assistant Registrar Vacancy At National Green Tribunal
-https://www.livelaw.in/job-updates/deputy-registrar-and-assistant-registrar-vacancy-at-national-green-tribunal-560465
+### 2026-11-30T05:24:57+00:00
+Calcutta High Court Refuses Urgent Hearing On Plea Alleging Police Forcing Residents To Sign Blank Paper, Submit Documents For SIR
+https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-refuses-urgent-hearing-on-plea-alleging-police-forcing-residents-to-sign-blank-paper-submit-documents-for-sir-560523
 
-[Read on Telegram](https://t.me/livelawindia/125630)
-
----
-### 2026-11-29T05:47:56+00:00
-Issuance Of Notice Mandatory For Eviction; Mere Creation Of Unregistered Partnership Deed Can Amount To Subletting: J&K&L High Court
-https://www.livelaw.in/high-court/jammu-kashmir/issuance-of-notice-is-sine-qua-non-for-eviction-on-ground-of-default-mere-creation-of-unregistered-partnership-deed-can-amount-to-subletting-jkl-high-court-560405
-
-[Read on Telegram](https://t.me/livelawindia/125631)
+[Read on Telegram](https://t.me/livelawindia/125668)
 
 ---
-### 2026-11-29T06:15:06+00:00
-'State Govt Twiddling Thumbs': Allahabad High Court Questions Delay In Setting Up FSL Labs As UP Admits 19,500 Pending Reports
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-19500-pending-fsl-reports-up-560466
+### 2026-11-30T05:28:17+00:00
+Support Person Vacancy At District Child Protection Unit, Tiruvannamalai
+https://www.livelaw.in/job-updates/support-person-vacancy-at-district-child-protection-unit-tiruvannamalai-560524
 
-[Read on Telegram](https://t.me/livelawindia/125632)
-
----
-### 2026-11-29T06:21:26+00:00
-Land Acquisition Act 1894 | 12% Additional Amount Under S 23(1A)  Payable From Date Of Local Public Notice : Supreme Court
-https://www.livelaw.in/supreme-court/land-acquisition-act-1894-12-additional-amount-under-s-231a-payable-from-date-of-local-public-notice-supreme-court-560467
-
-[Read on Telegram](https://t.me/livelawindia/125633)
+[Read on Telegram](https://t.me/livelawindia/125669)
 
 ---
-### 2026-11-29T06:22:26+00:00
-2026 LiveLaw (SC) 1223 | The Executive Engineer and Administrative Officer versus Kottaisamy and others etc.
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1223-the-executive-engineer-and-administrative-officer-versus-kottaisamy-and-others-etc-560468
+### 2026-11-30T05:33:17+00:00
+Team Member Vacancy At Kotak Mahindra Bank Limited
+https://www.livelaw.in/job-updates/team-member-vacancy-at-kotak-mahindra-bank-limited-560525
 
-[Read on Telegram](https://t.me/livelawindia/125634)
-
----
-### 2026-11-29T06:32:26+00:00
-Top 20 High Court Judgments Of The Week
-https://www.livelaw.in/high-court/all-high-courts/most-important-high-court-judgments-of-the-week-560458
-
-[Read on Telegram](https://t.me/livelawindia/125635)
+[Read on Telegram](https://t.me/livelawindia/125670)
 
 ---
-### 2026-11-29T06:59:16+00:00
-Assistant Manager Vacancy At Deloitte Touche Tohmatsu India LLP
-https://www.livelaw.in/job-updates/assistant-manager-vacancy-at-deloitte-touche-tohmatsu-india-llp-560472
+### 2026-11-30T05:43:57+00:00
+Allahabad High Court Quashes UPPSC PCS 2025 Prelims Results For Wrong Application Of Reservation Policy
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-quashes-uppsc-pcs-preliminary-examination2025-result-560527
 
-[Read on Telegram](https://t.me/livelawindia/125636)
-
----
-### 2026-11-29T07:03:16+00:00
-Police Constable's Acquittal In Rape Case Doesn't Warrant Reinstatement When Misconduct Is Proved In Departmental Enquiry: Gauhati High Court
-https://www.livelaw.in/high-court/gauhati-high-court/police-constables-acquittal-in-rape-case-doesnt-warrant-reinstatement-when-misconduct-is-proved-in-departmental-enquiry-gauhati-high-court-560463
-
-[Read on Telegram](https://t.me/livelawindia/125637)
+[Read on Telegram](https://t.me/livelawindia/125671)
 
 ---
-### 2026-11-29T07:08:16+00:00
-Senior Associate (Tax) Vacancy At Ernst & Young [Mumbai; Apply Now]
-https://www.livelaw.in/job-updates/senior-associate-tax-vacancy-at-ernst-young-mumbai-560474
+### 2026-11-30T05:54:17+00:00
+Can't Stay Centre's Vande Mataram Notification, We've Said Those Who Don't Sing Mustn't Be Penalised : Supreme Court
+https://www.livelaw.in/top-stories/vande-mataram-supreme-court-refuses-to-stay-centres-notification-on-six-stanza-version-560532
 
-[Read on Telegram](https://t.me/livelawindia/125638)
-
----
-### 2026-11-29T07:11:16+00:00
-Area Recovery Manager Vacancy At Kotak Mahindra Bank Limited
-https://www.livelaw.in/job-updates/area-recovery-manager-vacancy-at-kotak-mahindra-bank-limited-560475
-
-[Read on Telegram](https://t.me/livelawindia/125639)
+[Read on Telegram](https://t.me/livelawindia/125672)
 
 ---
-### 2026-11-29T09:19:47+00:00
-Thiruparankundram Deepathoon: Does Supreme Court's One-Time Permission Satisfy Tests For Interim Relief?
-https://www.livelaw.in/articles/thiruparankundram-deepathoon-does-supreme-courts-one-time-permission-satisfy-tests-for-interim-relief-560478
+### 2026-11-30T05:57:47+00:00
+LiveLaw Madras High Court Weekly Roundup: November 23 - November 29, 2026
+https://www.livelaw.in/high-court/madras-high-court/madras-high-court-weekly-roundup-november-23-to-november-29-2026-560528
 
-[Read on Telegram](https://t.me/livelawindia/125640)
-
----
-### 2026-11-29T09:33:07+00:00
-Algorithmic Justice In Tax Administration
-https://www.livelaw.in/articles/algorithmic-justice-tax-administration-560418
-
-[Read on Telegram](https://t.me/livelawindia/125641)
+[Read on Telegram](https://t.me/livelawindia/125673)
 
 ---
-### 2026-11-29T11:54:57+00:00
-CCPA Imposes ₹1 Lakh Penalty On Shangri-La Eros For Automatically Levying Service Charge On Restaurant Bills
-https://www.livelaw.in/consumer-cases/ccpa-imposes-1-lakh-penalty-on-shangri-la-eros-for-automatically-levying-service-charge-on-restaurant-bills-560479
+### 2026-11-30T06:03:47+00:00
+Area Manager (HRM Legal) Vacancy At Tata Steel Limited
+https://www.livelaw.in/job-updates/area-manager-hrm-legal-vacancy-at-tata-steel-limited-560536
 
-[Read on Telegram](https://t.me/livelawindia/125642)
-
----
-### 2026-11-29T13:19:37+00:00
-Programme Manager Vacancy At West Bengal National University Of Juridical Sciences
-https://www.livelaw.in/job-updates/programme-manager-vacancy-at-west-bengal-national-university-of-juridical-sciences-560480
-
-[Read on Telegram](https://t.me/livelawindia/125643)
+[Read on Telegram](https://t.me/livelawindia/125674)
 
 ---
-### 2026-11-29T14:32:59+00:00
-India's High Courts Need More Judges. But Do They Need More Temporary Judges?
-https://www.livelaw.in/articles/india-high-courts-need-more-judges-need-more-temporary-judges-560416
+### 2026-11-30T06:11:07+00:00
+Senior Executive (Legal) Vacancy At Tata AIA Life Insurance
+https://www.livelaw.in/job-updates/senior-executive-legal-vacancy-at-tata-aia-life-insurance-560539
 
-[Read on Telegram](https://t.me/livelawindia/125644)
+[Read on Telegram](https://t.me/livelawindia/125675)
 
 ---
-### 2026-11-29T14:49:59+00:00
-Constitution (132nd Amendment) Bill & Delimitation Second Bill 2026 To Be Introduced In Lok Sabha Tomorrow
-https://www.livelaw.in/top-stories/constitution-132nd-amendment-bill-delimitation-second-bill-2026-to-be-introduced-in-lok-sabha-tomorrow-560482
+### 2026-11-30T06:20:47+00:00
+Calcutta High Court Releases Abhishek Banerjee's Plea Alleging Media Trial Over Leak Of Investigation Details By Probe Agencies
+https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-releases-abhishek-banerjees-plea-alleging-media-trial-over-leak-of-investigation-details-by-probe-agencies-560540
 
-[Read on Telegram](https://t.me/livelawindia/125645)
+[Read on Telegram](https://t.me/livelawindia/125676)
+
+---
+### 2026-11-30T06:23:07+00:00
+Kolkata Corporation : Supreme Court Asks HC To Decide Delimitation Challenge Within 6 Weeks; Stays Election Notification Till Then
+https://www.livelaw.in/top-stories/kolkata-corporation-supreme-court-asks-hc-to-decide-delimitation-challenge-within-6-weeks-stays-election-notification-till-then-560541
+
+[Read on Telegram](https://t.me/livelawindia/125677)
+
+---
+### 2026-11-30T06:33:08+00:00
+Participation In Selection Process Doesn't Bar Candidates From Challenging Its Constitutional Or Statutory Infirmities: Allahabad High Court
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-participation-selection-acceptance-prescribed-procedure-560529
+
+[Read on Telegram](https://t.me/livelawindia/125678)
+
+---
+### 2026-11-30T06:41:58+00:00
+Delimitation : Lok Sabha Special Session On Constitution Amendment Bill [Live Updates]
+https://www.livelaw.in/top-stories/delimitation-lok-sabha-special-session-on-constitution-amendment-bill-live-updates-560544
+
+[Read on Telegram](https://t.me/livelawindia/125679)
+
+---
+### 2026-11-30T06:47:58+00:00
+When Delay Is Condoned For Reasons Other Than Explanation, It Falls Outside Section 5 Limitation Act : Supreme Court
+https://www.livelaw.in/top-stories/supreme-court-sets-aside-bombay-hc-order-condoning-delay-filing-second-appeal-560547
+
+[Read on Telegram](https://t.me/livelawindia/125680)
+
+---
+### 2026-11-30T06:48:58+00:00
+2026 LiveLaw (SC) 1225 | Shama Mehmood Ali & Ors v Shirin Tarannum & Ors
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1225-shama-mehmood-ali-ors-v-shirin-tarannum-ors-560548
+
+[Read on Telegram](https://t.me/livelawindia/125681)
+
+---
+### 2026-11-30T06:52:58+00:00
+'Failure To Attach Copies Of Judgments No Ground To Reject Service Claims Without Examining Their Merits': Patna High Court
+https://www.livelaw.in/high-court/patna-high-court/patna-high-court-failure-attach-judgment-copies-reject-service-claims-560514
+
+[Read on Telegram](https://t.me/livelawindia/125682)
+
+---
+### 2026-11-30T07:12:48+00:00
+Jammu & Kashmir And Ladakh High Court Weekly Roundup
+November 23 – November 29, 2026
+https://www.livelaw.in/high-court/jammu-kashmir/jammu-kashmir-and-ladakh-high-court-weekly-roundupnovember-23-november-29-2026-560511
+
+[Read on Telegram](https://t.me/livelawindia/125683)
+
+---
+### 2026-11-30T07:13:18+00:00
+LiveLaw Delhi High Court Weekly Round-Up: November 23 To November 29, 2026
+https://www.livelaw.in/high-court/delhi-high-court/livelaw-delhi-high-court-weekly-round-up-november-23-to-november-29-2026-560552
+
+[Read on Telegram](https://t.me/livelawindia/125684)
+
+---
+### 2026-11-30T07:19:59+00:00
+Supreme Court Urges High Courts To Ensure Timely Uploading Of Judgments/Orders
+https://www.livelaw.in/supreme-court/supreme-court-urges-high-courts-to-ensure-timely-uploading-of-judgmentsorders-560555
+
+[Read on Telegram](https://t.me/livelawindia/125685)
 
 ---
