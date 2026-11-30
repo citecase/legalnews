@@ -1,6 +1,54 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-11-29T11:32:59+00:00*
+*Last Updated: 2026-11-30T08:12:37+00:00*
+
+---
+
+### 2026-11-30T08:12:37+00:00
+Recovered Datar Was Not Sent For Forensic Examination: Supreme Court Upholds Acquittal In Murder Case
+https://www.verdictum.in/supreme-court/state-of-punjab-v-neeraj-rana-sonu-recovery-of-datar-sickle-tool-murder-weapon-1626737
+
+[Source Link](https://t.me/verdictumlegalupdates/30533)
+
+---
+
+### 2026-11-30T07:33:16+00:00
+Kerala High Court Directs Initiation Of Petition For Preparing Master Plan For Guruvayoor Temple
+https://www.verdictum.in/kerala-high-court/kerala-high-court-directs-initiation-of-petition-for-preparing-master-plan-for-guruvayoor-temple-1626736
+
+[Source Link](https://t.me/verdictumlegalupdates/30532)
+
+---
+
+### 2026-11-30T06:52:36+00:00
+Supreme Court Refuses To Stay Centre's Notification On Singing Six Stanzas Of Vande Mataram
+https://www.verdictum.in/supreme-court/supreme-court-refuses-to-stay-centres-notification-on-singing-six-stanzas-of-vande-mataram-1626741
+
+[Source Link](https://t.me/verdictumlegalupdates/30531)
+
+---
+
+### 2026-11-30T06:11:35+00:00
+Former CJI Justice Khehar Says RSS Protected Sikh Families During 1984 Riots, Helped Hindus And Sikhs Of Punjab During Partition
+https://www.verdictum.in/news/jagdish-singh-khehar-rss-rashtra-vandanam-delhi-mohan-bhagwat-1626738
+
+[Source Link](https://t.me/verdictumlegalupdates/30530)
+
+---
+
+### 2026-11-30T05:42:14+00:00
+Person Who Suffered No Harm Cannot Be Treated As ‘Victim’ Or Lodge FIR Under SC/ST Act: Punjab & Haryana High Court
+https://www.verdictum.in/punjab-and-haryana-high-court/ashok-swami-v-state-of-haryana-and-another-2026phhc206740-sc-st-act-1626734
+
+[Source Link](https://t.me/verdictumlegalupdates/30529)
+
+---
+
+### 2026-11-30T04:54:53+00:00
+Allahabad High Court Restrains Advocate From Filing RTI Application Or PIL In His Own Name Unless He Has Locus Standi
+https://www.verdictum.in/allahabad-high-court/amit-kant-saxena-v-state-of-up-thru-prin-secy-deptt-of-food-civil-supplies-lko-advocate-rti-locus-standi-1626732
+
+[Source Link](https://t.me/verdictumlegalupdates/30528)
 
 ---
 
@@ -113,54 +161,6 @@ Wife's Qualification As Dentist No Ground To Deny  Maintenance: Madhya Pradesh H
 https://www.verdictum.in/madhya-pradesh-high-court/2026-mphc-gwl-33362-divorce-decree-acquittal-498a-1626667
 
 [Source Link](https://t.me/verdictumlegalupdates/30514)
-
----
-
-### 2026-11-28T09:03:07+00:00
-"Players' Prospects Can't Be Jeopardised": Supreme Court Allows Hockey India Polls on Dec 5
-https://www.verdictum.in/supreme-court/supreme-court-allows-hockey-india-polls-on-dec-5-1626665
-
-[Source Link](https://t.me/verdictumlegalupdates/30513)
-
----
-
-### 2026-11-28T08:32:46+00:00
-Supreme Court Refuses To Entertain Plea To Reduce Minimum Age For Contesting Elections
-https://www.verdictum.in/supreme-court/supreme-court-refuses-to-entertain-plea-to-reduce-minimum-age-for-contesting-elections-1626662
-
-[Source Link](https://t.me/verdictumlegalupdates/30512)
-
----
-
-### 2026-11-28T07:52:26+00:00
-Distribution Licence Cannot Continue In Perpetuity; Deemed Licensee Gets No Fresh 25-Year Term From Electricity Act Commencement: Supreme Court
-https://www.verdictum.in/supreme-court/state-of-uttar-pradesh-v-noida-power-company-limited-and-another-connected-matters-2026-insc-1286-1626659
-
-[Source Link](https://t.me/verdictumlegalupdates/30511)
-
----
-
-### 2026-11-28T07:02:45+00:00
-Loyal Consumers Likely To Be Misled: Delhi High Court Restrains iQ Gin's Look-Alike Bottle & Trade Dress
-https://www.verdictum.in/delhi-high-court/nao-spirits-and-beverages-private-limited-v-mohan-meakin-limited-gin-bottle-trade-dress-1626653
-
-[Source Link](https://t.me/verdictumlegalupdates/30510)
-
----
-
-### 2026-11-28T06:12:44+00:00
-Quantum of Sentence May Not Always Be Overbearing Consideration For Suspension Of Sentence; Gravity Of Crime May Take Precedence: Supreme Court
-https://www.verdictum.in/supreme-court/state-of-karnataka-v-vinay-rajashekharappa-kulkarni-2026-insc-1265-conviction-mla-murder-1626647
-
-[Source Link](https://t.me/verdictumlegalupdates/30509)
-
----
-
-### 2026-11-28T05:22:49+00:00
-Article 227 Constitution| High Court Can't Act Like Appellate Court Over Charity Commissioner's Reasoned Sanction For Sale Of Trust Land: Supreme Court
-https://www.verdictum.in/supreme-court/destini-realpro-developers-llp-formerly-known-as-ms-fenkin-infotech-llp-v-aniruddh-nikhil-makhecha-section-36-maharashtra-public-trusts-act-1950-1626644
-
-[Source Link](https://t.me/verdictumlegalupdates/30508)
 
 ---
 
