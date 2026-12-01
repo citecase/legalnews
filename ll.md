@@ -1,147 +1,146 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-11-30T05:12:57+00:00*
+*Last Updated: 2026-11-30T12:48:30+00:00*
 
 ---
 
-### 2026-11-30T05:12:57+00:00
-Dental Student Suicide: Kerala High Court Grants Anticipatory Bail To Accused College Principal, Associate Professor
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-dental-student-suicide-anticipatory-bail-560516
+### 2026-11-30T12:48:30+00:00
+Calcutta High Court Seeks State, ECI's Response On Plea Against Doorstep Police Verification Of Documents Of Voters Deleted During SIR
+https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-seeks-state-ecis-response-on-plea-against-doorstep-police-verification-of-documents-of-voters-deleted-during-sir-560645
 
-[Read on Telegram](https://t.me/livelawindia/125666)
-
----
-### 2026-11-30T05:17:37+00:00
-'Pursuing PhD Cannot Be Equated With Unemployment': Patna High Court Says Husband's Failure To Become Asst Prof Not Cruelty
-https://www.livelaw.in/high-court/patna-high-court/patna-high-court-husband-phd-working-cruelty-560521
-
-[Read on Telegram](https://t.me/livelawindia/125667)
+[Read on Telegram](https://t.me/livelawindia/125736)
 
 ---
-### 2026-11-30T05:24:57+00:00
-Calcutta High Court Refuses Urgent Hearing On Plea Alleging Police Forcing Residents To Sign Blank Paper, Submit Documents For SIR
-https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-refuses-urgent-hearing-on-plea-alleging-police-forcing-residents-to-sign-blank-paper-submit-documents-for-sir-560523
+### 2026-11-30T12:52:00+00:00
+Calcutta High Court Directs Issuance Of Provisional Domicile Certificate To Agniveer Aspirant Despite Mother's Name Deletion In SIR
+https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-directs-issuance-of-provisional-domicile-certificate-to-agniveer-aspirant-despite-mothers-name-deletion-in-sir-560648
 
-[Read on Telegram](https://t.me/livelawindia/125668)
-
----
-### 2026-11-30T05:28:17+00:00
-Support Person Vacancy At District Child Protection Unit, Tiruvannamalai
-https://www.livelaw.in/job-updates/support-person-vacancy-at-district-child-protection-unit-tiruvannamalai-560524
-
-[Read on Telegram](https://t.me/livelawindia/125669)
+[Read on Telegram](https://t.me/livelawindia/125737)
 
 ---
-### 2026-11-30T05:33:17+00:00
-Team Member Vacancy At Kotak Mahindra Bank Limited
-https://www.livelaw.in/job-updates/team-member-vacancy-at-kotak-mahindra-bank-limited-560525
+### 2026-11-30T13:03:00+00:00
+DDA Can't Cancel Flat Allotment For Non-Payment When Demand Letter Was Sent To Wrong Address: Delhi High Court
+https://www.livelaw.in/high-court/delhi-high-court/dda-cant-cancel-flat-allotment-for-non-payment-when-demand-letter-was-sent-to-wrong-address-delhi-high-court-560577
 
-[Read on Telegram](https://t.me/livelawindia/125670)
-
----
-### 2026-11-30T05:43:57+00:00
-Allahabad High Court Quashes UPPSC PCS 2025 Prelims Results For Wrong Application Of Reservation Policy
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-quashes-uppsc-pcs-preliminary-examination2025-result-560527
-
-[Read on Telegram](https://t.me/livelawindia/125671)
+[Read on Telegram](https://t.me/livelawindia/125738)
 
 ---
-### 2026-11-30T05:54:17+00:00
-Can't Stay Centre's Vande Mataram Notification, We've Said Those Who Don't Sing Mustn't Be Penalised : Supreme Court
-https://www.livelaw.in/top-stories/vande-mataram-supreme-court-refuses-to-stay-centres-notification-on-six-stanza-version-560532
+### 2026-11-30T13:30:50+00:00
+J&K Govt Establishes National Law University With Campus At Jammu
+https://www.livelaw.in/high-court/jammu-kashmir/jk-government-establishes-national-law-university-with-headquarters-at-budgam-and-campus-at-jammu-560651
 
-[Read on Telegram](https://t.me/livelawindia/125672)
-
----
-### 2026-11-30T05:57:47+00:00
-LiveLaw Madras High Court Weekly Roundup: November 23 - November 29, 2026
-https://www.livelaw.in/high-court/madras-high-court/madras-high-court-weekly-roundup-november-23-to-november-29-2026-560528
-
-[Read on Telegram](https://t.me/livelawindia/125673)
+[Read on Telegram](https://t.me/livelawindia/125739)
 
 ---
-### 2026-11-30T06:03:47+00:00
-Area Manager (HRM Legal) Vacancy At Tata Steel Limited
-https://www.livelaw.in/job-updates/area-manager-hrm-legal-vacancy-at-tata-steel-limited-560536
+### 2026-11-30T13:46:30+00:00
+'Extraordinary Ability': Allahabad High Court Orders Inquiry Into Cop's Claim Of Identifying Accused In Dark By Sound Of Firing
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-inquiry-cop-identifies-accused-sound-of-firing-560654
 
-[Read on Telegram](https://t.me/livelawindia/125674)
-
----
-### 2026-11-30T06:11:07+00:00
-Senior Executive (Legal) Vacancy At Tata AIA Life Insurance
-https://www.livelaw.in/job-updates/senior-executive-legal-vacancy-at-tata-aia-life-insurance-560539
-
-[Read on Telegram](https://t.me/livelawindia/125675)
+[Read on Telegram](https://t.me/livelawindia/125740)
 
 ---
-### 2026-11-30T06:20:47+00:00
-Calcutta High Court Releases Abhishek Banerjee's Plea Alleging Media Trial Over Leak Of Investigation Details By Probe Agencies
-https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-releases-abhishek-banerjees-plea-alleging-media-trial-over-leak-of-investigation-details-by-probe-agencies-560540
+### 2026-11-30T13:48:10+00:00
+Supreme Court Reserves Order On Pawan Khera's Plea Against Framing of Charges In Case Over 'Narendra Gautamdas Modi' Remark
+https://www.livelaw.in/top-stories/supreme-court-reserves-order-on-pawan-kheras-plea-against-framing-of-charges-in-case-over-narendra-gautamdas-modi-remark-560656
 
-[Read on Telegram](https://t.me/livelawindia/125676)
-
----
-### 2026-11-30T06:23:07+00:00
-Kolkata Corporation : Supreme Court Asks HC To Decide Delimitation Challenge Within 6 Weeks; Stays Election Notification Till Then
-https://www.livelaw.in/top-stories/kolkata-corporation-supreme-court-asks-hc-to-decide-delimitation-challenge-within-6-weeks-stays-election-notification-till-then-560541
-
-[Read on Telegram](https://t.me/livelawindia/125677)
+[Read on Telegram](https://t.me/livelawindia/125741)
 
 ---
-### 2026-11-30T06:33:08+00:00
-Participation In Selection Process Doesn't Bar Candidates From Challenging Its Constitutional Or Statutory Infirmities: Allahabad High Court
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-participation-selection-acceptance-prescribed-procedure-560529
+### 2026-11-30T13:55:10+00:00
+Kerala High Court Seeks Thanthri's Opinion On Transgender Woman's Entry Into Sabarimala
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-thanthris-opinion-entry-transgender-woman-sabarimala-560658
 
-[Read on Telegram](https://t.me/livelawindia/125678)
-
----
-### 2026-11-30T06:41:58+00:00
-Delimitation : Lok Sabha Special Session On Constitution Amendment Bill [Live Updates]
-https://www.livelaw.in/top-stories/delimitation-lok-sabha-special-session-on-constitution-amendment-bill-live-updates-560544
-
-[Read on Telegram](https://t.me/livelawindia/125679)
+[Read on Telegram](https://t.me/livelawindia/125742)
 
 ---
-### 2026-11-30T06:47:58+00:00
-When Delay Is Condoned For Reasons Other Than Explanation, It Falls Outside Section 5 Limitation Act : Supreme Court
-https://www.livelaw.in/top-stories/supreme-court-sets-aside-bombay-hc-order-condoning-delay-filing-second-appeal-560547
+### 2026-11-30T14:10:50+00:00
+Gujarat High Court Condones Delay In Challenging Waqf Board Order Replacing Mutawallis Without Serving Them Notice
+https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-condones-delay-plea-against-change-of-waqf-muttawalis-name-560659
 
-[Read on Telegram](https://t.me/livelawindia/125680)
-
----
-### 2026-11-30T06:48:58+00:00
-2026 LiveLaw (SC) 1225 | Shama Mehmood Ali & Ors v Shirin Tarannum & Ors
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1225-shama-mehmood-ali-ors-v-shirin-tarannum-ors-560548
-
-[Read on Telegram](https://t.me/livelawindia/125681)
+[Read on Telegram](https://t.me/livelawindia/125743)
 
 ---
-### 2026-11-30T06:52:58+00:00
-'Failure To Attach Copies Of Judgments No Ground To Reject Service Claims Without Examining Their Merits': Patna High Court
-https://www.livelaw.in/high-court/patna-high-court/patna-high-court-failure-attach-judgment-copies-reject-service-claims-560514
+### 2026-11-30T14:17:20+00:00
+Absence Of Police Complaint Against Spouse Can't By Itself Discredit Allegations Of Matrimonial Cruelty: Karnataka High Court
+https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-absence-police-complaint-disprove-cruelty-560660
 
-[Read on Telegram](https://t.me/livelawindia/125682)
-
----
-### 2026-11-30T07:12:48+00:00
-Jammu & Kashmir And Ladakh High Court Weekly Roundup
-November 23 – November 29, 2026
-https://www.livelaw.in/high-court/jammu-kashmir/jammu-kashmir-and-ladakh-high-court-weekly-roundupnovember-23-november-29-2026-560511
-
-[Read on Telegram](https://t.me/livelawindia/125683)
+[Read on Telegram](https://t.me/livelawindia/125744)
 
 ---
-### 2026-11-30T07:13:18+00:00
-LiveLaw Delhi High Court Weekly Round-Up: November 23 To November 29, 2026
-https://www.livelaw.in/high-court/delhi-high-court/livelaw-delhi-high-court-weekly-round-up-november-23-to-november-29-2026-560552
+### 2026-11-30T14:33:00+00:00
+Firecrackers In Search Of Concrete Regulatory Framework Within Constitution
+https://www.livelaw.in/articles/firecrackers-search-concrete-regulatory-framework-within-constitution-560642
 
-[Read on Telegram](https://t.me/livelawindia/125684)
+[Read on Telegram](https://t.me/livelawindia/125745)
 
 ---
-### 2026-11-30T07:19:59+00:00
-Supreme Court Urges High Courts To Ensure Timely Uploading Of Judgments/Orders
-https://www.livelaw.in/supreme-court/supreme-court-urges-high-courts-to-ensure-timely-uploading-of-judgmentsorders-560555
+### 2026-11-30T14:38:00+00:00
+AP High Court Refuses Compensation For Alleged Illegal Detention In Absence Of Proof Of Continuous Police Custody
+https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-compensation-alleged-illegal-detention-continuous-custody-proof-560661
 
-[Read on Telegram](https://t.me/livelawindia/125685)
+[Read on Telegram](https://t.me/livelawindia/125746)
+
+---
+### 2026-11-30T14:48:00+00:00
+State Can't Arbitrarily Reduce Stipend Of MBBS Graduates Midway Through Compulsory Govt Service: Karnataka High Court
+https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-restores-original-stipend-directs-state-pay-dues-560662
+
+[Read on Telegram](https://t.me/livelawindia/125747)
+
+---
+### 2026-11-30T14:52:20+00:00
+Feeling Of Betrayal Expressed By Husband In Suicide Note Can't Establish Wife's Intention To Abet Suicide: P&H High Court
+https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-quashes-suicide-case-against-wife-and-in-laws-after-11-years-560664
+
+[Read on Telegram](https://t.me/livelawindia/125748)
+
+---
+### 2026-11-30T14:57:20+00:00
+'Corruption Accused Entitled To Copy Of CD Containing Alleged Bribe Conversation With Complainant If Relied By Prosecution': Patna High Court
+https://www.livelaw.in/high-court/patna-high-court/patna-high-court-accused-entitled-cloned-copy-cd-alleged-bribe-conversation-560518
+
+[Read on Telegram](https://t.me/livelawindia/125749)
+
+---
+### 2026-11-30T15:17:50+00:00
+LiveLaw Rajasthan High Court Weekly Round-Up: November 23 - November 29, 2026
+https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-weekly-roundup-560668
+
+[Read on Telegram](https://t.me/livelawindia/125750)
+
+---
+### 2026-11-30T15:48:01+00:00
+CISF Personnel Not Allotted Govt Accommodation Entitled To Full HRA Irrespective Of Seniority Or Place Of Posting: Delhi High Court
+https://www.livelaw.in/high-court/delhi-high-court/cisf-personnel-not-allotted-govt-accommodation-entitled-to-full-hra-irrespective-of-seniority-or-place-of-posting-delhi-high-court-560579
+
+[Read on Telegram](https://t.me/livelawindia/125751)
+
+---
+### 2026-11-30T16:03:01+00:00
+Time-Barred Prayer For Declaration Doesn't Bar Recovery Of Possession Where Plaintiff's Title Is Undisputed: Delhi High Court
+https://www.livelaw.in/high-court/delhi-high-court/time-barred-prayer-for-declaration-doesnt-bar-recovery-of-possession-where-plaintiffs-title-is-undisputed-delhi-high-court-560581
+
+[Read on Telegram](https://t.me/livelawindia/125752)
+
+---
+### 2026-11-30T16:24:01+00:00
+LiveLaw Daily | HC Infrastructure Crisis | Vande Mataram | Hockey India Elections | & More
+https://www.livelaw.in/podcast/detention-supreme-court-legal-news-news-india-upsc-fcra-hockey-india-560683
+
+[Read on Telegram](https://t.me/livelawindia/125753)
+
+---
+### 2026-11-30T17:23:22+00:00
+District Judiciary Must Act Firmly Against Cops Disobeying Orders, Refer Matters For Contempt Action': Allahabad High Court
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-magistrates-police-disobeying-court-orders-contempt-action-560687
+
+[Read on Telegram](https://t.me/livelawindia/125754)
+
+---
+### 2026-11-30T18:17:12+00:00
+LiveLaw High Courts Daily Highlights: November 30, 2026
+https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-november-30-2026-560667
+
+[Read on Telegram](https://t.me/livelawindia/125755)
 
 ---
