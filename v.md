@@ -1,6 +1,110 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-11-30T08:12:37+00:00*
+*Last Updated: 2026-11-30T16:02:28+00:00*
+
+---
+
+### 2026-11-30T16:02:28+00:00
+Delimitation Explained| What It Is, Why It Was Postponed And Why It Is Now Due
+https://www.verdictum.in/columns/delimitation-explained-senior-advocate-sanjay-poddar-1626780
+
+[Source Link](https://t.me/verdictumlegalupdates/30546)
+
+---
+
+### 2026-11-30T15:32:47+00:00
+Obscene Songs With Vulgar Lyrics Easily Accessible To Children: Allahabad HC Seeks Response Of Google, Meta, Spotify & Others
+https://www.verdictum.in/allahabad-high-court/saanvi-singh-v-union-of-india-obscene-songs-vulgar-lyrics-accessible-children-1626778
+
+[Source Link](https://t.me/verdictumlegalupdates/30545)
+
+---
+
+### 2026-11-30T15:02:26+00:00
+Allahabad High Court Summons UP HRC Member Over Further Investigation Ordered By Computer Operator Posing As Law Officer
+https://www.verdictum.in/allahabad-high-court/sheetal-kumar-v-state-of-uttar-pradesh-and-three-others-human-rights-commission-1626776
+
+[Source Link](https://t.me/verdictumlegalupdates/30544)
+
+---
+
+### 2026-11-30T14:22:46+00:00
+Three-Month Default On Society Dues Triggers Election Disqualification Under MCS Act: Bombay High Court
+https://www.verdictum.in/bombay-high-court/sameer-lalit-kanodia-v-state-of-maharashtra-and-others-2026bhc-as46387-1626774
+
+[Source Link](https://t.me/verdictumlegalupdates/30543)
+
+---
+
+### 2026-11-30T13:42:24+00:00
+Section 106 BNSS Does Not Authorise Police To Transfer Seized Vehicle To Revenue Authorities For Action Under MLR Code Merely By Handing It Over: Bombay High Court
+https://www.verdictum.in/bombay-high-court/satish-krushnarao-gaidhane-v-superintendent-of-police-nagpur-rural-seized-vehicle-to-revenue-authorities-1626773
+
+[Source Link](https://t.me/verdictumlegalupdates/30542)
+
+---
+
+### 2026-11-30T13:03:04+00:00
+Can’t Quash Rape Case Based On Complainant’s Affidavit Sworn During Investigation Once Her Statement U/S.164-A CrPC Is Recorded: J&K And Ladakh High Court
+https://www.verdictum.in/jammu-ladakh-high-court/mohd-zafer-v-state-of-jk-cant-quash-chargesheet-rape-section-164-a-of-crpc-affidavit-rpc-1626772
+
+[Source Link](https://t.me/verdictumlegalupdates/30541)
+
+---
+
+### 2026-11-30T12:23:03+00:00
+Golden Aspiration Can Come True: Kerala High Court Allows Tribal Woman To Apply For Lawyer Enrolment After Deadline
+https://www.verdictum.in/kerala-high-court/radhika-kk-v-bar-council-of-kerala-golden-aspiration-tribal-woman-lawyer-enrolment-deadline-1626767
+
+[Source Link](https://t.me/verdictumlegalupdates/30540)
+
+---
+
+### 2026-11-30T11:53:02+00:00
+Additional Compensation U/S 23(1A) Land Acquisition Act Must Be Calculated From Local Public Notice Date: Supreme Court
+https://www.verdictum.in/supreme-court/the-executive-engineer-and-administrative-officer-v-kottaisamy-2026-insc-1291-1626766
+
+[Source Link](https://t.me/verdictumlegalupdates/30539)
+
+---
+
+### 2026-11-30T11:13:01+00:00
+Landlord Must Prove Service Of Notice To Seek Eviction For Rent Default, Partnership Alone Not Subletting: J&K And Ladakh High Court
+https://www.verdictum.in/jammu-ladakh-high-court/farooq-ahmad-sofi-v-ghulam-mohammad-bhat-jammu-and-kashmir-houses-and-shops-rent-control-act-1626763
+
+[Source Link](https://t.me/verdictumlegalupdates/30538)
+
+---
+
+### 2026-11-30T10:33:00+00:00
+Supreme Court Seeks Fresh Status Report From UP Govt On Progress Of Lakhimpur Kheri Case Trial
+https://www.verdictum.in/supreme-court/supreme-court-seeks-fresh-status-report-from-up-govt-on-progress-of-lakhimpur-kheri-case-trial-1626761
+
+[Source Link](https://t.me/verdictumlegalupdates/30537)
+
+---
+
+### 2026-11-30T10:02:59+00:00
+Apex Court Stays Kolkata Municipal Corporation Elections Till Decision By HC On Plea Against Delimitation
+https://www.verdictum.in/supreme-court/apex-court-stays-kolkata-municipal-corporation-elections-till-decision-by-hc-on-plea-against-delimitation-1626760
+
+[Source Link](https://t.me/verdictumlegalupdates/30536)
+
+---
+
+### 2026-11-30T09:32:38+00:00
+Aided Educational Institution Status Under Odisha Education Act Does Not Continue After Government Aid Ceases: Orissa High Court
+https://www.verdictum.in/orissa-high-court/saroj-chandra-behera-v-hindustan-aeronautics-limited-koraput-division-sunabeda-2-koraput-and-others-2026ohc283-db-1626758
+
+[Source Link](https://t.me/verdictumlegalupdates/30535)
+
+---
+
+### 2026-11-30T08:52:58+00:00
+High Court Order Cannot Be Collaterally Challenged Under Article 32 Constitution By Recasting Relief: Supreme Court
+https://www.verdictum.in/supreme-court/sheopujan-singh-sp-singh-v-union-of-india-kv-principal-seeking-recomputation-of-his-pension-1626747
+
+[Source Link](https://t.me/verdictumlegalupdates/30534)
 
 ---
 
@@ -57,110 +161,6 @@ Government Ban On TikTok App Does Not Make Mark Available To Others: Delhi High 
 https://www.verdictum.in/delhi-high-court/tiktok-ltd-v-sandeep-singh-govt-ban-on-tiktok-app-sewing-machine-maker-1626698
 
 [Source Link](https://t.me/verdictumlegalupdates/30527)
-
----
-
-### 2026-11-29T09:02:58+00:00
-Strong Suspicion Regarding Accused’s Involvement Is Sufficient To Negate Plea Of Discharge Even In Absence Of Prima Facie Material: Kerala High Court Reiterates
-https://www.verdictum.in/kerala-high-court/pm-rajan-v-state-of-kerala-2026ker87764-suspicion-accused-involvement-plea-discharge-1626697
-
-[Source Link](https://t.me/verdictumlegalupdates/30526)
-
----
-
-### 2026-11-29T07:32:17+00:00
-Court Cannot Grant Relief Neither Sought Nor Argued: Supreme Court Quashes Appointment Of BKTC As Trust Receiver
-https://www.verdictum.in/supreme-court/bktc-as-trust-receiver-court-cannot-grant-relief-neither-sought-1626690
-
-[Source Link](https://t.me/verdictumlegalupdates/30525)
-
----
-
-### 2026-11-29T06:02:16+00:00
-Fair Trial Not Confined To Accused, Victim Must Not Face Avoidable Hardship: Supreme Court Transfers Custodial Violence Case To Srinagar
-https://www.verdictum.in/supreme-court/khursheed-ahmad-chowhan-v-union-territory-of-j-and-k-custodial-violence-case-kupwara-to-srinagar-1626686
-
-[Source Link](https://t.me/verdictumlegalupdates/30524)
-
----
-
-### 2026-11-29T04:32:55+00:00
-Resignation As Director Before Issuance Of Cheque Not 'Exceptional Circumstance' For Exemption From Deposit U/s. 148 NI Act: Delhi High Court
-https://www.verdictum.in/delhi-high-court/2026-dhc-10483-rajesh-khanna-v-olam-agro-1626683
-
-[Source Link](https://t.me/verdictumlegalupdates/30523)
-
----
-
-### 2026-11-28T15:42:54+00:00
-State Has A Client’s Right To Choose Its Lawyers; May Replace Government Pleaders Subject To Statutory Rules: Kerala High Court
-https://www.verdictum.in/kerala-high-court/kr-rejith-kumar-v-district-collector-and-others-cw-renjith-r-and-another-v-state-of-kerala-and-others-2026ker88751-1626682
-
-[Source Link](https://t.me/verdictumlegalupdates/30522)
-
----
-
-### 2026-11-28T14:52:33+00:00
-Calcutta HC Quashes Speaker's Recognition Of Expelled TMC MLA Ritabrata Banerjee As Leader Of Opposition, Says Speaker Did Not Act Impartially
-https://www.verdictum.in/calcutta-high-court/quashes-speaker-recognition-expelled-tmc-mla-ritabrata-banerjee-1626681
-
-[Source Link](https://t.me/verdictumlegalupdates/30521)
-
----
-
-### 2026-11-28T14:02:53+00:00
-No Omnibus Personality Rights: Delhi High Court Restrains Unauthorised Merchandise Misusing Cricketer Abhishek Sharma’s Persona; Protects Lawful Satire
-https://www.verdictum.in/delhi-high-court/abhishek-sharma-v-ashok-kumar-and-others-2026dhc10534-personality-rights-1626680
-
-[Source Link](https://t.me/verdictumlegalupdates/30520)
-
----
-
-### 2026-11-28T13:12:32+00:00
-Courts Below Took ‘Textbook View’ That Ocular Evidence Prevails Over Medical Evidence: Supreme Court Sets Aside Murder Conviction
-https://www.verdictum.in/supreme-court/prabhu-singh-v-state-of-uttar-pradesh-2026-insc-1266-ocular-evidence-medical-evidence-murder-conviction-1626679
-
-[Source Link](https://t.me/verdictumlegalupdates/30519)
-
----
-
-### 2026-11-28T13:02:31+00:00
-Delhi High Court Issues Notice On Law Student's Plea Challenging BCI Circular That Restricts Internships To Vacations
-https://www.verdictum.in/delhi-high-court/law-student-bci-circular-restricts-internships-vacations-1626678
-
-[Source Link](https://t.me/verdictumlegalupdates/30518)
-
----
-
-### 2026-11-28T12:22:30+00:00
-Plea For Handwriting Expert At Argument Stage Meant Only To Delay Trial When Signature On Cheque Is Admitted: Madras High Court
-https://www.verdictum.in/madras-high-court/ms-allites-life-science-private-limited-and-another-v-ms-royal-agency-ni-act-1626674
-
-[Source Link](https://t.me/verdictumlegalupdates/30517)
-
----
-
-### 2026-11-28T11:32:50+00:00
-Subscription To Trade Association To Persuade Authorities To Favour Endosulfan Manufacture Not Deductible U/S 37(1) IT Act: Bombay High Court
-https://www.verdictum.in/bombay-high-court/sumitomo-chemical-india-limited-successor-in-interest-of-ms-excel-crop-care-limited-v-the-deputy-commissioner-of-income-tax-us-371-it-act-1626673
-
-[Source Link](https://t.me/verdictumlegalupdates/30516)
-
----
-
-### 2026-11-28T10:42:09+00:00
-DRT Can Execute Recovery Certificate Against Property Outside Its Local Limits, Transmission U/S 19(23) RDB Act Is A Judicial Discretion: Supreme Court
-https://www.verdictum.in/supreme-court/asst-general-manager-state-bank-of-india-v-s-loganathan-recovery-of-debts-and-bankruptcy-act-1993-1626669
-
-[Source Link](https://t.me/verdictumlegalupdates/30515)
-
----
-
-### 2026-11-28T09:53:08+00:00
-Wife's Qualification As Dentist No Ground To Deny  Maintenance: Madhya Pradesh High Court
-https://www.verdictum.in/madhya-pradesh-high-court/2026-mphc-gwl-33362-divorce-decree-acquittal-498a-1626667
-
-[Source Link](https://t.me/verdictumlegalupdates/30514)
 
 ---
 
