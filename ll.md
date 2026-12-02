@@ -1,146 +1,146 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-11-30T12:48:30+00:00*
+*Last Updated: 2026-12-01T13:03:16+00:00*
 
 ---
 
-### 2026-11-30T12:48:30+00:00
-Calcutta High Court Seeks State, ECI's Response On Plea Against Doorstep Police Verification Of Documents Of Voters Deleted During SIR
-https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-seeks-state-ecis-response-on-plea-against-doorstep-police-verification-of-documents-of-voters-deleted-during-sir-560645
+### 2026-12-01T13:03:16+00:00
+Drug Trafficking Through Organised Criminal Networks An Affront To National Security & Rule Of Law: P&H High Court
+https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-calls-for-utmost-strictness-in-drug-cases-560796
 
-[Read on Telegram](https://t.me/livelawindia/125736)
-
----
-### 2026-11-30T12:52:00+00:00
-Calcutta High Court Directs Issuance Of Provisional Domicile Certificate To Agniveer Aspirant Despite Mother's Name Deletion In SIR
-https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-directs-issuance-of-provisional-domicile-certificate-to-agniveer-aspirant-despite-mothers-name-deletion-in-sir-560648
-
-[Read on Telegram](https://t.me/livelawindia/125737)
+[Read on Telegram](https://t.me/livelawindia/125817)
 
 ---
-### 2026-11-30T13:03:00+00:00
-DDA Can't Cancel Flat Allotment For Non-Payment When Demand Letter Was Sent To Wrong Address: Delhi High Court
-https://www.livelaw.in/high-court/delhi-high-court/dda-cant-cancel-flat-allotment-for-non-payment-when-demand-letter-was-sent-to-wrong-address-delhi-high-court-560577
+### 2026-12-01T13:05:16+00:00
+Uttarakhand High Court Denies Protection To Couple, Notes Live-In Relationship Not Registered Under UCC
+https://www.livelaw.in/high-court/uttarakhand-high-court/uttarakhand-high-court-denies-protection-couple-livein-relationship-registered-ucc-560813
 
-[Read on Telegram](https://t.me/livelawindia/125738)
-
----
-### 2026-11-30T13:30:50+00:00
-J&K Govt Establishes National Law University With Campus At Jammu
-https://www.livelaw.in/high-court/jammu-kashmir/jk-government-establishes-national-law-university-with-headquarters-at-budgam-and-campus-at-jammu-560651
-
-[Read on Telegram](https://t.me/livelawindia/125739)
+[Read on Telegram](https://t.me/livelawindia/125818)
 
 ---
-### 2026-11-30T13:46:30+00:00
-'Extraordinary Ability': Allahabad High Court Orders Inquiry Into Cop's Claim Of Identifying Accused In Dark By Sound Of Firing
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-inquiry-cop-identifies-accused-sound-of-firing-560654
+### 2026-12-01T13:05:36+00:00
+Mere Social Media Contact With Person Linked To Terror Outfit Does Not Establish Terrorist Association: J&K&L High Court
+https://www.livelaw.in/high-court/jammu-kashmir/mere-social-media-contact-with-person-linked-to-terror-outfit-does-not-establish-terrorist-association-jk-high-court-quashes-psa-detention-560814
 
-[Read on Telegram](https://t.me/livelawindia/125740)
-
----
-### 2026-11-30T13:48:10+00:00
-Supreme Court Reserves Order On Pawan Khera's Plea Against Framing of Charges In Case Over 'Narendra Gautamdas Modi' Remark
-https://www.livelaw.in/top-stories/supreme-court-reserves-order-on-pawan-kheras-plea-against-framing-of-charges-in-case-over-narendra-gautamdas-modi-remark-560656
-
-[Read on Telegram](https://t.me/livelawindia/125741)
+[Read on Telegram](https://t.me/livelawindia/125819)
 
 ---
-### 2026-11-30T13:55:10+00:00
-Kerala High Court Seeks Thanthri's Opinion On Transgender Woman's Entry Into Sabarimala
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-thanthris-opinion-entry-transgender-woman-sabarimala-560658
+### 2026-12-01T13:41:06+00:00
+How Did Indian Oil Adani Gas Get Access To Affidavit Not Yet On Court Record? Delhi High Court Summons Senior Official
+https://www.livelaw.in/high-court/delhi-high-court/how-did-indian-oil-adani-gas-get-access-to-affidavit-not-yet-on-court-record-delhi-high-court-summons-senior-official-560817
 
-[Read on Telegram](https://t.me/livelawindia/125742)
-
----
-### 2026-11-30T14:10:50+00:00
-Gujarat High Court Condones Delay In Challenging Waqf Board Order Replacing Mutawallis Without Serving Them Notice
-https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-condones-delay-plea-against-change-of-waqf-muttawalis-name-560659
-
-[Read on Telegram](https://t.me/livelawindia/125743)
+[Read on Telegram](https://t.me/livelawindia/125820)
 
 ---
-### 2026-11-30T14:17:20+00:00
-Absence Of Police Complaint Against Spouse Can't By Itself Discredit Allegations Of Matrimonial Cruelty: Karnataka High Court
-https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-absence-police-complaint-disprove-cruelty-560660
+### 2026-12-01T13:42:26+00:00
+Failure To Object In Written Statement Not Waiver Of Statutory Notice U/S 80 CPC: Bombay High Court
+https://www.livelaw.in/high-court/bombay-high-court/failure-to-object-in-written-statement-no-waiver-of-statutory-notice-560811
 
-[Read on Telegram](https://t.me/livelawindia/125744)
-
----
-### 2026-11-30T14:33:00+00:00
-Firecrackers In Search Of Concrete Regulatory Framework Within Constitution
-https://www.livelaw.in/articles/firecrackers-search-concrete-regulatory-framework-within-constitution-560642
-
-[Read on Telegram](https://t.me/livelawindia/125745)
+[Read on Telegram](https://t.me/livelawindia/125821)
 
 ---
-### 2026-11-30T14:38:00+00:00
-AP High Court Refuses Compensation For Alleged Illegal Detention In Absence Of Proof Of Continuous Police Custody
-https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-compensation-alleged-illegal-detention-continuous-custody-proof-560661
+### 2026-12-01T13:49:46+00:00
+Supreme Court Approves Extradition Of Man To UK For Trial In 2010 Murder Case
+https://www.livelaw.in/top-stories/supreme-court-kanwarjeet-singh-batth-extradition-united-kingdom-murder-case-section-7-extradition-act-rival-versions-assessment-mini-trial-560819
 
-[Read on Telegram](https://t.me/livelawindia/125746)
-
----
-### 2026-11-30T14:48:00+00:00
-State Can't Arbitrarily Reduce Stipend Of MBBS Graduates Midway Through Compulsory Govt Service: Karnataka High Court
-https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-restores-original-stipend-directs-state-pay-dues-560662
-
-[Read on Telegram](https://t.me/livelawindia/125747)
+[Read on Telegram](https://t.me/livelawindia/125822)
 
 ---
-### 2026-11-30T14:52:20+00:00
-Feeling Of Betrayal Expressed By Husband In Suicide Note Can't Establish Wife's Intention To Abet Suicide: P&H High Court
-https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-quashes-suicide-case-against-wife-and-in-laws-after-11-years-560664
+### 2026-12-01T13:51:06+00:00
+CMRL-Exalogic Case | Three Associates Of Former Minister Mohammed Riyas Summoned Only As Witnesses: ED Tells Kerala High Court
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-cmrl-exalogic-ed-investigation-summons-560820
 
-[Read on Telegram](https://t.me/livelawindia/125748)
-
----
-### 2026-11-30T14:57:20+00:00
-'Corruption Accused Entitled To Copy Of CD Containing Alleged Bribe Conversation With Complainant If Relied By Prosecution': Patna High Court
-https://www.livelaw.in/high-court/patna-high-court/patna-high-court-accused-entitled-cloned-copy-cd-alleged-bribe-conversation-560518
-
-[Read on Telegram](https://t.me/livelawindia/125749)
+[Read on Telegram](https://t.me/livelawindia/125823)
 
 ---
-### 2026-11-30T15:17:50+00:00
-LiveLaw Rajasthan High Court Weekly Round-Up: November 23 - November 29, 2026
-https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-weekly-roundup-560668
+### 2026-12-01T13:55:46+00:00
+Woman Journalist Wanted To Become 'Famous', Accused ACP Vivek Bhagat Of Sexual Assault To Gain Public Sympathy: Delhi Police Tells Court
+https://www.livelaw.in/news-updates/woman-journalist-wanted-to-become-famous-accused-acp-vivek-bhagat-of-sexual-assault-to-gain-public-sympathy-delhi-police-tells-court-560821
 
-[Read on Telegram](https://t.me/livelawindia/125750)
-
----
-### 2026-11-30T15:48:01+00:00
-CISF Personnel Not Allotted Govt Accommodation Entitled To Full HRA Irrespective Of Seniority Or Place Of Posting: Delhi High Court
-https://www.livelaw.in/high-court/delhi-high-court/cisf-personnel-not-allotted-govt-accommodation-entitled-to-full-hra-irrespective-of-seniority-or-place-of-posting-delhi-high-court-560579
-
-[Read on Telegram](https://t.me/livelawindia/125751)
+[Read on Telegram](https://t.me/livelawindia/125824)
 
 ---
-### 2026-11-30T16:03:01+00:00
-Time-Barred Prayer For Declaration Doesn't Bar Recovery Of Possession Where Plaintiff's Title Is Undisputed: Delhi High Court
-https://www.livelaw.in/high-court/delhi-high-court/time-barred-prayer-for-declaration-doesnt-bar-recovery-of-possession-where-plaintiffs-title-is-undisputed-delhi-high-court-560581
+### 2026-12-01T13:59:46+00:00
+Bidders Who Accept EOI And SOP Framework Cannot Later Challenge Its Category-Based Prioritisation: J&K&L High Court
+https://www.livelaw.in/high-court/jammu-kashmir/bidders-who-accept-eoi-and-sop-framework-cannot-later-challenge-its-category-based-prioritisation-jk-high-court-560823
 
-[Read on Telegram](https://t.me/livelawindia/125752)
-
----
-### 2026-11-30T16:24:01+00:00
-LiveLaw Daily | HC Infrastructure Crisis | Vande Mataram | Hockey India Elections | & More
-https://www.livelaw.in/podcast/detention-supreme-court-legal-news-news-india-upsc-fcra-hockey-india-560683
-
-[Read on Telegram](https://t.me/livelawindia/125753)
+[Read on Telegram](https://t.me/livelawindia/125825)
 
 ---
-### 2026-11-30T17:23:22+00:00
-District Judiciary Must Act Firmly Against Cops Disobeying Orders, Refer Matters For Contempt Action': Allahabad High Court
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-magistrates-police-disobeying-court-orders-contempt-action-560687
+### 2026-12-01T14:07:16+00:00
+Periodic Welfare Visits, Phone Calls, Nodal Officers: Karnataka High Court Directs Police To Develop Mechanism To Protect Senior Citizens
+https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-directs-state-police-undertake-periodic-welfare-visits-senior-citizens-560822
 
-[Read on Telegram](https://t.me/livelawindia/125754)
+[Read on Telegram](https://t.me/livelawindia/125826)
 
 ---
-### 2026-11-30T18:17:12+00:00
-LiveLaw High Courts Daily Highlights: November 30, 2026
-https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-november-30-2026-560667
+### 2026-12-01T14:08:16+00:00
+Jammu & Kashmir And Ladakh High Court Monthly Digest: November 2026
+https://www.livelaw.in/high-court/jammu-kashmir/jammu-and-kashmir-and-ladakh-high-court-monthly-digest-november-2026-560807
 
-[Read on Telegram](https://t.me/livelawindia/125755)
+[Read on Telegram](https://t.me/livelawindia/125827)
+
+---
+### 2026-12-01T14:16:56+00:00
+Supreme Court Dismisses Plea To Declare That PIL Judgments Can't Be Binding On Public At Large
+https://www.livelaw.in/top-stories/supreme-court-dismisses-plea-to-declare-that-pil-judgments-cant-be-binding-on-public-at-large-560825
+
+[Read on Telegram](https://t.me/livelawindia/125828)
+
+---
+### 2026-12-01T14:32:36+00:00
+Auditors As Gatekeepers: From Professional Negligence To Securities Law Liability
+https://www.livelaw.in/articles/auditors-gatekeepers-professional-negligence-securities-law-liability-560753
+
+[Read on Telegram](https://t.me/livelawindia/125829)
+
+---
+### 2026-12-01T14:52:46+00:00
+Response To Corruption Allegations Is In Discharge Of Official Duty; Prior Sanction Mandatory U/S 197 CrPC: J&K&L High Court
+https://www.livelaw.in/high-court/jammu-kashmir/official-reply-furnished-in-response-to-corruption-allegations-is-act-in-discharge-of-official-duty-prior-sanction-under-section-197-crpc-mandatory-jk-high-court-560809
+
+[Read on Telegram](https://t.me/livelawindia/125830)
+
+---
+### 2026-12-01T14:56:27+00:00
+Supreme Court Suo Motu Initiates Contempt Proceedings Against Advocate Mathews Nedumpara Over Uploading Hearing Clips
+https://www.livelaw.in/top-stories/supreme-court-suo-motu-initiates-contempt-proceedings-against-mathews-nedumpara-over-defying-bar-on-uploading-hearing-clips-560827
+
+[Read on Telegram](https://t.me/livelawindia/125831)
+
+---
+### 2026-12-01T15:06:06+00:00
+Delimitation : Lok Sabha Passes Constitution 132nd Amendment Bill By 363-166
+https://www.livelaw.in/top-stories/delimitation-lok-sabha-passes-constitution-132nd-amendment-bill-by-363-166-560828
+
+[Read on Telegram](https://t.me/livelawindia/125832)
+
+---
+### 2026-12-01T15:35:57+00:00
+'Foreigner Also Entitled To Fundamental Right To Travel Abroad' : Supreme Court Relaxes Bail Condition Of Singapore Accused
+https://www.livelaw.in/top-stories/supreme-court-article-21-right-to-travel-abroad-available-to-foreigners-singapore-citizen-9-criminal-cases-allowed-to-travel-560831
+
+[Read on Telegram](https://t.me/livelawindia/125833)
+
+---
+### 2026-12-01T15:42:20+00:00
+MP High Court Order Indicates Use Of AI Prompt
+https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-indicates-use-of-ai-to-draft-order-560833
+
+[Read on Telegram](https://t.me/livelawindia/125834)
+
+---
+### 2026-12-01T16:39:27+00:00
+'One Judge Says Something, Another Overturns': UP CM Yogi On Allahabad High Court Quashing UPPSC Results
+https://www.livelaw.in/news-updates/yogi-allahabad-hc-uppsc-exam-cancellation-recruitment-560844
+
+[Read on Telegram](https://t.me/livelawindia/125835)
+
+---
+### 2026-12-01T21:34:08+00:00
+LiveLaw High Courts Daily Highlights: December 01, 2026
+https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-01-2026-560850
+
+[Read on Telegram](https://t.me/livelawindia/125836)
 
 ---
