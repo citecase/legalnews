@@ -1,146 +1,146 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-01T13:03:16+00:00*
+*Last Updated: 2026-12-02T15:38:56+00:00*
 
 ---
 
-### 2026-12-01T13:03:16+00:00
-Drug Trafficking Through Organised Criminal Networks An Affront To National Security & Rule Of Law: P&H High Court
-https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-calls-for-utmost-strictness-in-drug-cases-560796
+### 2026-12-02T15:38:56+00:00
+CJI Surya Kant, Supreme Court Judges Perform Groundbreaking Ceremony For New Lawyers' Chambers, Arbitration And Mediation Centreas
+https://www.livelaw.in/top-stories/cji-surya-kant-supreme-court-judges-perform-groundbreaking-ceremony-for-new-lawyers-chambers-arbitration-and-mediation-centreas-561013
 
-[Read on Telegram](https://t.me/livelawindia/125817)
-
----
-### 2026-12-01T13:05:16+00:00
-Uttarakhand High Court Denies Protection To Couple, Notes Live-In Relationship Not Registered Under UCC
-https://www.livelaw.in/high-court/uttarakhand-high-court/uttarakhand-high-court-denies-protection-couple-livein-relationship-registered-ucc-560813
-
-[Read on Telegram](https://t.me/livelawindia/125818)
+[Read on Telegram](https://t.me/livelawindia/125930)
 
 ---
-### 2026-12-01T13:05:36+00:00
-Mere Social Media Contact With Person Linked To Terror Outfit Does Not Establish Terrorist Association: J&K&L High Court
-https://www.livelaw.in/high-court/jammu-kashmir/mere-social-media-contact-with-person-linked-to-terror-outfit-does-not-establish-terrorist-association-jk-high-court-quashes-psa-detention-560814
+### 2026-12-02T15:46:06+00:00
+Steering Clients Towards Settlement Important Part Of Advocacy : CJI Surya Kant To Advocates
+https://www.livelaw.in/top-stories/steering-clients-towards-settlement-important-part-of-advocacy-cji-surya-kant-to-advocates-561014
 
-[Read on Telegram](https://t.me/livelawindia/125819)
-
----
-### 2026-12-01T13:41:06+00:00
-How Did Indian Oil Adani Gas Get Access To Affidavit Not Yet On Court Record? Delhi High Court Summons Senior Official
-https://www.livelaw.in/high-court/delhi-high-court/how-did-indian-oil-adani-gas-get-access-to-affidavit-not-yet-on-court-record-delhi-high-court-summons-senior-official-560817
-
-[Read on Telegram](https://t.me/livelawindia/125820)
+[Read on Telegram](https://t.me/livelawindia/125931)
 
 ---
-### 2026-12-01T13:42:26+00:00
-Failure To Object In Written Statement Not Waiver Of Statutory Notice U/S 80 CPC: Bombay High Court
-https://www.livelaw.in/high-court/bombay-high-court/failure-to-object-in-written-statement-no-waiver-of-statutory-notice-560811
+### 2026-12-02T17:01:36+00:00
+Democracy Measured Not Just By Regular Elections But By Citizens' Say In Governance : CJI Surya Kant
+https://www.livelaw.in/top-stories/democracy-measured-not-just-by-regular-elections-but-by-citizens-say-in-governance-cji-surya-kant-561019
 
-[Read on Telegram](https://t.me/livelawindia/125821)
-
----
-### 2026-12-01T13:49:46+00:00
-Supreme Court Approves Extradition Of Man To UK For Trial In 2010 Murder Case
-https://www.livelaw.in/top-stories/supreme-court-kanwarjeet-singh-batth-extradition-united-kingdom-murder-case-section-7-extradition-act-rival-versions-assessment-mini-trial-560819
-
-[Read on Telegram](https://t.me/livelawindia/125822)
+[Read on Telegram](https://t.me/livelawindia/125932)
 
 ---
-### 2026-12-01T13:51:06+00:00
-CMRL-Exalogic Case | Three Associates Of Former Minister Mohammed Riyas Summoned Only As Witnesses: ED Tells Kerala High Court
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-cmrl-exalogic-ed-investigation-summons-560820
+### 2026-12-03T02:21:53+00:00
+LiveLaw Daily | Tahir Hussain Bail | BCI Law College Advisory | Rajasthan Bar Polls & More
+https://www.livelaw.in/podcast/bar-council-of-india-delhi-riots-law-students-supreme-court-india-news-legal-upsc-judiciary-clat-561020
 
-[Read on Telegram](https://t.me/livelawindia/125823)
-
----
-### 2026-12-01T13:55:46+00:00
-Woman Journalist Wanted To Become 'Famous', Accused ACP Vivek Bhagat Of Sexual Assault To Gain Public Sympathy: Delhi Police Tells Court
-https://www.livelaw.in/news-updates/woman-journalist-wanted-to-become-famous-accused-acp-vivek-bhagat-of-sexual-assault-to-gain-public-sympathy-delhi-police-tells-court-560821
-
-[Read on Telegram](https://t.me/livelawindia/125824)
+[Read on Telegram](https://t.me/livelawindia/125933)
 
 ---
-### 2026-12-01T13:59:46+00:00
-Bidders Who Accept EOI And SOP Framework Cannot Later Challenge Its Category-Based Prioritisation: J&K&L High Court
-https://www.livelaw.in/high-court/jammu-kashmir/bidders-who-accept-eoi-and-sop-framework-cannot-later-challenge-its-category-based-prioritisation-jk-high-court-560823
+### 2026-12-03T03:29:53+00:00
+Calcutta High Court Sets Aside Bank Employee's Removal, Says Unintentional Error Without Mala Fide Intent Not Misconduct
+https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-sets-aside-bank-employees-removal-says-unintentional-error-without-mala-fide-intent-not-misconduct-561021
 
-[Read on Telegram](https://t.me/livelawindia/125825)
-
----
-### 2026-12-01T14:07:16+00:00
-Periodic Welfare Visits, Phone Calls, Nodal Officers: Karnataka High Court Directs Police To Develop Mechanism To Protect Senior Citizens
-https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-directs-state-police-undertake-periodic-welfare-visits-senior-citizens-560822
-
-[Read on Telegram](https://t.me/livelawindia/125826)
+[Read on Telegram](https://t.me/livelawindia/125934)
 
 ---
-### 2026-12-01T14:08:16+00:00
-Jammu & Kashmir And Ladakh High Court Monthly Digest: November 2026
-https://www.livelaw.in/high-court/jammu-kashmir/jammu-and-kashmir-and-ladakh-high-court-monthly-digest-november-2026-560807
+### 2026-12-03T04:15:03+00:00
+Assistant Professor (Law) Vacancy At National Law School Of India University (NLSIU)
+https://www.livelaw.in/job-updates/assistant-professor-law-vacancy-at-national-law-school-of-india-university-nlsiu-561024
 
-[Read on Telegram](https://t.me/livelawindia/125827)
-
----
-### 2026-12-01T14:16:56+00:00
-Supreme Court Dismisses Plea To Declare That PIL Judgments Can't Be Binding On Public At Large
-https://www.livelaw.in/top-stories/supreme-court-dismisses-plea-to-declare-that-pil-judgments-cant-be-binding-on-public-at-large-560825
-
-[Read on Telegram](https://t.me/livelawindia/125828)
+[Read on Telegram](https://t.me/livelawindia/125935)
 
 ---
-### 2026-12-01T14:32:36+00:00
-Auditors As Gatekeepers: From Professional Negligence To Securities Law Liability
-https://www.livelaw.in/articles/auditors-gatekeepers-professional-negligence-securities-law-liability-560753
+### 2026-12-03T04:25:23+00:00
+Law Clerk Vacancy At Principal Seat, Gauhati High Court, Guwahati
+https://www.livelaw.in/job-updates/law-clerk-vacancy-at-principal-seat-gauhati-high-court-guwahati-561025
 
-[Read on Telegram](https://t.me/livelawindia/125829)
-
----
-### 2026-12-01T14:52:46+00:00
-Response To Corruption Allegations Is In Discharge Of Official Duty; Prior Sanction Mandatory U/S 197 CrPC: J&K&L High Court
-https://www.livelaw.in/high-court/jammu-kashmir/official-reply-furnished-in-response-to-corruption-allegations-is-act-in-discharge-of-official-duty-prior-sanction-under-section-197-crpc-mandatory-jk-high-court-560809
-
-[Read on Telegram](https://t.me/livelawindia/125830)
+[Read on Telegram](https://t.me/livelawindia/125936)
 
 ---
-### 2026-12-01T14:56:27+00:00
-Supreme Court Suo Motu Initiates Contempt Proceedings Against Advocate Mathews Nedumpara Over Uploading Hearing Clips
-https://www.livelaw.in/top-stories/supreme-court-suo-motu-initiates-contempt-proceedings-against-mathews-nedumpara-over-defying-bar-on-uploading-hearing-clips-560827
+### 2026-12-03T04:26:04+00:00
+Empanelment Of Senior Advocates Vacancy At District Collector, Krishnagiri District
+https://www.livelaw.in/job-updates/empanelment-of-senior-advocates-vacancy-at-district-collector-krishnagiri-district-561026
 
-[Read on Telegram](https://t.me/livelawindia/125831)
-
----
-### 2026-12-01T15:06:06+00:00
-Delimitation : Lok Sabha Passes Constitution 132nd Amendment Bill By 363-166
-https://www.livelaw.in/top-stories/delimitation-lok-sabha-passes-constitution-132nd-amendment-bill-by-363-166-560828
-
-[Read on Telegram](https://t.me/livelawindia/125832)
+[Read on Telegram](https://t.me/livelawindia/125937)
 
 ---
-### 2026-12-01T15:35:57+00:00
-'Foreigner Also Entitled To Fundamental Right To Travel Abroad' : Supreme Court Relaxes Bail Condition Of Singapore Accused
-https://www.livelaw.in/top-stories/supreme-court-article-21-right-to-travel-abroad-available-to-foreigners-singapore-citizen-9-criminal-cases-allowed-to-travel-560831
+### 2026-12-03T04:32:24+00:00
+Manager (Ethics Team) Vacancy At Deloitte Shared Services India LLP
+https://www.livelaw.in/job-updates/manager-ethics-team-vacancy-at-deloitte-shared-services-india-llp-561029
 
-[Read on Telegram](https://t.me/livelawindia/125833)
-
----
-### 2026-12-01T15:42:20+00:00
-MP High Court Order Indicates Use Of AI Prompt
-https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-indicates-use-of-ai-to-draft-order-560833
-
-[Read on Telegram](https://t.me/livelawindia/125834)
+[Read on Telegram](https://t.me/livelawindia/125938)
 
 ---
-### 2026-12-01T16:39:27+00:00
-'One Judge Says Something, Another Overturns': UP CM Yogi On Allahabad High Court Quashing UPPSC Results
-https://www.livelaw.in/news-updates/yogi-allahabad-hc-uppsc-exam-cancellation-recruitment-560844
+### 2026-12-03T04:39:44+00:00
+Judicial Passivity, When Constitutional Limitations Are Threatened, Is Dangerous: Justice BV Nagarathna
+https://www.livelaw.in/top-stories/judicial-passivity-when-constitutional-limitations-are-threatened-is-dangerous-justice-bv-nagarathna-561030
 
-[Read on Telegram](https://t.me/livelawindia/125835)
+[Read on Telegram](https://t.me/livelawindia/125939)
 
 ---
-### 2026-12-01T21:34:08+00:00
-LiveLaw High Courts Daily Highlights: December 01, 2026
-https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-01-2026-560850
+### 2026-12-03T04:47:04+00:00
+Adjournment Requests For Filing Counter Affidavits, Rejoinders Cannot Be Made By Circulation Of Letters : Supreme Court
+https://www.livelaw.in/supreme-court/adjournment-requests-for-filing-counter-affidavits-rejoinders-cannot-be-made-by-circulation-of-letters-supreme-court-561031
 
-[Read on Telegram](https://t.me/livelawindia/125836)
+[Read on Telegram](https://t.me/livelawindia/125940)
+
+---
+### 2026-12-03T04:48:04+00:00
+2026 LiveLaw (SC) 1242 | Irshad Khan & Ors. v. State of U.P.
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1242-irshad-khan-ors-v-state-of-up-561032
+
+[Read on Telegram](https://t.me/livelawindia/125941)
+
+---
+### 2026-12-03T04:51:24+00:00
+LiveLaw Allahabad High Court Monthly Digest: November 2026 [Citations 905 - 1001]
+https://www.livelaw.in/round-ups/monthly/livelaw-allahabad-high-court-monthly-digest-november-2026-citations-905-1001-561033
+
+[Read on Telegram](https://t.me/livelawindia/125942)
+
+---
+### 2026-12-03T04:56:24+00:00
+Sabarimala Gold Theft: Kerala High Court Disapproves Of Delay In Granting Prosecution Sanction Against Accused Officials
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-sabarimala-gold-theft-investigation-561035
+
+[Read on Telegram](https://t.me/livelawindia/125943)
+
+---
+### 2026-12-03T04:58:44+00:00
+Zubeen Garg Death Case: Guwahati Court Directs Accused Manager's Business Partner To Deposit ₹1.10 Crore Allegedly Siphoned From Singer
+https://www.livelaw.in/news-updates/guwahati-court-directs-accused-managers-business-partner-to-deposit-of-110-crore-561036
+
+[Read on Telegram](https://t.me/livelawindia/125944)
+
+---
+### 2026-12-03T05:16:35+00:00
+BREAKING | Supreme Court Declines To Restrain 7 Rajya Sabha MPs Who Switched From AAP To BJP From Delimitation Bill Vote
+https://www.livelaw.in/top-stories/supreme-court-declines-to-restrain-7-rajya-sabha-mps-who-switched-from-aap-to-bjp-from-delimitation-bill-vote-561037
+
+[Read on Telegram](https://t.me/livelawindia/125945)
+
+---
+### 2026-12-03T06:10:05+00:00
+Supreme Court Dismisses Plea To Ban 'Ramayan' Movie For Alleged Distortion Of Ancient Epic
+https://www.livelaw.in/top-stories/supreme-court-dismisses-plea-to-ban-ramayan-movie-for-alleged-distortion-of-ancient-epic-561039
+
+[Read on Telegram](https://t.me/livelawindia/125946)
+
+---
+### 2026-12-03T06:14:25+00:00
+Punjab & Haryana High Court Quashes 2011 Defamation Case Against Former Tribune Editors, Says News Reports Were Fair & Made In Good Faith
+https://www.livelaw.in/high-court/punjab-and-haryana-high-court/unjab-haryana-high-court-quashes-2011-defamation-case-against-tribune-editors-561040
+
+[Read on Telegram](https://t.me/livelawindia/125947)
+
+---
+### 2026-12-03T06:19:25+00:00
+MP High Court Issues Notice To BJP MLA On Plea Seeking Probe Into Alleged Forgery Of Caste Certificate To Seek Reservation Benefits
+https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-issues-notice-plea-against-bjp-mla-gautam-tetwal-in-alleged-fabricated-caste-certificate-561041
+
+[Read on Telegram](https://t.me/livelawindia/125948)
+
+---
+### 2026-12-03T06:38:55+00:00
+'Pedestrian Safety Not Considered Enough In Road Planning, Traffic Regulation': Kerala High Court In Suo-Motu Plea Over Road Safety
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-road-safety-pedestrians-pathways-margins-561047
+
+[Read on Telegram](https://t.me/livelawindia/125949)
 
 ---
