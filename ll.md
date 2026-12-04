@@ -1,146 +1,146 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-03T14:51:17+00:00*
+*Last Updated: 2026-12-04T11:38:17+00:00*
 
 ---
 
-### 2026-12-03T14:51:17+00:00
-LiveLaw Daily | Delimitation Vote Plea | Facebook Contempt Case | Dhruv Rathee Warrant & More
-https://www.livelaw.in/podcast/dhruv-rathee-zubeen-garg-supreme-court-delimitation-parliament-law-upsc-clat-judiciary-561131
+### 2026-12-04T11:38:17+00:00
+Lifetime Right Of Residence In Gift Deed Includes Right To Maintenance: Bombay High Court Revokes Gift To Son For Neglecting Elderly Father
+https://www.livelaw.in/high-court/bombay-high-court/lifetime-right-residence-gift-deed-includes-right-to-maintenance-561168
 
-[Read on Telegram](https://t.me/livelawindia/125990)
-
----
-### 2026-12-03T15:13:08+00:00
-Voluntary Donation Of Land In Lieu Of Family Member's Employment Defeats Later Claim For Compensation: J&K&L High Court
-https://www.livelaw.in/high-court/jammu-kashmir/voluntary-donation-of-land-in-lieu-of-a-family-members-employment-defeats-later-claim-for-compensation-jk-high-court-561111
-
-[Read on Telegram](https://t.me/livelawindia/125991)
+[Read on Telegram](https://t.me/livelawindia/126034)
 
 ---
-### 2026-12-03T15:32:28+00:00
-MP High Court Denies Bail To Three Accused In Indore Municipal Corporation 'Fake' Bill Case
-https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-rejects-bail-of-men-in-imc-fake-bill-scam-under-pmla-561034
+### 2026-12-04T11:41:17+00:00
+In Extraordinary Move, Supreme Court Suspends Sentence Man Despite No Appeal, Notes He Wasn't Released Despite Two Bail Orders
+https://www.livelaw.in/top-stories/in-extraordinary-move-supreme-court-suspends-sentence-man-despite-no-appeal-notes-he-wasnt-released-despite-two-bail-orders-561232
 
-[Read on Telegram](https://t.me/livelawindia/125992)
-
----
-### 2026-12-03T15:47:18+00:00
-Kerala High Court Reserves Verdict In Jiostar's Plea Against Halt Of Webseries 'Anali' Allegedly Based On Koodathayi Murders
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-anali-jiostar-hotstar-jolly-joseph-koodathayi-561139
-
-[Read on Telegram](https://t.me/livelawindia/125993)
+[Read on Telegram](https://t.me/livelawindia/126035)
 
 ---
-### 2026-12-03T15:47:28+00:00
-Electricity Distribution Company Cannot Charge Commercial Tariff Contrary To Its Own Circular: Bombay High Court Orders Refund
-https://www.livelaw.in/high-court/bombay-high-court/electricity-distribution-company-cannot-charge-commercial-tariff-contrary-own-circular-560810
+### 2026-12-04T12:02:47+00:00
+Glorified Drinking' : P&H High Court Restrains Exhibition Of "Madirapan" Song From Salman Khan's Maatrubhumi Movie
+https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-restrains-exhibition-of-madirapan-song-from-salman-khans-matrabhumi-movie-561235
 
-[Read on Telegram](https://t.me/livelawindia/125994)
-
----
-### 2026-12-03T16:12:18+00:00
-Citing Delimitation Bill Passage, Petitioner Seeks Early Hearing Of Plea In Supreme Court Challenging CEC Gyanesh Kumar's Appointment
-https://www.livelaw.in/top-stories/citing-delimitation-bill-passage-petitioner-seeks-early-hearing-of-plea-in-supreme-court-against-cec-gyanesh-kumar-561141
-
-[Read on Telegram](https://t.me/livelawindia/125995)
+[Read on Telegram](https://t.me/livelawindia/126036)
 
 ---
-### 2026-12-03T17:39:18+00:00
-UP Officer Claims To Be On Medical Rest, Photos Show Him At Minister's Meeting; Allahabad High Court Mulls Criminal Contempt
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-criminal-contempt-up-officer-false-affidavit-561149
+### 2026-12-04T12:08:27+00:00
+Law Graduate Can't Be 'So Spineless' To Resign Under Coercion: High Court Rejects Ex-NLU Tripura Registrar's Plea To Withdraw Resignation
+https://www.livelaw.in/high-court/tripura-high-court/tripura-high-court-rejects-ex-nlu-registrarwithdraw-resignation-561237
 
-[Read on Telegram](https://t.me/livelawindia/125996)
-
----
-### 2026-12-04T03:11:03+00:00
-Bilkis Bano Moves Supreme Court, Says Convicts Granted Bail Without Hearing Her
-https://www.livelaw.in/top-stories/bilkis-bano-moves-supreme-court-says-convicts-granted-bail-without-hearing-her-561150
-
-[Read on Telegram](https://t.me/livelawindia/125997)
+[Read on Telegram](https://t.me/livelawindia/126037)
 
 ---
-### 2026-12-04T05:21:34+00:00
-Supreme Court Dismisses Plea Against Award Of Dharavi Redevelopment Project To Adani Group
-https://www.livelaw.in/top-stories/supreme-court-dismisses-plea-against-award-of-dharavi-redevelopment-project-to-adani-group-561155
+### 2026-12-04T12:14:27+00:00
+Kerala High Court Reserves Verdict On Maintainability Of Election Petition Challenging Priyanka Gandhi's Wayanad Victory
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-election-petition-priyanka-gandhi-congress-561238
 
-[Read on Telegram](https://t.me/livelawindia/125998)
-
----
-### 2026-12-04T05:22:34+00:00
-Senior Project Associate (Legal) Vacancy At Intelligent Communication Systems India Limited [Walk-In-Interview]
-https://www.livelaw.in/job-updates/senior-project-associate-legal-vacancy-at-intelligent-communication-systems-india-limited-561156
-
-[Read on Telegram](https://t.me/livelawindia/125999)
+[Read on Telegram](https://t.me/livelawindia/126038)
 
 ---
-### 2026-12-04T05:26:14+00:00
-No Proposal For AIIMS In Keralam Till 2031 : Centre Tells High Court
-https://www.livelaw.in/high-court/kerala-high-court/no-proposal-for-aiims-in-keralam-till-2031-centre-tells-high-court-561157
+### 2026-12-04T12:45:57+00:00
+Mere Possibility Of Losing Elected Office, Adverse Impact On Political Career Not Enough To Stay Conviction: Allahabad High Court
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-political-career-loss-elected-office-stay-conviction-561249
 
-[Read on Telegram](https://t.me/livelawindia/126000)
-
----
-### 2026-12-04T05:28:14+00:00
-Case Worker Vacancy At Sakhi One Stop Centre, District Sakti (Chhattisgarh)
-https://www.livelaw.in/job-updates/case-worker-vacancy-at-sakhi-one-stop-centre-district-sakti-chhattisgarh-561158
-
-[Read on Telegram](https://t.me/livelawindia/126001)
+[Read on Telegram](https://t.me/livelawindia/126039)
 
 ---
-### 2026-12-04T05:57:25+00:00
-UPPSC PCS Prelims 2026 | Allahabad High Court Refuses To Stay December 6 Examination
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-uppsc-pcs-prelims-december-6-2026-561162
+### 2026-12-04T13:14:18+00:00
+After Supreme Court Rap, Haryana Takes Action Against Officials Over Negligence In Handling Of Unidentified Body
+https://www.livelaw.in/top-stories/after-supreme-court-rap-haryana-takes-action-against-officials-over-negligence-in-handling-of-unidentified-body-561256
 
-[Read on Telegram](https://t.me/livelawindia/126002)
-
----
-### 2026-12-04T06:03:05+00:00
-Motor Accident Tribunal Cannot Reject Medical Board's Valid Disability Certificate Without Seeking Re-Assessment: Gauhati High Court
-https://www.livelaw.in/high-court/gauhati-high-court/gauhati-high-court-motor-accident-tribunal-disability-certificate-561163
-
-[Read on Telegram](https://t.me/livelawindia/126003)
+[Read on Telegram](https://t.me/livelawindia/126040)
 
 ---
-### 2026-12-04T06:15:25+00:00
-Revenue Authority Lacking Jurisdiction Cannot Record Findings On Merits Of Property Dispute: J&K&L High Court
-https://www.livelaw.in/high-court/jammu-kashmir/revenue-authority-lacking-jurisdiction-cannot-record-findings-on-merits-of-property-dispute-jkl-high-court-561170
+### 2026-12-04T13:15:18+00:00
+Gauhati High Court Seeks Assam Govt's Response Over Pending State Waqf Board Constitution
+https://www.livelaw.in/high-court/gauhati-high-court/gauhati-high-court-seeks-assam-govts-response-over-pending-state-waqf-board-constitution-561257
 
-[Read on Telegram](https://t.me/livelawindia/126004)
-
----
-### 2026-12-04T06:32:35+00:00
-Similarity Between Police Dossier & Detention Grounds Does Not Establish Non-Application Of Mind: J&K&L High Court Upholds Preventive Detention
-https://www.livelaw.in/high-court/jammu-kashmir/similarity-between-police-dossier-and-detention-grounds-does-not-establish-non-application-of-mind-jkl-high-court-upholds-preventive-detention-561165
-
-[Read on Telegram](https://t.me/livelawindia/126005)
+[Read on Telegram](https://t.me/livelawindia/126041)
 
 ---
-### 2026-12-04T06:44:55+00:00
-'What Message Does Scene Of Soldiers Drinking At Border Send?' HC Questions 'Maatrubhumi' Film Song; Makers Seek Time To Make Changes
-https://www.livelaw.in/high-court/punjab-and-haryana-high-court/madirapan-song-row-ph-high-court-asks-what-message-soldiers-drinking-scene-sends-salman-khan-films-says-film-released-today-seeks-time-to-do-needful-561173
+### 2026-12-04T13:32:48+00:00
+Mere Expression Of Love Or Desire To Marry In Absence Of Intent Not Sexual Harassment In Under POCSO Act: Karnataka High Court
+https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-mere-expression-love-desire-marry-sexual-harassment-pocso-act-561193
 
-[Read on Telegram](https://t.me/livelawindia/126006)
-
----
-### 2026-12-04T07:06:55+00:00
-Income Tax | Supreme Court Asks High Courts To Defer Judgment On Whether JAO Can Issue Reassessment Notices
-https://www.livelaw.in/top-stories/income-tax-supreme-court-asks-high-courts-to-defer-judgment-on-whether-jao-can-issue-reassessment-notices-561179
-
-[Read on Telegram](https://t.me/livelawindia/126007)
+[Read on Telegram](https://t.me/livelawindia/126042)
 
 ---
-### 2026-12-04T07:19:46+00:00
-Allahabad High Court Expunges Single Judge's Remarks On Conduct Of Former UPPSC Chairman Sanjay Shrinet
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-expunges-remarks-sanjay-shrinet-conduct-561181
+### 2026-12-04T14:20:58+00:00
+Encounter Philosophy Is Criminal Philosophy; Police Excesses Have Become Worse In 2026 : Justice Ujjal Bhuyan
+https://www.livelaw.in/top-stories/justice-ujjal-bhuyan-human-rights-justice-kt-desai-lecture-561266
 
-[Read on Telegram](https://t.me/livelawindia/126008)
+[Read on Telegram](https://t.me/livelawindia/126043)
 
 ---
-### 2026-12-04T07:21:46+00:00
-Bombay High Court Directs Centre To Decide Plea By Vithabai Narayangaonkar's Kin To Revoke 'Eetha' Movie's CBFC Certification
-https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-eetha-movie-cbfc-certification-561182
+### 2026-12-04T14:22:58+00:00
+MP High Court Issues Notice On PIL Seeking Probe By Expert Panel Into Allegations Of Asbestos Contamination In Kymore
+https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-pil-over-alleged-asbestos-contamination-in-kymore-561213
 
-[Read on Telegram](https://t.me/livelawindia/126009)
+[Read on Telegram](https://t.me/livelawindia/126044)
+
+---
+### 2026-12-04T14:32:38+00:00
+UAN Is Not A Safety Net: EPFO 3.0 And Statutory Design For Gig Workers
+https://www.livelaw.in/articles/uan-safety-net-epfo-statutory-design-gig-workers-561214
+
+[Read on Telegram](https://t.me/livelawindia/126045)
+
+---
+### 2026-12-04T14:49:38+00:00
+Labour Court Can't Examine Validity Of Disciplinary Termination When Reference Confined To Legality Of Retrenchment: Tripura High Court
+https://www.livelaw.in/high-court/tripura-high-court/tripura-high-court-labour-court-disciplinary-termination-561267
+
+[Read on Telegram](https://t.me/livelawindia/126046)
+
+---
+### 2026-12-04T14:51:18+00:00
+Kerala High Court Directs State Govt To Release Funds For Establishing Four NDPS Courts
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-government-release-funds-four-ndps-courts-compliance-report-561268
+
+[Read on Telegram](https://t.me/livelawindia/126047)
+
+---
+### 2026-12-04T15:52:28+00:00
+Bilkis Bano Moves Supreme Court, Says Convicts Granted Bail Without Hearing Her|Here's What Happened
+https://www.livelaw.in/videos/bilkis-bano-supreme-court-remission-gujarat-riots-india-news-legal-upsc-judiciary-gujarat-561272
+
+[Read on Telegram](https://t.me/livelawindia/126048)
+
+---
+### 2026-12-04T16:02:38+00:00
+LiveLaw Daily | Bilkis Bano Plea | UBT MPs Merger | Akriti Chaudhary Exams & More
+https://www.livelaw.in/podcast/supreme-court-national-flag-india-news-aiims-kerala-clat-judiciary-upsc-legal-news-561274
+
+[Read on Telegram](https://t.me/livelawindia/126049)
+
+---
+### 2026-12-04T16:55:17+00:00
+BREAKING| Supreme Court Constitutes 5-Judge Constitution Bench To Hear Challenge To Election Commission Appointments Act
+https://www.livelaw.in/top-stories/supreme-court-constitutes-5-judge-constitution-bench-to-hear-challenge-to-election-commission-appointments-act-561278
+
+[Read on Telegram](https://t.me/livelawindia/126050)
+
+---
+### 2026-12-04T17:13:09+00:00
+Maternity Leave For Third Child Cannot Be Denied If First Child Was Born Before Joining Govt Service: Rajasthan High Court
+https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-maternity-leave-3rd-child-denied-1st-child-born-before-joining-service-561281
+
+[Read on Telegram](https://t.me/livelawindia/126051)
+
+---
+### 2026-12-04T17:21:09+00:00
+NEET-UG 2026 | Allahabad High Court Declares Over 91% Reservation In Four UP Govt Medical Colleges Void
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-neet-ug-2026-91-percent-reservation-up-medical-colleges-561282
+
+[Read on Telegram](https://t.me/livelawindia/126052)
+
+---
+### 2026-12-04T17:43:59+00:00
+Enhancement Of Penalties Will Be Considered In New Anti-Ragging Statute: State Informs Kerala High Court
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-penalties-ragging-enacting-new-statute-561283
+
+[Read on Telegram](https://t.me/livelawindia/126053)
 
 ---
