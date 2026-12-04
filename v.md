@@ -1,6 +1,110 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-12-03T07:52:19+00:00*
+*Last Updated: 2026-12-04T07:44:37+00:00*
+
+---
+
+### 2026-12-04T07:44:37+00:00
+Post Commenting On Congress Manifesto Does Not Attract Offence U/S 153A IPC: Karnataka High Court Quashes FIR Against BJP Social Media Convenor
+https://www.verdictum.in/karnataka-high-court/prashant-makanur-v-the-state-of-karnataka-through-malleshwaram-police-station-bjp-social-media-convenor-congress-manifesto-1627040
+
+[Source Link](https://t.me/verdictumlegalupdates/30608)
+
+---
+
+### 2026-12-04T04:32:14+00:00
+Muslim Man’s Second Marriage During Subsistence Of First One Does Not Attract Bigamy Offence U/S 494 IPC: Calcutta High Court
+https://www.verdictum.in/calcutta-high-court/ismail-and-others-v-state-of-west-bengal-and-another-2026chc-as2102-1627019
+
+[Source Link](https://t.me/verdictumlegalupdates/30607)
+
+---
+
+### 2026-12-03T16:03:09+00:00
+Asking Defaulting Borrower To Repay Admitted Debt While Lender Pursues Statutory Remedies Is Not Abetment Of Suicide: Madras High Court
+https://www.verdictum.in/madras-high-court/mayandi-v-the-state-of-tamil-nadu-represented-by-the-inspector-of-police-rajathani-police-station-defaulting-borrower-to-repay-suicide-1627002
+
+[Source Link](https://t.me/verdictumlegalupdates/30606)
+
+---
+
+### 2026-12-03T15:22:48+00:00
+Acquittal In Criminal Case Filed By Spouse Cannot Support Divorce Plea Based On Cruelty Unless Complaint Is Shown To Be False: Bombay High Court
+https://www.verdictum.in/bombay-high-court/vsb-v-ssv-2026bhc-aug56279-db-mental-cruelty-divorce-false-complaint-1627001
+
+[Source Link](https://t.me/verdictumlegalupdates/30605)
+
+---
+
+### 2026-12-03T14:32:47+00:00
+Father’s Long Residence With One Son Does Not By Itself Prove Undue Influence Over Settlement Deed: Madras High Court
+https://www.verdictum.in/madras-high-court/r-raja-kumar-and-others-v-r-thaivannai-ammal-and-others-settlement-deed-1626999
+
+[Source Link](https://t.me/verdictumlegalupdates/30604)
+
+---
+
+### 2026-12-03T13:43:06+00:00
+Attack On ED Officials In Kerala: Supreme Court Issues Notice On Plea Challenging Bail To Accused
+https://www.verdictum.in/supreme-court/attack-on-ed-officials-in-kerala-supreme-court-issues-notice-on-plea-challenging-bail-to-accused-1626998
+
+[Source Link](https://t.me/verdictumlegalupdates/30603)
+
+---
+
+### 2026-12-03T12:53:05+00:00
+Empty LPG Cylinders Are Not "Packing Materials" Under Karnataka Tax on Entry of Goods Act: Supreme Court
+https://www.verdictum.in/supreme-court/ms-indian-oil-corporation-limited-v-state-of-karnataka-2026-insc-1311-1626994
+
+[Source Link](https://t.me/verdictumlegalupdates/30602)
+
+---
+
+### 2026-12-03T12:02:24+00:00
+Protection Must Extend Beyond Responding To Complaint After Offence: Karnataka High Court Directs Police To Frame Mechanism For Elderly Living Alone
+https://www.verdictum.in/karnataka-high-court/jayamma-s-v-state-by-jnanabharathi-police-mechanism-for-elderly-living-alone-1626992
+
+[Source Link](https://t.me/verdictumlegalupdates/30601)
+
+---
+
+### 2026-12-03T11:23:03+00:00
+Second FIR On Same Transaction Barred Even If Investigation Under First FIR Was Stayed: Gujarat High Court
+https://www.verdictum.in/gujarat-high-court/jagdishbhai-thakorbhai-desai-v-state-of-gujarat-two-firs-over-alleged-false-agriculturist-status-1626991
+
+[Source Link](https://t.me/verdictumlegalupdates/30600)
+
+---
+
+### 2026-12-03T10:33:03+00:00
+Supreme Court Dismisses Plea Challenging Certification Of Movie 'Ramayana: Rise Of A Legend'
+https://www.verdictum.in/supreme-court/supreme-court-dismisses-plea-challenging-certification-of-movie-ramayana-rise-of-a-legend-1626990
+
+[Source Link](https://t.me/verdictumlegalupdates/30599)
+
+---
+
+### 2026-12-03T10:03:02+00:00
+Supreme Court Refuses To Restrain 7 AAP Rajya Sabha MPs Who Joined BJP From Voting On Delimitation Bills
+https://www.verdictum.in/supreme-court/supreme-court-refuses-to-restrain-7-aap-rajya-sabha-mps-who-joined-bjp-from-voting-on-delimitation-bills-1626989
+
+[Source Link](https://t.me/verdictumlegalupdates/30598)
+
+---
+
+### 2026-12-03T09:33:01+00:00
+Forged Certificate Vitiates Appointment At Root; Regular Departmental Enquiry Not Mandatory For Termination: Chhattisgarh High Court
+https://www.verdictum.in/chhattisgarh-high-court/lakhan-lal-patel-v-state-of-chhattisgarh-2026cghc48940-forged-certificates-departmental-enquiry-1626985
+
+[Source Link](https://t.me/verdictumlegalupdates/30597)
+
+---
+
+### 2026-12-03T08:42:20+00:00
+Investigation Defect Raised At Early Stage Can Be Cured Through Reinvestigation Without Declining Cognizance: Supreme Court
+https://www.verdictum.in/supreme-court/shivmurat-saket-v-state-of-madhya-pradesh-and-another-2026-insc-1312-1626975
+
+[Source Link](https://t.me/verdictumlegalupdates/30596)
 
 ---
 
@@ -57,110 +161,6 @@ Assistant Vacany At Kerala High Court
 https://www.verdictum.in/job-updates/assistant-vacany-at-kerala-high-court-1626929
 
 [Source Link](https://t.me/verdictumlegalupdates/30589)
-
----
-
-### 2026-12-02T15:33:08+00:00
-Allahabad High Court Issues Contempt Notice Over Social Media Post Calling Judges Corruptible & Advocates Their Brokers
-https://www.verdictum.in/allahabad-high-court/suo-moto-v-sanjeev-tandon-notice-social-media-post-judges-corruptible-advocates-brokers-1626938
-
-[Source Link](https://t.me/verdictumlegalupdates/30588)
-
----
-
-### 2026-12-02T15:02:47+00:00
-Where Victim Does Not Allege Penetration And Medical Evidence Shows No Sign, It Cannot Be Inferred On Surmises: Supreme Court
-https://www.verdictum.in/supreme-court/dilip-kumar-v-state-of-bihar-and-another-2026-insc-1309-rape-penetration-1626933
-
-[Source Link](https://t.me/verdictumlegalupdates/30587)
-
----
-
-### 2026-12-02T14:32:26+00:00
-Section 106 Kerala Land Reforms Act Protection Does Not Survive Expiry Of Lease: Supreme Court Directs BPCL To Vacate Petrol Pump Site
-https://www.verdictum.in/supreme-court/vp-muhammed-ayoob-v-ms-bharat-petroleum-corporation-limited-ors-neutral-citation-2026-insc-1304-1626932
-
-[Source Link](https://t.me/verdictumlegalupdates/30586)
-
----
-
-### 2026-12-02T14:02:25+00:00
-TET Exemption Available Only If Teacher Held NCTE Minimum Qualifications At Time Of Recruitment: Supreme Court
-https://www.verdictum.in/supreme-court/the-state-of-tripura-v-sajal-deb-2026-insc-1306-tet-exemption-teacher-ncte-1626931
-
-[Source Link](https://t.me/verdictumlegalupdates/30585)
-
----
-
-### 2026-12-02T13:33:09+00:00
-Being "Hale And Hearty" Not A Ground To Deny Back Wages After Reinstatement: Delhi High Court
-https://www.verdictum.in/delhi-high-court/avijeet-mullick-v-union-of-india-through-the-chief-secretary-ministry-of-social-justice-and-empowerment-women-safety-at-workplace-1626928
-
-[Source Link](https://t.me/verdictumlegalupdates/30584)
-
----
-
-### 2026-12-02T13:02:28+00:00
-Railways Tribunal Cannot Presume Murder To Deny Compensation For Death On Track: Bombay High Court Allows Claimant's Appeal
-https://www.verdictum.in/bombay-high-court/anjali-hanmant-kadav-v-union-of-india-headless-body-found-near-track-with-railway-grease-bruises-1626927
-
-[Source Link](https://t.me/verdictumlegalupdates/30583)
-
----
-
-### 2026-12-02T12:22:27+00:00
-Prior Sanction Required To Prosecute Public Servant For Allegedly Defamatory Official Communication: J&K And Ladakh High Court
-https://www.verdictum.in/jammu-ladakh-high-court/dilshad-khan-v-shabir-ahmed-shah-prosecution-public-servant-defamation-1626924
-
-[Source Link](https://t.me/verdictumlegalupdates/30582)
-
----
-
-### 2026-12-02T11:42:36+00:00
-Waiver U/S 80 CPC Notice Must Be Express At Time Of Institution Of Suit, Silence In Written Statement Not Enough: Bombay High Court
-https://www.verdictum.in/bombay-high-court/ms-harsh-advertising-a-proprietary-firm-through-vikram-fatehchandka-v-state-of-maharashtra-through-office-of-the-section-officer-section-80-cpc-1626920
-
-[Source Link](https://t.me/verdictumlegalupdates/30581)
-
----
-
-### 2026-12-02T11:42:25+00:00
-States Cannot Alter Empanelment Proposal Without Leave: Supreme Court Issues Directions To States For Appointment Of DGPs
-https://www.verdictum.in/supreme-court/prakash-singh-ors-v-union-of-india-ors-2026-insc-1304-dgp-appointments-1626921
-
-[Source Link](https://t.me/verdictumlegalupdates/30580)
-
----
-
-### 2026-12-02T11:02:24+00:00
-Daughter-In-Law’s Right To Residence Does Not Confer Ownership Of In-Laws’ House Or Right To Acquire Title To Property: Delhi High Court
-https://www.verdictum.in/delhi-high-court/rg-v-divisional-commissioner-delhi-ors-2026dhc10635-right-to-residence-1626919
-
-[Source Link](https://t.me/verdictumlegalupdates/30579)
-
----
-
-### 2026-12-02T10:53:04+00:00
-Attempts To Mislead Court: Kerala High Court Imposes ₹3.5 Lakh Costs On Litigant For Suppressing Earlier Writ Petitions
-https://www.verdictum.in/kerala-high-court/2026-ker-87959-mohamed-basheer-v-perinthalmanna-1626918
-
-[Source Link](https://t.me/verdictumlegalupdates/30578)
-
----
-
-### 2026-12-02T10:05:03+00:00
-Foreign Entity Maintaining Only A Liaison Office In India Is Not A 'Foreign Company' U/S 2(42) Of Companies Act: Delhi High Court
-https://www.verdictum.in/delhi-high-court/2026-dhc-10614-spalsh-international-v-registrar-1626917
-
-[Source Link](https://t.me/verdictumlegalupdates/30577)
-
----
-
-### 2026-12-02T09:22:42+00:00
-Withdrawal Of Admitted Criminal Appeal Can Be Allowed In Exceptional Cases By Invoking Inherent Powers: Delhi High Court
-https://www.verdictum.in/delhi-high-court/krishan-kumar-malhi-v-state-nct-of-delhi-code-of-criminal-procedure-kidnapping-for-ransom-case-1626903
-
-[Source Link](https://t.me/verdictumlegalupdates/30576)
 
 ---
 
