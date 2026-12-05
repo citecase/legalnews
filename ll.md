@@ -1,147 +1,146 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-05T03:36:33+00:00*
+*Last Updated: 2026-12-05T09:03:04+00:00*
 
 ---
 
-### 2026-12-05T03:36:33+00:00
-2026 LiveLaw (SC 1245 | Karanartham Viramah Foundation v Union of India & Ors
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1245-karanartham-viramah-foundation-v-union-of-india-ors-561287
+### 2026-12-05T09:03:04+00:00
+Amendment To Gallantry Awards Rules Does Not Apply Retrospectively To Awards Conferred Before 1994 Cut Off Date: Rajasthan High Court
+https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-denies-cash-reward-land-benefits-army-general-conferred-yudh-seva-medal-561322
 
-[Read on Telegram](https://t.me/livelawindia/126057)
-
----
-### 2026-12-05T04:33:03+00:00
-Amending Dead: Section 147A And Afterlife Of Income-Tax Act
-https://www.livelaw.in/articles/amending-dead-section147a-afterlife-income-tax-act-561215
-
-[Read on Telegram](https://t.me/livelawindia/126058)
+[Read on Telegram](https://t.me/livelawindia/126086)
 
 ---
-### 2026-12-05T04:33:13+00:00
-Parties To Specific Performance Suit Referred To Lok Adalat Entitled To Challenge Award: AP High Court
-https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-lok-adalat-award-challenged-settlement-parties-561260
+### 2026-12-05T09:13:04+00:00
+'Omission From CBI Chargesheet Is Not Judicial Discharge': Calcutta High Court Allows PMLA Proceedings To Continue
+https://www.livelaw.in/high-court/calcutta-high-court/omission-from-cbi-chargesheet-is-not-judicial-discharge-calcutta-high-court-allows-pmla-proceedings-to-continue-561305
 
-[Read on Telegram](https://t.me/livelawindia/126059)
-
----
-### 2026-12-05T04:37:03+00:00
-Research Officer (Law) Vacancy At Central Electricity Regulatory Commission
-https://www.livelaw.in/job-updates/research-officer-law-vacancy-at-central-electricity-regulatory-commission-561291
-
-[Read on Telegram](https://t.me/livelawindia/126060)
+[Read on Telegram](https://t.me/livelawindia/126087)
 
 ---
-### 2026-12-05T04:38:03+00:00
-Support Person Vacancy At District Child Protection Unit, Virudhunagar
-https://www.livelaw.in/job-updates/support-person-vacancy-at-district-child-protection-unit-virudhunagar-561292
+### 2026-12-05T09:32:44+00:00
+Custodial Deaths :Why Bereaved Families Must Receive Police Station CCTV Footage
+https://www.livelaw.in/articles/custodial-deaths-bereaved-families-receive-certified-copies-police-station-cctv-footage-561328
 
-[Read on Telegram](https://t.me/livelawindia/126061)
-
----
-### 2026-12-05T04:38:43+00:00
-Assistant Project Manager Vacancy At Indian Institute Of Technology, Kanpur
-https://www.livelaw.in/job-updates/assistant-project-manager-vacancy-at-indian-institute-of-technology-kanpur-561293
-
-[Read on Telegram](https://t.me/livelawindia/126062)
+[Read on Telegram](https://t.me/livelawindia/126088)
 
 ---
-### 2026-12-05T04:39:13+00:00
-Telangana High Court Quashes Case Against Four Over Pro-Palestine Protest; Says FIR, Cognizance Order Were Without Jurisdiction
-https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-quashes-case-youth-pro-palestine-protest-disruptions-561294
+### 2026-12-05T09:52:55+00:00
+Lingamalai Not Mere Geographical Formation, Physical Representation Of Lord Shiva: Madras High Court Orders Removal Of Cross
+https://www.livelaw.in/high-court/madras-high-court/madras-high-court-lingamalai-representation-of-lord-shiva-remove-unuthorised-cross-561330
 
-[Read on Telegram](https://t.me/livelawindia/126063)
-
----
-### 2026-12-05T04:39:43+00:00
-General Counsellor Vacancy At Mediation & Conciliation Centre, District Legal Services Authority, Panipat
-https://www.livelaw.in/job-updates/general-counsellor-vacancy-at-mediation-conciliation-centre-district-legal-services-authority-panipat-561295
-
-[Read on Telegram](https://t.me/livelawindia/126064)
+[Read on Telegram](https://t.me/livelawindia/126089)
 
 ---
-### 2026-12-05T04:54:23+00:00
-Principal Research Associate, Research Associate, And Research Assistant Vacancy At Dharmashastra National Law University, Jabalpur
-https://www.livelaw.in/job-updates/principal-research-associate-research-associate-and-research-assistant-vacancy-at-dharmashastra-national-law-university-jabalpur-561296
+### 2026-12-05T11:10:35+00:00
+Bombay High Court Restrains Meta From Deleting, Suspending Instagram Videos On World Hindu Congress Event
+https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-meta-restrains-world-hindu-congress-event-instagram-videos-561344
 
-[Read on Telegram](https://t.me/livelawindia/126065)
-
----
-### 2026-12-05T05:14:13+00:00
-21-Day Winter Internship Programme For Law Students Commences At Madhya Pradesh State Legal Services Authority
-https://www.livelaw.in/news-updates/21-day-winter-internship-programme-for-law-students-commences-at-madhya-pradesh-state-legal-services-authority-561299
-
-[Read on Telegram](https://t.me/livelawindia/126066)
+[Read on Telegram](https://t.me/livelawindia/126090)
 
 ---
-### 2026-12-05T05:19:13+00:00
-Christian Cross On Government Land Is Encroachment, Authorities Not Taking Action Out Of Fear Of Offending Minority: Madras High Court
-https://www.livelaw.in/high-court/madras-high-court/madras-high-court-illegal-cross-government-land-authorities-no-action-fear-offending-minority-561300
+### 2026-12-05T11:29:55+00:00
+Meghalaya High Court Grants Interim Anticipatory Bail To State Minister Sanbor Shullai Booked In Sexual Assault Case
+https://www.livelaw.in/high-court/meghalaya-high-court/meghalaya-high-court-interim-bail-to-state-minister-sanbor-shullai-booked-sexual-assault-case-561349
 
-[Read on Telegram](https://t.me/livelawindia/126067)
-
----
-### 2026-12-05T05:32:23+00:00
-Telangana High Court Summons Jangaon Collector For Passing Revenue Order Allegedly Using Artificial Intelligence
-https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-summons-jangaon-district-collector-passing-quasi-judicial-orders-ai-561297
-
-[Read on Telegram](https://t.me/livelawindia/126068)
+[Read on Telegram](https://t.me/livelawindia/126091)
 
 ---
-### 2026-12-05T05:32:33+00:00
-#TheLawChallenge
- : A Weekly Quiz For The Legally Curious By LiveLaw & QShala, Attractive Prizes For Winners
-https://www.livelaw.in/top-stories/livelaw-and-qshala-weekly-quiz-561302
+### 2026-12-05T11:53:45+00:00
+Accused's Acquaintance With Victim's Family Enough To Presume Knowledge Of Tribal Identity: Telangana High Court Upholds SC/ST Act Charges
+https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-refuses-discharge-accused-sc-st-act-charges-561352
 
-[Read on Telegram](https://t.me/livelawindia/126069)
-
----
-### 2026-12-05T05:37:33+00:00
-Calcutta High Court Orders Action Against Judicial Officer For 'Complete Abdication Of Duty' Over Copying Earlier Order
-https://www.livelaw.in/high-court/calcutta-high-court/complete-abdication-of-duty-by-judge-who-copied-earlier-order-calcutta-high-court-sets-aside-28-crore-land-acquisition-award-561303
-
-[Read on Telegram](https://t.me/livelawindia/126070)
+[Read on Telegram](https://t.me/livelawindia/126092)
 
 ---
-### 2026-12-05T05:38:33+00:00
-Modern Law College, Pune To Organise National Legal Fest 'Vidhi-Manthan 3.0' From December 21
-https://www.livelaw.in/lawschool/competitions/modern-law-college-pune-to-organise-national-legal-fest-vidhi-manthan-30-from-december-21-561304
+### 2026-12-05T12:10:05+00:00
+Modification Of Tender Conditions Can't Be Presumed To Be Malicious Per Se : Supreme Court
+https://www.livelaw.in/supreme-court/modification-of-tender-conditions-cant-be-presumed-to-be-malicious-per-se-supreme-court-561353
 
-[Read on Telegram](https://t.me/livelawindia/126071)
-
----
-### 2026-12-05T05:46:23+00:00
-Salman Khan Films Moves Supreme Court Against High Court Order Barring 'Madirapan' Song In Maatrubhumi Movie
-https://www.livelaw.in/top-stories/salman-khan-films-moves-supreme-court-against-high-court-order-barring-madirapan-song-in-maatrubhumi-movie-561307
-
-[Read on Telegram](https://t.me/livelawindia/126072)
+[Read on Telegram](https://t.me/livelawindia/126093)
 
 ---
-### 2026-12-05T05:55:23+00:00
-'Lokayukta Has No Statutory Authority To Direct Salary Or Pension Deductions For Maintenance': Patna High Court
-https://www.livelaw.in/high-court/patna-high-court/patna-high-court-lokayukta-statutory-authority-direct-salary-pension-deductions-maintenance-561312
+### 2026-12-05T12:12:45+00:00
+2026 LiveLaw (SC) 1246 |  Seclink Technologies Corporation v. State of Maharashtra & Ors.
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1246-seclink-technologies-corporation-v-state-of-maharashtra-ors-561355
 
-[Read on Telegram](https://t.me/livelawindia/126073)
-
----
-### 2026-12-05T06:06:24+00:00
-Principal Private Secretary, Assistant Director, And Hindi Translator Vacancy At National Commission For Protection Of Child Rights, New Delhi [Apply Now]
-https://www.livelaw.in/job-updates/principal-private-secretary-assistant-director-and-hindi-translator-vacancy-at-national-commission-for-protection-of-child-rights-new-delhi-561314
-
-[Read on Telegram](https://t.me/livelawindia/126074)
+[Read on Telegram](https://t.me/livelawindia/126094)
 
 ---
-### 2026-12-05T06:17:24+00:00
-Services Rendered By LP School Teachers Before & After Amalgamation Must Be Counted For Promotion As Vice-Principal: Gauhati High Court
-https://www.livelaw.in/high-court/gauhati-high-court/services-rendered-by-lp-school-teachers-before-after-amalgamation-must-be-counted-for-promotion-as-vice-principal-gauhati-high-court-561285
+### 2026-12-05T12:13:05+00:00
+'Court Giving Liberty To Seek Review Cannot Override Statutory Limitation': Patna High Court Dismisses Union's Challenge To CAT Order
+https://www.livelaw.in/high-court/patna-high-court/patna-high-court-dismisses-union-government-challenge-cat-order-561310
 
-[Read on Telegram](https://t.me/livelawindia/126075)
+[Read on Telegram](https://t.me/livelawindia/126095)
 
 ---
-### 2026-12-05T06:39:54+00:00
-'Can A.21 Be Invoked To Seek Patented Medicines Be Sold At Lower Price?' Kerala High Court Orally Asks In Plea For Subsidised Cancer Drugs
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-breast-cancer-patented-medicine-appeal-561315
+### 2026-12-05T12:14:45+00:00
+Supreme Court Rejects Claim Of Company In Liquidation For Perpetual Lease Rights Through Unregistered Assignment Deed
+https://www.livelaw.in/supreme-court/supreme-court-rejects-claim-of-company-in-liquidation-for-perpetual-lease-rights-through-unregistered-assignment-deed-561356
 
-[Read on Telegram](https://t.me/livelawindia/126076)
+[Read on Telegram](https://t.me/livelawindia/126096)
+
+---
+### 2026-12-05T12:15:25+00:00
+2026 LiveLaw (SC) 1247 | Legal Heirs of Deceased Fakirchand Ambaram Patel & Anr. Versus Official Liquidator of Amruta Mills Limited & Anr.
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1247-legal-heirs-of-deceased-fakirchand-ambaram-patel-anr-versus-official-liquidator-of-amruta-mills-limited-anr-561357
+
+[Read on Telegram](https://t.me/livelawindia/126097)
+
+---
+### 2026-12-05T13:07:55+00:00
+Calcutta High Court Directs Police To Add Robbery, Hurt For Extortion Charges In FIR Over Alleged 'Gunda Tax' Demand
+https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-directs-police-to-add-robbery-hurt-for-extortion-charges-in-fir-over-alleged-gunda-tax-demand-561306
+
+[Read on Telegram](https://t.me/livelawindia/126098)
+
+---
+### 2026-12-05T13:09:35+00:00
+Telangana High Court Quashes Compulsory Retirement Of Power Company Staff Over Bringing Coconut-Cutting Knife To Work
+https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-sets-aside-compulsory-retirement-tsgenco-employee-561361
+
+[Read on Telegram](https://t.me/livelawindia/126099)
+
+---
+### 2026-12-05T14:32:37+00:00
+Rajasthan High Court Full Bench Rejects 2016 Reference By Division Bench Citing Absence Of Specific Question Of Law
+https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-full-bench-declines-answer-2016reference-561323
+
+[Read on Telegram](https://t.me/livelawindia/126100)
+
+---
+### 2026-12-05T14:33:16+00:00
+Telangana High Court Asks MLC To Approach Supreme Court To Bring Council Members Under MP/MLA Special Courts
+https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-dismisses-plea-special-courts-mlcs-petitioner-approach-supreme-court-561341
+
+[Read on Telegram](https://t.me/livelawindia/126101)
+
+---
+### 2026-12-05T15:09:26+00:00
+Courts This Week | Delimitation Vote Row | SLIC FCRA Ruling | DGP Appointment Rules & More
+https://www.livelaw.in/videos/advocate-law-legal-courts-fcra-dgp-news-india-weekly-legal-lawyers-delimitation-561362
+
+[Read on Telegram](https://t.me/livelawindia/126102)
+
+---
+### 2026-12-05T15:44:26+00:00
+Absolute Immunity From Eviction Can't Be Read Into Statute; Perpetual Occupancy Must Be Expressly Granted In Lease Deed : Supreme Court
+https://www.livelaw.in/supreme-court/absolute-immunity-from-eviction-cant-be-read-into-statute-perpetual-occupancy-must-be-expressly-granted-in-lease-deed-supreme-court-561363
+
+[Read on Telegram](https://t.me/livelawindia/126103)
+
+---
+### 2026-12-05T15:46:06+00:00
+2026 LiveLaw (SC) 1248 | V.P. MUHAMMED AYOOB VS. M/S BHARAT PETROLEUM CORPORATION LIMITED & ORS. ETC
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1248-vp-muhammed-ayoob-vs-ms-bharat-petroleum-corporation-limited-ors-etc-561364
+
+[Read on Telegram](https://t.me/livelawindia/126104)
+
+---
+### 2026-12-05T16:13:16+00:00
+MP High Court Quashes Successive Forest Offence Cases Against 'Wildlife SOS' Head In Leopard Poaching Case
+https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-quashes-forest-offence-reports-under-wildlife-protection-act-against-wildlife-sos-ceo-kartick-satyanarayan-561366
+
+[Read on Telegram](https://t.me/livelawindia/126105)
 
 ---
