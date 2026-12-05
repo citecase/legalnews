@@ -1,6 +1,54 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-12-04T16:02:46+00:00*
+*Last Updated: 2026-12-05T07:32:16+00:00*
+
+---
+
+### 2026-12-05T07:32:16+00:00
+Landowner Whose Un-Acquired Land Is Damaged In Public Project Cannot Be Left Remediless: Sikkim High Court
+https://www.verdictum.in/sikkim-high-court/ram-bdr-thapa-v-project-manager-national-highways-and-infrastructure-development-corporation-limited-1627120
+
+[Source Link](https://t.me/verdictumlegalupdates/30632)
+
+---
+
+### 2026-12-05T06:52:35+00:00
+Use Of Waqf Corpus For Construction On Independently Acquired Land Does Not By Itself Make It Waqf: Karnataka High Court
+https://www.verdictum.in/karnataka-high-court/karnataka-state-board-of-auqaf-v-canara-bank-and-others-waqf-property-1627111
+
+[Source Link](https://t.me/verdictumlegalupdates/30631)
+
+---
+
+### 2026-12-05T06:04:54+00:00
+Advocates Cannot Wear Neckbands, Gowns In Public Places: Allahabad High Court Lays Down Code Of Conduct
+https://www.verdictum.in/allahabad-high-court/devendra-kumar-v-state-of-up-2026ahc244536-advocates-neckbands-gowns-public-places-1627108
+
+[Source Link](https://t.me/verdictumlegalupdates/30630)
+
+---
+
+### 2026-12-05T05:52:47+00:00
+Cessation Of Employer-Employee Relationship Essentially Amounts To Termination, Not Mere Transfer Dispute: Bombay High Court
+https://www.verdictum.in/bombay-high-court/emmanuel-nakka-v-ms-adventist-media-centre-employers-employment-ceased-non-joining-transferred-place-termination-1627106
+
+[Source Link](https://t.me/verdictumlegalupdates/30629)
+
+---
+
+### 2026-12-05T05:12:36+00:00
+Demolished Building Day After HC Reserved Verdict: Supreme Court Issues Contempt Notice To Patna Municipal Corporation
+https://www.verdictum.in/supreme-court/contempt-notice-patna-municipal-corporation-demolishing-building-day-after-hc-1627104
+
+[Source Link](https://t.me/verdictumlegalupdates/30628)
+
+---
+
+### 2026-12-05T04:33:15+00:00
+Using Objectionable Language In Representation Before Authority Can't Attract Criminal Prosecution: Patna High Court
+https://www.verdictum.in/patna-high-court/nalin-kumar-v-state-of-bihar-anr-right-to-bring-grievance-competent-authority-criminal-prosecution-1627075
+
+[Source Link](https://t.me/verdictumlegalupdates/30627)
 
 ---
 
@@ -113,54 +161,6 @@ Devaswom Board Tells Kerala HC That It Has No Power To Reconvert Christians To H
 https://www.verdictum.in/kerala-high-court/travancore-devaswom-board-mathaparivarthanam-vazhipadu-entry-no-power-religious-conversion-1627051
 
 [Source Link](https://t.me/verdictumlegalupdates/30613)
-
----
-
-### 2026-12-04T09:43:00+00:00
-Supreme Court Upholds Adani's Dharavi Project, Rejects UAE Firm Seclink's Challenge
-https://www.verdictum.in/supreme-court/supreme-court-upholds-adanis-dharavi-project-rejects-uae-firm-seclinks-challenge-1627050
-
-[Source Link](https://t.me/verdictumlegalupdates/30612)
-
----
-
-### 2026-12-04T09:12:19+00:00
-Section 148A(3) IT Act Does Not Permit Assessing Officer To Put Available Material Aside For Later Investigation: Punjab & Haryana High Court
-https://www.verdictum.in/punjab-and-haryana-high-court/bharat-bhushan-gupta-huf-v-income-tax-officer-section-148-income-tax-act-2026phhc209198-db-1627046
-
-[Source Link](https://t.me/verdictumlegalupdates/30611)
-
----
-
-### 2026-12-04T08:42:58+00:00
-Ignoring Pension For Pay Fixation Of Re-Employed Ex-Servicemen Does Not Entitle Them To Last Drawn Pay In Defence Services: Telangana High Court
-https://www.verdictum.in/telangana-high-court/ignoring-pension-for-pay-fixation-of-re-employed-ex-servicemen-does-not-entitle-them-to-last-drawn-pay-in-defence-services-telangana-high-court-1627043
-
-[Source Link](https://t.me/verdictumlegalupdates/30610)
-
----
-
-### 2026-12-04T08:13:18+00:00
-Magistrate Must Examine Need For Separate Investigation On Subsequent Section 156(3) CrPC Plea When Section 202 CrPC Inquiry Is Pending: J&K And Ladakh High Court
-https://www.verdictum.in/jammu-ladakh-high-court/ripu-daman-sharma-and-another-v-jai-dev-section-202-section-3-criminal-procedure-1627042
-
-[Source Link](https://t.me/verdictumlegalupdates/30609)
-
----
-
-### 2026-12-04T07:44:37+00:00
-Post Commenting On Congress Manifesto Does Not Attract Offence U/S 153A IPC: Karnataka High Court Quashes FIR Against BJP Social Media Convenor
-https://www.verdictum.in/karnataka-high-court/prashant-makanur-v-the-state-of-karnataka-through-malleshwaram-police-station-bjp-social-media-convenor-congress-manifesto-1627040
-
-[Source Link](https://t.me/verdictumlegalupdates/30608)
-
----
-
-### 2026-12-04T04:32:14+00:00
-Muslim Man’s Second Marriage During Subsistence Of First One Does Not Attract Bigamy Offence U/S 494 IPC: Calcutta High Court
-https://www.verdictum.in/calcutta-high-court/ismail-and-others-v-state-of-west-bengal-and-another-2026chc-as2102-1627019
-
-[Source Link](https://t.me/verdictumlegalupdates/30607)
 
 ---
 
