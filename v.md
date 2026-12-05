@@ -1,6 +1,94 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-12-05T07:32:16+00:00*
+*Last Updated: 2026-12-05T15:13:16+00:00*
+
+---
+
+### 2026-12-05T15:13:16+00:00
+'No Shortcut Method': Supreme Court Imposes Costs On Couple For Filing Article 32 Plea While Cases Were Pending Before Family Court
+https://www.verdictum.in/supreme-court/imposes-costs-couple-article-32-plea-matters-pending-family-court-high-court-1627149
+
+[Source Link](https://t.me/verdictumlegalupdates/30643)
+
+---
+
+### 2026-12-05T14:33:15+00:00
+No Fresh Probe Into Matters Covered By Vantara SIT: Supreme Court Refers Wildlife Import Question To Larger Bench
+https://www.verdictum.in/supreme-court/no-fresh-probe-matters-closed-vantara-sit-findings-1627148
+
+[Source Link](https://t.me/verdictumlegalupdates/30642)
+
+---
+
+### 2026-12-05T13:52:54+00:00
+No Circulation Of Letters For Adjournment To File Counter Or Rejoinder Affidavits: Supreme Court
+https://www.verdictum.in/supreme-court/no-letters-adjournment-file-counter-rejoinder-affidavit-1627145
+
+[Source Link](https://t.me/verdictumlegalupdates/30641)
+
+---
+
+### 2026-12-05T13:22:53+00:00
+Bombay High Court Asks Meta Not To Suspend World Hindu Foundation's Instagram Handle Till December 7
+https://www.verdictum.in/bombay-high-court/world-hindu-foundation-v-union-of-india-meta-suspend-world-hindu-foundation-instagram-1627146
+
+[Source Link](https://t.me/verdictumlegalupdates/30640)
+
+---
+
+### 2026-12-05T12:52:52+00:00
+Risk To Tenure In Elected Office Or To Political Career Is No Ground By Itself To Stay Conviction: Allahabad High Court
+https://www.verdictum.in/allahabad-high-court/omkar-gupta-v-state-of-uttar-pradesh-and-another-suspension-conviction-politician-1627138
+
+[Source Link](https://t.me/verdictumlegalupdates/30639)
+
+---
+
+### 2026-12-05T12:02:51+00:00
+Unauthorised Live-Streaming Of Court Proceedings  Amounts To Contempt Of Court: Rajasthan High Court
+https://www.verdictum.in/rajasthan-high-court/mahendra-kumar-regar-and-others-v-rajasthan-staff-selection-board-and-another-2026rj-jp49236-1627133
+
+[Source Link](https://t.me/verdictumlegalupdates/30638)
+
+---
+
+### 2026-12-05T11:23:10+00:00
+Even Valid Limitation Objection To Application U/S 11(6) A&C Act Cannot Be Later Raised Before Arbitral Tribunal After Consenting To Appointment: Supreme Court
+https://www.verdictum.in/supreme-court/dhanalakshmi-srinivasan-charitable-and-educational-trust-v-ms-consolidated-construction-consortium-ltd-limitation-setting-award-1627132
+
+[Source Link](https://t.me/verdictumlegalupdates/30637)
+
+---
+
+### 2026-12-05T10:42:49+00:00
+National Flag Must Fly Proudly, Daily In Every Prominent Public Place: Rajasthan High Court Directs 51 High-Mast Flags In Jaipur
+https://www.verdictum.in/rajasthan-high-court/priyanka-v-state-of-rajasthan-national-flag-mother-country-maternity-leave-1627128
+
+[Source Link](https://t.me/verdictumlegalupdates/30636)
+
+---
+
+### 2026-12-05T10:02:29+00:00
+Husband's Higher Cost Of Living Abroad Does Not Take Away His Ability To Maintain Wife: Delhi High Court
+https://www.verdictum.in/delhi-high-court/aj-v-ag-singapore-delhi-husband-wife-1627131
+
+[Source Link](https://t.me/verdictumlegalupdates/30635)
+
+---
+
+### 2026-12-05T09:19:08+00:00
+Determination Of Sexual Intent Behind Repeatedly Following A Minor Requires Trial: Karnataka High Court Refuses To Quash POCSO Case
+https://www.verdictum.in/karnataka-high-court/sathishkumar-ms-v-state-of-karnataka-and-another-2026khc66391-pocso-1627127
+
+[Source Link](https://t.me/verdictumlegalupdates/30634)
+
+---
+
+### 2026-12-05T08:22:57+00:00
+Not Every Idol Installed In A Structure Is A Deity Whose Interests Prevail Over Statutory Provisions Governing The Land: Delhi High Court
+https://www.verdictum.in/delhi-high-court/deity-shri-laxmi-narayan-v-delhi-development-authority-nazul-property-god-resides-heart-and-soul-mortar-bricks-1627122
+
+[Source Link](https://t.me/verdictumlegalupdates/30633)
 
 ---
 
@@ -73,94 +161,6 @@ State Instrumentality Cannot Retain Charges Collected Contrary To Its Own Circul
 https://www.verdictum.in/punjab-and-haryana-high-court/indus-towers-limited-and-others-v-maharashtra-state-electricity-distribution-company-limited-and-others-2026bhc-os25001-db-1627068
 
 [Source Link](https://t.me/verdictumlegalupdates/30624)
-
----
-
-### 2026-12-04T14:33:23+00:00
-High Court Cannot Direct Grant Of Prosecution Sanction In Corruption Cases; May Order Reconsideration If Refusal Is Ex Facie Vitiated: Punjab & Haryana High Court
-https://www.verdictum.in/punjab-and-haryana-high-court/vipin-kumar-v-state-of-haryana-and-others-2026phhc208693-prosecution-sanction-1627070
-
-[Source Link](https://t.me/verdictumlegalupdates/30623)
-
----
-
-### 2026-12-04T14:02:23+00:00
-Will Habeas Corpus Alleging Illegal Arrest Or Remand Lie After Bail Is Rejected? Supreme Court To Examine
-https://www.verdictum.in/supreme-court/habeas-corpus-illegal-arrest-remand-after-bail-rejected-1627066
-
-[Source Link](https://t.me/verdictumlegalupdates/30622)
-
----
-
-### 2026-12-04T13:33:02+00:00
-Authorities Developed Cold Feet Out Of Fear Of Offending "Minority Sentiments": Madras High Court Orders Removal Of Cross From Grazing Land
-https://www.verdictum.in/madras-high-court/a-subramanian-v-district-collector-lingamalai-hill-christians-hindu-cross-grazing-land-1627076
-
-[Source Link](https://t.me/verdictumlegalupdates/30621)
-
----
-
-### 2026-12-04T13:02:17+00:00
-Bhutia And Lepcha Do Not Cease To Be General Scheduled Tribe Merely Because They Are Given Separate Reservation: Sikkim High Court
-https://www.verdictum.in/sikkim-high-court/gulshan-kumar-limboo-v-state-of-sikkim-election-commission-of-india-clarification-bhutia-lepcha-limboo-and-tamang-1627065
-
-[Source Link](https://t.me/verdictumlegalupdates/30620)
-
----
-
-### 2026-12-04T12:32:56+00:00
-Supreme Court Refuses To Entertain Plea For Reducing Qualifying Percentage For NEET-UG 2026 To Fill Vacant Seats
-https://www.verdictum.in/supreme-court/supreme-court-refuses-to-entertain-plea-for-reducing-qualifying-percentage-for-neet-ug-2026-to-fill-vacant-seats-1627063
-
-[Source Link](https://t.me/verdictumlegalupdates/30619)
-
----
-
-### 2026-12-04T12:12:45+00:00
-RP Can’t Unilaterally Withdraw Corporate Debtor’s Criminal Petition: Bombay High Court Directs IPS Officer To Scrutinize Probe Into Alleged Economic Offences By Creditors
-https://www.verdictum.in/bombay-high-court/ecstasy-realty-private-limited-v-state-of-maharashtra-and-another-2026bhc-as47348-db-1627057
-
-[Source Link](https://t.me/verdictumlegalupdates/30618)
-
----
-
-### 2026-12-04T12:03:05+00:00
-Supreme Court Refuses To Entertain Plea For Fresh Delimitation Of Assembly Constituencies in UP
-https://www.verdictum.in/supreme-court/supreme-court-refuses-to-entertain-plea-for-fresh-delimitation-of-assembly-constituencies-in-up-1627058
-
-[Source Link](https://t.me/verdictumlegalupdates/30617)
-
----
-
-### 2026-12-04T11:42:44+00:00
-Duty Of Trial Court To Ensure Legal Aid When No Lawyer Came Forward: Supreme Court Seeks Report On "Disturbing" Trial
-https://www.verdictum.in/supreme-court/no-lawyer-take-up-his-case-government-pleader-1627052
-
-[Source Link](https://t.me/verdictumlegalupdates/30616)
-
----
-
-### 2026-12-04T11:13:03+00:00
-Investigation U/S 175(3) BNSS Cannot Be Mechanically Ordered Merely Because Complainant Seeks It; Independent Application of Mind Necessary: Kerala High Court
-https://www.verdictum.in/kerala-high-court/a-v-state-of-kerala-2026ker91074-sec1753-bnss-magistrate-investigation-1627047
-
-[Source Link](https://t.me/verdictumlegalupdates/30615)
-
----
-
-### 2026-12-04T10:43:22+00:00
-Actual Cheating Need Not Occur To Satisfy Section 468 IPC If Forged Document Is Intended For Cheating: Calcutta High Court
-https://www.verdictum.in/calcutta-high-court/vikash-jasarasaria-and-another-v-state-of-west-bengal-and-another-2026chc-as2105-1627048
-
-[Source Link](https://t.me/verdictumlegalupdates/30614)
-
----
-
-### 2026-12-04T10:12:41+00:00
-Devaswom Board Tells Kerala HC That It Has No Power To Reconvert Christians To Hinduism, Calls Conversion Ritual Offered In Its Temples A Mistake
-https://www.verdictum.in/kerala-high-court/travancore-devaswom-board-mathaparivarthanam-vazhipadu-entry-no-power-religious-conversion-1627051
-
-[Source Link](https://t.me/verdictumlegalupdates/30613)
 
 ---
 
