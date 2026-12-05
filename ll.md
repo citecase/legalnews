@@ -1,146 +1,147 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-04T11:38:17+00:00*
+*Last Updated: 2026-12-05T03:36:33+00:00*
 
 ---
 
-### 2026-12-04T11:38:17+00:00
-Lifetime Right Of Residence In Gift Deed Includes Right To Maintenance: Bombay High Court Revokes Gift To Son For Neglecting Elderly Father
-https://www.livelaw.in/high-court/bombay-high-court/lifetime-right-residence-gift-deed-includes-right-to-maintenance-561168
+### 2026-12-05T03:36:33+00:00
+2026 LiveLaw (SC 1245 | Karanartham Viramah Foundation v Union of India & Ors
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1245-karanartham-viramah-foundation-v-union-of-india-ors-561287
 
-[Read on Telegram](https://t.me/livelawindia/126034)
-
----
-### 2026-12-04T11:41:17+00:00
-In Extraordinary Move, Supreme Court Suspends Sentence Man Despite No Appeal, Notes He Wasn't Released Despite Two Bail Orders
-https://www.livelaw.in/top-stories/in-extraordinary-move-supreme-court-suspends-sentence-man-despite-no-appeal-notes-he-wasnt-released-despite-two-bail-orders-561232
-
-[Read on Telegram](https://t.me/livelawindia/126035)
+[Read on Telegram](https://t.me/livelawindia/126057)
 
 ---
-### 2026-12-04T12:02:47+00:00
-Glorified Drinking' : P&H High Court Restrains Exhibition Of "Madirapan" Song From Salman Khan's Maatrubhumi Movie
-https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-restrains-exhibition-of-madirapan-song-from-salman-khans-matrabhumi-movie-561235
+### 2026-12-05T04:33:03+00:00
+Amending Dead: Section 147A And Afterlife Of Income-Tax Act
+https://www.livelaw.in/articles/amending-dead-section147a-afterlife-income-tax-act-561215
 
-[Read on Telegram](https://t.me/livelawindia/126036)
-
----
-### 2026-12-04T12:08:27+00:00
-Law Graduate Can't Be 'So Spineless' To Resign Under Coercion: High Court Rejects Ex-NLU Tripura Registrar's Plea To Withdraw Resignation
-https://www.livelaw.in/high-court/tripura-high-court/tripura-high-court-rejects-ex-nlu-registrarwithdraw-resignation-561237
-
-[Read on Telegram](https://t.me/livelawindia/126037)
+[Read on Telegram](https://t.me/livelawindia/126058)
 
 ---
-### 2026-12-04T12:14:27+00:00
-Kerala High Court Reserves Verdict On Maintainability Of Election Petition Challenging Priyanka Gandhi's Wayanad Victory
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-election-petition-priyanka-gandhi-congress-561238
+### 2026-12-05T04:33:13+00:00
+Parties To Specific Performance Suit Referred To Lok Adalat Entitled To Challenge Award: AP High Court
+https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-lok-adalat-award-challenged-settlement-parties-561260
 
-[Read on Telegram](https://t.me/livelawindia/126038)
-
----
-### 2026-12-04T12:45:57+00:00
-Mere Possibility Of Losing Elected Office, Adverse Impact On Political Career Not Enough To Stay Conviction: Allahabad High Court
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-political-career-loss-elected-office-stay-conviction-561249
-
-[Read on Telegram](https://t.me/livelawindia/126039)
+[Read on Telegram](https://t.me/livelawindia/126059)
 
 ---
-### 2026-12-04T13:14:18+00:00
-After Supreme Court Rap, Haryana Takes Action Against Officials Over Negligence In Handling Of Unidentified Body
-https://www.livelaw.in/top-stories/after-supreme-court-rap-haryana-takes-action-against-officials-over-negligence-in-handling-of-unidentified-body-561256
+### 2026-12-05T04:37:03+00:00
+Research Officer (Law) Vacancy At Central Electricity Regulatory Commission
+https://www.livelaw.in/job-updates/research-officer-law-vacancy-at-central-electricity-regulatory-commission-561291
 
-[Read on Telegram](https://t.me/livelawindia/126040)
-
----
-### 2026-12-04T13:15:18+00:00
-Gauhati High Court Seeks Assam Govt's Response Over Pending State Waqf Board Constitution
-https://www.livelaw.in/high-court/gauhati-high-court/gauhati-high-court-seeks-assam-govts-response-over-pending-state-waqf-board-constitution-561257
-
-[Read on Telegram](https://t.me/livelawindia/126041)
+[Read on Telegram](https://t.me/livelawindia/126060)
 
 ---
-### 2026-12-04T13:32:48+00:00
-Mere Expression Of Love Or Desire To Marry In Absence Of Intent Not Sexual Harassment In Under POCSO Act: Karnataka High Court
-https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-mere-expression-love-desire-marry-sexual-harassment-pocso-act-561193
+### 2026-12-05T04:38:03+00:00
+Support Person Vacancy At District Child Protection Unit, Virudhunagar
+https://www.livelaw.in/job-updates/support-person-vacancy-at-district-child-protection-unit-virudhunagar-561292
 
-[Read on Telegram](https://t.me/livelawindia/126042)
-
----
-### 2026-12-04T14:20:58+00:00
-Encounter Philosophy Is Criminal Philosophy; Police Excesses Have Become Worse In 2026 : Justice Ujjal Bhuyan
-https://www.livelaw.in/top-stories/justice-ujjal-bhuyan-human-rights-justice-kt-desai-lecture-561266
-
-[Read on Telegram](https://t.me/livelawindia/126043)
+[Read on Telegram](https://t.me/livelawindia/126061)
 
 ---
-### 2026-12-04T14:22:58+00:00
-MP High Court Issues Notice On PIL Seeking Probe By Expert Panel Into Allegations Of Asbestos Contamination In Kymore
-https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-pil-over-alleged-asbestos-contamination-in-kymore-561213
+### 2026-12-05T04:38:43+00:00
+Assistant Project Manager Vacancy At Indian Institute Of Technology, Kanpur
+https://www.livelaw.in/job-updates/assistant-project-manager-vacancy-at-indian-institute-of-technology-kanpur-561293
 
-[Read on Telegram](https://t.me/livelawindia/126044)
-
----
-### 2026-12-04T14:32:38+00:00
-UAN Is Not A Safety Net: EPFO 3.0 And Statutory Design For Gig Workers
-https://www.livelaw.in/articles/uan-safety-net-epfo-statutory-design-gig-workers-561214
-
-[Read on Telegram](https://t.me/livelawindia/126045)
+[Read on Telegram](https://t.me/livelawindia/126062)
 
 ---
-### 2026-12-04T14:49:38+00:00
-Labour Court Can't Examine Validity Of Disciplinary Termination When Reference Confined To Legality Of Retrenchment: Tripura High Court
-https://www.livelaw.in/high-court/tripura-high-court/tripura-high-court-labour-court-disciplinary-termination-561267
+### 2026-12-05T04:39:13+00:00
+Telangana High Court Quashes Case Against Four Over Pro-Palestine Protest; Says FIR, Cognizance Order Were Without Jurisdiction
+https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-quashes-case-youth-pro-palestine-protest-disruptions-561294
 
-[Read on Telegram](https://t.me/livelawindia/126046)
-
----
-### 2026-12-04T14:51:18+00:00
-Kerala High Court Directs State Govt To Release Funds For Establishing Four NDPS Courts
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-government-release-funds-four-ndps-courts-compliance-report-561268
-
-[Read on Telegram](https://t.me/livelawindia/126047)
+[Read on Telegram](https://t.me/livelawindia/126063)
 
 ---
-### 2026-12-04T15:52:28+00:00
-Bilkis Bano Moves Supreme Court, Says Convicts Granted Bail Without Hearing Her|Here's What Happened
-https://www.livelaw.in/videos/bilkis-bano-supreme-court-remission-gujarat-riots-india-news-legal-upsc-judiciary-gujarat-561272
+### 2026-12-05T04:39:43+00:00
+General Counsellor Vacancy At Mediation & Conciliation Centre, District Legal Services Authority, Panipat
+https://www.livelaw.in/job-updates/general-counsellor-vacancy-at-mediation-conciliation-centre-district-legal-services-authority-panipat-561295
 
-[Read on Telegram](https://t.me/livelawindia/126048)
-
----
-### 2026-12-04T16:02:38+00:00
-LiveLaw Daily | Bilkis Bano Plea | UBT MPs Merger | Akriti Chaudhary Exams & More
-https://www.livelaw.in/podcast/supreme-court-national-flag-india-news-aiims-kerala-clat-judiciary-upsc-legal-news-561274
-
-[Read on Telegram](https://t.me/livelawindia/126049)
+[Read on Telegram](https://t.me/livelawindia/126064)
 
 ---
-### 2026-12-04T16:55:17+00:00
-BREAKING| Supreme Court Constitutes 5-Judge Constitution Bench To Hear Challenge To Election Commission Appointments Act
-https://www.livelaw.in/top-stories/supreme-court-constitutes-5-judge-constitution-bench-to-hear-challenge-to-election-commission-appointments-act-561278
+### 2026-12-05T04:54:23+00:00
+Principal Research Associate, Research Associate, And Research Assistant Vacancy At Dharmashastra National Law University, Jabalpur
+https://www.livelaw.in/job-updates/principal-research-associate-research-associate-and-research-assistant-vacancy-at-dharmashastra-national-law-university-jabalpur-561296
 
-[Read on Telegram](https://t.me/livelawindia/126050)
-
----
-### 2026-12-04T17:13:09+00:00
-Maternity Leave For Third Child Cannot Be Denied If First Child Was Born Before Joining Govt Service: Rajasthan High Court
-https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-maternity-leave-3rd-child-denied-1st-child-born-before-joining-service-561281
-
-[Read on Telegram](https://t.me/livelawindia/126051)
+[Read on Telegram](https://t.me/livelawindia/126065)
 
 ---
-### 2026-12-04T17:21:09+00:00
-NEET-UG 2026 | Allahabad High Court Declares Over 91% Reservation In Four UP Govt Medical Colleges Void
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-neet-ug-2026-91-percent-reservation-up-medical-colleges-561282
+### 2026-12-05T05:14:13+00:00
+21-Day Winter Internship Programme For Law Students Commences At Madhya Pradesh State Legal Services Authority
+https://www.livelaw.in/news-updates/21-day-winter-internship-programme-for-law-students-commences-at-madhya-pradesh-state-legal-services-authority-561299
 
-[Read on Telegram](https://t.me/livelawindia/126052)
+[Read on Telegram](https://t.me/livelawindia/126066)
 
 ---
-### 2026-12-04T17:43:59+00:00
-Enhancement Of Penalties Will Be Considered In New Anti-Ragging Statute: State Informs Kerala High Court
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-penalties-ragging-enacting-new-statute-561283
+### 2026-12-05T05:19:13+00:00
+Christian Cross On Government Land Is Encroachment, Authorities Not Taking Action Out Of Fear Of Offending Minority: Madras High Court
+https://www.livelaw.in/high-court/madras-high-court/madras-high-court-illegal-cross-government-land-authorities-no-action-fear-offending-minority-561300
 
-[Read on Telegram](https://t.me/livelawindia/126053)
+[Read on Telegram](https://t.me/livelawindia/126067)
+
+---
+### 2026-12-05T05:32:23+00:00
+Telangana High Court Summons Jangaon Collector For Passing Revenue Order Allegedly Using Artificial Intelligence
+https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-summons-jangaon-district-collector-passing-quasi-judicial-orders-ai-561297
+
+[Read on Telegram](https://t.me/livelawindia/126068)
+
+---
+### 2026-12-05T05:32:33+00:00
+#TheLawChallenge
+ : A Weekly Quiz For The Legally Curious By LiveLaw & QShala, Attractive Prizes For Winners
+https://www.livelaw.in/top-stories/livelaw-and-qshala-weekly-quiz-561302
+
+[Read on Telegram](https://t.me/livelawindia/126069)
+
+---
+### 2026-12-05T05:37:33+00:00
+Calcutta High Court Orders Action Against Judicial Officer For 'Complete Abdication Of Duty' Over Copying Earlier Order
+https://www.livelaw.in/high-court/calcutta-high-court/complete-abdication-of-duty-by-judge-who-copied-earlier-order-calcutta-high-court-sets-aside-28-crore-land-acquisition-award-561303
+
+[Read on Telegram](https://t.me/livelawindia/126070)
+
+---
+### 2026-12-05T05:38:33+00:00
+Modern Law College, Pune To Organise National Legal Fest 'Vidhi-Manthan 3.0' From December 21
+https://www.livelaw.in/lawschool/competitions/modern-law-college-pune-to-organise-national-legal-fest-vidhi-manthan-30-from-december-21-561304
+
+[Read on Telegram](https://t.me/livelawindia/126071)
+
+---
+### 2026-12-05T05:46:23+00:00
+Salman Khan Films Moves Supreme Court Against High Court Order Barring 'Madirapan' Song In Maatrubhumi Movie
+https://www.livelaw.in/top-stories/salman-khan-films-moves-supreme-court-against-high-court-order-barring-madirapan-song-in-maatrubhumi-movie-561307
+
+[Read on Telegram](https://t.me/livelawindia/126072)
+
+---
+### 2026-12-05T05:55:23+00:00
+'Lokayukta Has No Statutory Authority To Direct Salary Or Pension Deductions For Maintenance': Patna High Court
+https://www.livelaw.in/high-court/patna-high-court/patna-high-court-lokayukta-statutory-authority-direct-salary-pension-deductions-maintenance-561312
+
+[Read on Telegram](https://t.me/livelawindia/126073)
+
+---
+### 2026-12-05T06:06:24+00:00
+Principal Private Secretary, Assistant Director, And Hindi Translator Vacancy At National Commission For Protection Of Child Rights, New Delhi [Apply Now]
+https://www.livelaw.in/job-updates/principal-private-secretary-assistant-director-and-hindi-translator-vacancy-at-national-commission-for-protection-of-child-rights-new-delhi-561314
+
+[Read on Telegram](https://t.me/livelawindia/126074)
+
+---
+### 2026-12-05T06:17:24+00:00
+Services Rendered By LP School Teachers Before & After Amalgamation Must Be Counted For Promotion As Vice-Principal: Gauhati High Court
+https://www.livelaw.in/high-court/gauhati-high-court/services-rendered-by-lp-school-teachers-before-after-amalgamation-must-be-counted-for-promotion-as-vice-principal-gauhati-high-court-561285
+
+[Read on Telegram](https://t.me/livelawindia/126075)
+
+---
+### 2026-12-05T06:39:54+00:00
+'Can A.21 Be Invoked To Seek Patented Medicines Be Sold At Lower Price?' Kerala High Court Orally Asks In Plea For Subsidised Cancer Drugs
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-breast-cancer-patented-medicine-appeal-561315
+
+[Read on Telegram](https://t.me/livelawindia/126076)
 
 ---
