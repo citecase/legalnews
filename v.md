@@ -1,6 +1,46 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-12-06T07:32:38+00:00*
+*Last Updated: 2026-12-06T15:02:27+00:00*
+
+---
+
+### 2026-12-06T15:02:27+00:00
+Interest On Statutory Interest Can Be Awarded In Cases Of Inordinate Delay In Income Tax Refund: Supreme Court
+https://www.verdictum.in/supreme-court/2026-insc-1315-union-of-india-ors-v-kanhaiya-lal-1627177
+
+[Source Link](https://t.me/verdictumlegalupdates/30651)
+
+---
+
+### 2026-12-06T13:32:41+00:00
+Gross Violation Of Judicial Propriety: Calcutta High Court Pulls Up Judge For Copy Pasting From Earlier Judgment
+https://www.verdictum.in/calcutta-high-court/ms-andaman-timber-industries-ltd-v-collector-land-acquisition-and-another-2026chc-pb143-db-1627176
+
+[Source Link](https://t.me/verdictumlegalupdates/30650)
+
+---
+
+### 2026-12-06T12:02:40+00:00
+Writ Of Mandamus Cannot Ordinarily Be Used To Secure Specific Performance Of Tender Contract Or Determinable Damages: Supreme Court
+https://www.verdictum.in/supreme-court/seclink-technologies-corporation-v-state-of-maharashtra-and-others-2026-insc-1316-1627175
+
+[Source Link](https://t.me/verdictumlegalupdates/30649)
+
+---
+
+### 2026-12-06T10:32:59+00:00
+Person Unconnected With Scheduled Offence Can Face PMLA Prosecution For Knowingly Assisting Concealment Or Use Of Crime Proceeds: Calcutta High Court
+https://www.verdictum.in/calcutta-high-court/vineet-kothari-cw-ranjit-singh-kothari-and-others-v-enforcement-directorate-1627163
+
+[Source Link](https://t.me/verdictumlegalupdates/30648)
+
+---
+
+### 2026-12-06T09:02:59+00:00
+Insurer's Branch Office Doesn't Give MACT Territorial Jurisdiction: Karnataka High Court
+https://www.verdictum.in/karnataka-high-court/nilabai-v-hussain-insurance-branch-office-motor-accident-jurisdiction-1627150
+
+[Source Link](https://t.me/verdictumlegalupdates/30647)
 
 ---
 
@@ -121,46 +161,6 @@ Landowner Whose Un-Acquired Land Is Damaged In Public Project Cannot Be Left Rem
 https://www.verdictum.in/sikkim-high-court/ram-bdr-thapa-v-project-manager-national-highways-and-infrastructure-development-corporation-limited-1627120
 
 [Source Link](https://t.me/verdictumlegalupdates/30632)
-
----
-
-### 2026-12-05T06:52:35+00:00
-Use Of Waqf Corpus For Construction On Independently Acquired Land Does Not By Itself Make It Waqf: Karnataka High Court
-https://www.verdictum.in/karnataka-high-court/karnataka-state-board-of-auqaf-v-canara-bank-and-others-waqf-property-1627111
-
-[Source Link](https://t.me/verdictumlegalupdates/30631)
-
----
-
-### 2026-12-05T06:04:54+00:00
-Advocates Cannot Wear Neckbands, Gowns In Public Places: Allahabad High Court Lays Down Code Of Conduct
-https://www.verdictum.in/allahabad-high-court/devendra-kumar-v-state-of-up-2026ahc244536-advocates-neckbands-gowns-public-places-1627108
-
-[Source Link](https://t.me/verdictumlegalupdates/30630)
-
----
-
-### 2026-12-05T05:52:47+00:00
-Cessation Of Employer-Employee Relationship Essentially Amounts To Termination, Not Mere Transfer Dispute: Bombay High Court
-https://www.verdictum.in/bombay-high-court/emmanuel-nakka-v-ms-adventist-media-centre-employers-employment-ceased-non-joining-transferred-place-termination-1627106
-
-[Source Link](https://t.me/verdictumlegalupdates/30629)
-
----
-
-### 2026-12-05T05:12:36+00:00
-Demolished Building Day After HC Reserved Verdict: Supreme Court Issues Contempt Notice To Patna Municipal Corporation
-https://www.verdictum.in/supreme-court/contempt-notice-patna-municipal-corporation-demolishing-building-day-after-hc-1627104
-
-[Source Link](https://t.me/verdictumlegalupdates/30628)
-
----
-
-### 2026-12-05T04:33:15+00:00
-Using Objectionable Language In Representation Before Authority Can't Attract Criminal Prosecution: Patna High Court
-https://www.verdictum.in/patna-high-court/nalin-kumar-v-state-of-bihar-anr-right-to-bring-grievance-competent-authority-criminal-prosecution-1627075
-
-[Source Link](https://t.me/verdictumlegalupdates/30627)
 
 ---
 
