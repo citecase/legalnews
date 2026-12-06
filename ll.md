@@ -1,51 +1,9 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-05T09:03:04+00:00*
+*Last Updated: 2026-12-05T11:53:45+00:00*
 
 ---
 
-### 2026-12-05T09:03:04+00:00
-Amendment To Gallantry Awards Rules Does Not Apply Retrospectively To Awards Conferred Before 1994 Cut Off Date: Rajasthan High Court
-https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-denies-cash-reward-land-benefits-army-general-conferred-yudh-seva-medal-561322
-
-[Read on Telegram](https://t.me/livelawindia/126086)
-
----
-### 2026-12-05T09:13:04+00:00
-'Omission From CBI Chargesheet Is Not Judicial Discharge': Calcutta High Court Allows PMLA Proceedings To Continue
-https://www.livelaw.in/high-court/calcutta-high-court/omission-from-cbi-chargesheet-is-not-judicial-discharge-calcutta-high-court-allows-pmla-proceedings-to-continue-561305
-
-[Read on Telegram](https://t.me/livelawindia/126087)
-
----
-### 2026-12-05T09:32:44+00:00
-Custodial Deaths :Why Bereaved Families Must Receive Police Station CCTV Footage
-https://www.livelaw.in/articles/custodial-deaths-bereaved-families-receive-certified-copies-police-station-cctv-footage-561328
-
-[Read on Telegram](https://t.me/livelawindia/126088)
-
----
-### 2026-12-05T09:52:55+00:00
-Lingamalai Not Mere Geographical Formation, Physical Representation Of Lord Shiva: Madras High Court Orders Removal Of Cross
-https://www.livelaw.in/high-court/madras-high-court/madras-high-court-lingamalai-representation-of-lord-shiva-remove-unuthorised-cross-561330
-
-[Read on Telegram](https://t.me/livelawindia/126089)
-
----
-### 2026-12-05T11:10:35+00:00
-Bombay High Court Restrains Meta From Deleting, Suspending Instagram Videos On World Hindu Congress Event
-https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-meta-restrains-world-hindu-congress-event-instagram-videos-561344
-
-[Read on Telegram](https://t.me/livelawindia/126090)
-
----
-### 2026-12-05T11:29:55+00:00
-Meghalaya High Court Grants Interim Anticipatory Bail To State Minister Sanbor Shullai Booked In Sexual Assault Case
-https://www.livelaw.in/high-court/meghalaya-high-court/meghalaya-high-court-interim-bail-to-state-minister-sanbor-shullai-booked-sexual-assault-case-561349
-
-[Read on Telegram](https://t.me/livelawindia/126091)
-
----
 ### 2026-12-05T11:53:45+00:00
 Accused's Acquaintance With Victim's Family Enough To Presume Knowledge Of Tribal Identity: Telangana High Court Upholds SC/ST Act Charges
 https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-refuses-discharge-accused-sc-st-act-charges-561352
@@ -142,5 +100,47 @@ MP High Court Quashes Successive Forest Offence Cases Against 'Wildlife SOS' Hea
 https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-quashes-forest-offence-reports-under-wildlife-protection-act-against-wildlife-sos-ceo-kartick-satyanarayan-561366
 
 [Read on Telegram](https://t.me/livelawindia/126105)
+
+---
+### 2026-12-06T02:37:44+00:00
+Former Allahabad High Court Judge Justice ML Singhal Allegedly Hammered To Death; Son Arrested
+https://www.livelaw.in/news-updates/former-allahabad-high-court-judge-mohan-lal-singhal-killed-son-arrested-561375
+
+[Read on Telegram](https://t.me/livelawindia/126106)
+
+---
+### 2026-12-06T02:40:44+00:00
+Parul University Marks 77th Constitution Day By Distributing 500 Copies Of Constitution Of India
+https://www.livelaw.in/lawschool/news/parul-university-marks-77th-constitution-day-by-distributing-500-copies-of-constitution-of-india-561376
+
+[Read on Telegram](https://t.me/livelawindia/126107)
+
+---
+### 2026-12-06T02:48:44+00:00
+Mature Democracy Must Accommodate Differences While Preserving Constitutional Order: CJI Surya Kant
+https://www.livelaw.in/lawschool/news/mature-democracy-must-accommodate-differences-while-preserving-constitutional-order-cji-surya-kant-561377
+
+[Read on Telegram](https://t.me/livelawindia/126108)
+
+---
+### 2026-12-06T02:58:44+00:00
+RGNUL To Organise 2nd National Corporate Liquidation Process Competition
+https://www.livelaw.in/lawschool/competitions/rgnul-to-organise-2nd-national-corporate-liquidation-process-competition-561378
+
+[Read on Telegram](https://t.me/livelawindia/126109)
+
+---
+### 2026-12-06T03:18:04+00:00
+Associate Director Vacancy At Deloitte Touche Tohmatsu India LLP
+https://www.livelaw.in/job-updates/associate-director-vacancy-at-deloitte-touche-tohmatsu-india-llp-561379
+
+[Read on Telegram](https://t.me/livelawindia/126110)
+
+---
+### 2026-12-06T03:20:45+00:00
+Associate Corporate Counsel Vacancy At Amazon Seller Services Private Limited
+https://www.livelaw.in/job-updates/associate-corporate-counsel-vacancy-at-amazon-seller-services-private-limited-561380
+
+[Read on Telegram](https://t.me/livelawindia/126111)
 
 ---
