@@ -1,6 +1,30 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-12-05T15:13:16+00:00*
+*Last Updated: 2026-12-06T07:32:38+00:00*
+
+---
+
+### 2026-12-06T07:32:38+00:00
+Accused Allegedly Allured Married Lady To Get Divorce & Thereafter Refused To Marry Her: Chhattisgarh High Court Rejects Anticipatory Bail Plea
+https://www.verdictum.in/chhattisgarh-high-court/pallav-shukla-v-state-of-chhattisgarh-2026cghc49488-alluring-married-lady-divorce-anticipatory-bail-1627147
+
+[Source Link](https://t.me/verdictumlegalupdates/30646)
+
+---
+
+### 2026-12-06T06:02:57+00:00
+Rent Court Cannot Order Repossession Of Guest Houses Excluded Under Tamil Nadu Landlords And Tenants Act: Madras High Court
+https://www.verdictum.in/madras-high-court/ms-t-nagar-chennai-stays-and-others-v-p-rajendran-and-another-2026mhc4850-1627140
+
+[Source Link](https://t.me/verdictumlegalupdates/30645)
+
+---
+
+### 2026-12-06T04:32:16+00:00
+Rajasthan Service Rules| Maternity Leave Has To Be Counted By Occasions Availed During Service, Not By Total Number Of Children: Rajasthan High Court
+https://www.verdictum.in/rajasthan-high-court/priyanka-v-state-of-rajasthan-second-maternity-leave-to-women-government-employee-first-child-1627139
+
+[Source Link](https://t.me/verdictumlegalupdates/30644)
 
 ---
 
@@ -137,30 +161,6 @@ Using Objectionable Language In Representation Before Authority Can't Attract Cr
 https://www.verdictum.in/patna-high-court/nalin-kumar-v-state-of-bihar-anr-right-to-bring-grievance-competent-authority-criminal-prosecution-1627075
 
 [Source Link](https://t.me/verdictumlegalupdates/30627)
-
----
-
-### 2026-12-04T16:02:46+00:00
-Sampling Same Batch At Different Locations Cannot By Itself Justify Multiple Prosecutions Under Drugs & Cosmetics Act: Punjab & Haryana High Court
-https://www.verdictum.in/punjab-and-haryana-high-court/ms-hab-pharmaceuticals-and-research-ltd-and-others-v-state-of-punjab-2026phhc209693-1627067
-
-[Source Link](https://t.me/verdictumlegalupdates/30626)
-
----
-
-### 2026-12-04T15:32:45+00:00
-Petroleum Retail Outlet Dealership Cannot Be Bequeathed Or Gifted Without Oil Company's Written Permission: Kerala High Court
-https://www.verdictum.in/kerala-high-court/cedric-fernandez-v-union-of-india-petroleum-retail-outlet-personal-right-1627069
-
-[Source Link](https://t.me/verdictumlegalupdates/30625)
-
----
-
-### 2026-12-04T15:02:24+00:00
-State Instrumentality Cannot Retain Charges Collected Contrary To Its Own Circular; Amounts To Unjust Enrichment: Bombay High Court
-https://www.verdictum.in/punjab-and-haryana-high-court/indus-towers-limited-and-others-v-maharashtra-state-electricity-distribution-company-limited-and-others-2026bhc-os25001-db-1627068
-
-[Source Link](https://t.me/verdictumlegalupdates/30624)
 
 ---
 
