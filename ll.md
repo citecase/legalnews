@@ -1,44 +1,9 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-05T11:53:45+00:00*
+*Last Updated: 2026-12-05T12:15:25+00:00*
 
 ---
 
-### 2026-12-05T11:53:45+00:00
-Accused's Acquaintance With Victim's Family Enough To Presume Knowledge Of Tribal Identity: Telangana High Court Upholds SC/ST Act Charges
-https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-refuses-discharge-accused-sc-st-act-charges-561352
-
-[Read on Telegram](https://t.me/livelawindia/126092)
-
----
-### 2026-12-05T12:10:05+00:00
-Modification Of Tender Conditions Can't Be Presumed To Be Malicious Per Se : Supreme Court
-https://www.livelaw.in/supreme-court/modification-of-tender-conditions-cant-be-presumed-to-be-malicious-per-se-supreme-court-561353
-
-[Read on Telegram](https://t.me/livelawindia/126093)
-
----
-### 2026-12-05T12:12:45+00:00
-2026 LiveLaw (SC) 1246 |  Seclink Technologies Corporation v. State of Maharashtra & Ors.
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1246-seclink-technologies-corporation-v-state-of-maharashtra-ors-561355
-
-[Read on Telegram](https://t.me/livelawindia/126094)
-
----
-### 2026-12-05T12:13:05+00:00
-'Court Giving Liberty To Seek Review Cannot Override Statutory Limitation': Patna High Court Dismisses Union's Challenge To CAT Order
-https://www.livelaw.in/high-court/patna-high-court/patna-high-court-dismisses-union-government-challenge-cat-order-561310
-
-[Read on Telegram](https://t.me/livelawindia/126095)
-
----
-### 2026-12-05T12:14:45+00:00
-Supreme Court Rejects Claim Of Company In Liquidation For Perpetual Lease Rights Through Unregistered Assignment Deed
-https://www.livelaw.in/supreme-court/supreme-court-rejects-claim-of-company-in-liquidation-for-perpetual-lease-rights-through-unregistered-assignment-deed-561356
-
-[Read on Telegram](https://t.me/livelawindia/126096)
-
----
 ### 2026-12-05T12:15:25+00:00
 2026 LiveLaw (SC) 1247 | Legal Heirs of Deceased Fakirchand Ambaram Patel & Anr. Versus Official Liquidator of Amruta Mills Limited & Anr.
 https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1247-legal-heirs-of-deceased-fakirchand-ambaram-patel-anr-versus-official-liquidator-of-amruta-mills-limited-anr-561357
@@ -142,5 +107,40 @@ Associate Corporate Counsel Vacancy At Amazon Seller Services Private Limited
 https://www.livelaw.in/job-updates/associate-corporate-counsel-vacancy-at-amazon-seller-services-private-limited-561380
 
 [Read on Telegram](https://t.me/livelawindia/126111)
+
+---
+### 2026-12-06T07:31:46+00:00
+Kirti Azad Files Criminal Defamation Case Against Mahua Moitra Over 'Traitor' Remark
+https://www.livelaw.in/high-court/delhi-high-court/kirti-azad-files-criminal-defamation-case-against-mahua-moitra-over-traitor-remark-561381
+
+[Read on Telegram](https://t.me/livelawindia/126112)
+
+---
+### 2026-12-06T10:56:06+00:00
+Management Trainee (Legal) Vacancy At Export Import Bank Of India
+https://www.livelaw.in/job-updates/management-trainee-legal-vacancy-at-export-import-bank-of-india-561382
+
+[Read on Telegram](https://t.me/livelawindia/126113)
+
+---
+### 2026-12-06T10:56:46+00:00
+Winter Internship Programme At Odisha Human Rights Commission
+https://www.livelaw.in/job-updates/winter-internship-programme-at-odisha-human-rights-commission-561383
+
+[Read on Telegram](https://t.me/livelawindia/126114)
+
+---
+### 2026-12-06T13:45:07+00:00
+Mamata Banerjee Moves Supreme Court To Intervene In Challenge To Election Commissioners Appointment Act
+https://www.livelaw.in/top-stories/mamata-banerjee-moves-supreme-court-to-intervene-in-challenge-to-election-commissioners-appointment-act-561385
+
+[Read on Telegram](https://t.me/livelawindia/126115)
+
+---
+### 2026-12-06T18:42:40+00:00
+NALSA Launches 8,053 Legal Services Clinics In Bihar Gram Panchayats; Unveils Digital Initiatives At Patna Conference
+https://www.livelaw.in/news-updates/nalsa-launches-8053-legal-services-clinics-in-bihar-gram-panchayats-unveils-digital-initiatives-at-patna-conference-561389
+
+[Read on Telegram](https://t.me/livelawindia/126116)
 
 ---
