@@ -1,146 +1,146 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-05T12:15:25+00:00*
+*Last Updated: 2026-12-07T05:43:04+00:00*
 
 ---
 
-### 2026-12-05T12:15:25+00:00
-2026 LiveLaw (SC) 1247 | Legal Heirs of Deceased Fakirchand Ambaram Patel & Anr. Versus Official Liquidator of Amruta Mills Limited & Anr.
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1247-legal-heirs-of-deceased-fakirchand-ambaram-patel-anr-versus-official-liquidator-of-amruta-mills-limited-anr-561357
+### 2026-12-07T05:43:04+00:00
+Chhattisgarh High Court Dismisses PIL Seeking Proof That Viruses Cause Diseases & Ban On Vaccines
+https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-dismisses-pil-challenging-germ-theory-disease-561406
 
-[Read on Telegram](https://t.me/livelawindia/126097)
-
----
-### 2026-12-05T13:07:55+00:00
-Calcutta High Court Directs Police To Add Robbery, Hurt For Extortion Charges In FIR Over Alleged 'Gunda Tax' Demand
-https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-directs-police-to-add-robbery-hurt-for-extortion-charges-in-fir-over-alleged-gunda-tax-demand-561306
-
-[Read on Telegram](https://t.me/livelawindia/126098)
+[Read on Telegram](https://t.me/livelawindia/126134)
 
 ---
-### 2026-12-05T13:09:35+00:00
-Telangana High Court Quashes Compulsory Retirement Of Power Company Staff Over Bringing Coconut-Cutting Knife To Work
-https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-sets-aside-compulsory-retirement-tsgenco-employee-561361
+### 2026-12-07T05:44:04+00:00
+Wronged But Not Compensated : An Account Of Wrongful Prosecution
+https://www.livelaw.in/articles/wronged-compensated-wrongful-prosecution-account-561410
 
-[Read on Telegram](https://t.me/livelawindia/126099)
-
----
-### 2026-12-05T14:32:37+00:00
-Rajasthan High Court Full Bench Rejects 2016 Reference By Division Bench Citing Absence Of Specific Question Of Law
-https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-full-bench-declines-answer-2016reference-561323
-
-[Read on Telegram](https://t.me/livelawindia/126100)
+[Read on Telegram](https://t.me/livelawindia/126135)
 
 ---
-### 2026-12-05T14:33:16+00:00
-Telangana High Court Asks MLC To Approach Supreme Court To Bring Council Members Under MP/MLA Special Courts
-https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-dismisses-plea-special-courts-mlcs-petitioner-approach-supreme-court-561341
+### 2026-12-07T05:53:24+00:00
+Death Due To Bomb Blast In Moving Vehicle Entitles Dependants To Compensation Under Motor Vehicles Act: P&H High Court
+https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-bomb-blast-in-passenger-jeep-is-an-accident-arising-out-of-use-of-motor-vehicle-561411
 
-[Read on Telegram](https://t.me/livelawindia/126101)
-
----
-### 2026-12-05T15:09:26+00:00
-Courts This Week | Delimitation Vote Row | SLIC FCRA Ruling | DGP Appointment Rules & More
-https://www.livelaw.in/videos/advocate-law-legal-courts-fcra-dgp-news-india-weekly-legal-lawyers-delimitation-561362
-
-[Read on Telegram](https://t.me/livelawindia/126102)
+[Read on Telegram](https://t.me/livelawindia/126136)
 
 ---
-### 2026-12-05T15:44:26+00:00
-Absolute Immunity From Eviction Can't Be Read Into Statute; Perpetual Occupancy Must Be Expressly Granted In Lease Deed : Supreme Court
-https://www.livelaw.in/supreme-court/absolute-immunity-from-eviction-cant-be-read-into-statute-perpetual-occupancy-must-be-expressly-granted-in-lease-deed-supreme-court-561363
+### 2026-12-07T06:01:44+00:00
+Five Years After Child's Death At Incomplete Ahgam Bridge, Father Moves J&K&L High Court Seeking Compensation
+https://www.livelaw.in/high-court/jammu-kashmir/five-years-after-childs-death-at-incomplete-ahgam-bridge-father-moves-jk-high-court-seeking-compensation-directions-for-filing-of-challan-561422
 
-[Read on Telegram](https://t.me/livelawindia/126103)
-
----
-### 2026-12-05T15:46:06+00:00
-2026 LiveLaw (SC) 1248 | V.P. MUHAMMED AYOOB VS. M/S BHARAT PETROLEUM CORPORATION LIMITED & ORS. ETC
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1248-vp-muhammed-ayoob-vs-ms-bharat-petroleum-corporation-limited-ors-etc-561364
-
-[Read on Telegram](https://t.me/livelawindia/126104)
+[Read on Telegram](https://t.me/livelawindia/126137)
 
 ---
-### 2026-12-05T16:13:16+00:00
-MP High Court Quashes Successive Forest Offence Cases Against 'Wildlife SOS' Head In Leopard Poaching Case
-https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-quashes-forest-offence-reports-under-wildlife-protection-act-against-wildlife-sos-ceo-kartick-satyanarayan-561366
+### 2026-12-07T06:02:04+00:00
+LiveLaw Kerala High Court Weekly Round-Up: November 30 – December 6, 2026
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-weekly-round-up-november-december-2026-561412
 
-[Read on Telegram](https://t.me/livelawindia/126105)
-
----
-### 2026-12-06T02:37:44+00:00
-Former Allahabad High Court Judge Justice ML Singhal Allegedly Hammered To Death; Son Arrested
-https://www.livelaw.in/news-updates/former-allahabad-high-court-judge-mohan-lal-singhal-killed-son-arrested-561375
-
-[Read on Telegram](https://t.me/livelawindia/126106)
+[Read on Telegram](https://t.me/livelawindia/126138)
 
 ---
-### 2026-12-06T02:40:44+00:00
-Parul University Marks 77th Constitution Day By Distributing 500 Copies Of Constitution Of India
-https://www.livelaw.in/lawschool/news/parul-university-marks-77th-constitution-day-by-distributing-500-copies-of-constitution-of-india-561376
+### 2026-12-07T06:03:24+00:00
+Supreme Court Allows Bilkis Bano To Join As Party In Convicts' Appeal
+https://www.livelaw.in/top-stories/supreme-court-allows-bilkis-bano-to-join-as-party-in-convicts-appeal-561424
 
-[Read on Telegram](https://t.me/livelawindia/126107)
-
----
-### 2026-12-06T02:48:44+00:00
-Mature Democracy Must Accommodate Differences While Preserving Constitutional Order: CJI Surya Kant
-https://www.livelaw.in/lawschool/news/mature-democracy-must-accommodate-differences-while-preserving-constitutional-order-cji-surya-kant-561377
-
-[Read on Telegram](https://t.me/livelawindia/126108)
+[Read on Telegram](https://t.me/livelawindia/126139)
 
 ---
-### 2026-12-06T02:58:44+00:00
-RGNUL To Organise 2nd National Corporate Liquidation Process Competition
-https://www.livelaw.in/lawschool/competitions/rgnul-to-organise-2nd-national-corporate-liquidation-process-competition-561378
+### 2026-12-07T06:12:24+00:00
+Rape FIR Lodged Nine Months After Alleged Incident: Chhattisgarh High Court Grants Pre-Arrest Bail To Accused
+https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-grants-anticipatory-bail-to-rape-accused-report-lodged-after-9-months-from-date-alleged-incident-561413
 
-[Read on Telegram](https://t.me/livelawindia/126109)
-
----
-### 2026-12-06T03:18:04+00:00
-Associate Director Vacancy At Deloitte Touche Tohmatsu India LLP
-https://www.livelaw.in/job-updates/associate-director-vacancy-at-deloitte-touche-tohmatsu-india-llp-561379
-
-[Read on Telegram](https://t.me/livelawindia/126110)
+[Read on Telegram](https://t.me/livelawindia/126140)
 
 ---
-### 2026-12-06T03:20:45+00:00
-Associate Corporate Counsel Vacancy At Amazon Seller Services Private Limited
-https://www.livelaw.in/job-updates/associate-corporate-counsel-vacancy-at-amazon-seller-services-private-limited-561380
+### 2026-12-07T06:15:15+00:00
+Delhi Riots Larger Conspiracy Case: Court Allows Accused Shadab Ahmad To Attend LLB Classes, Appear For Exams In Ghaziabad
+https://www.livelaw.in/news-updates/delhi-riots-larger-conspiracy-case-court-allows-accused-shadab-ahmad-to-attend-llb-classes-appear-for-exams-in-ghaziabad-561428
 
-[Read on Telegram](https://t.me/livelawindia/126111)
-
----
-### 2026-12-06T07:31:46+00:00
-Kirti Azad Files Criminal Defamation Case Against Mahua Moitra Over 'Traitor' Remark
-https://www.livelaw.in/high-court/delhi-high-court/kirti-azad-files-criminal-defamation-case-against-mahua-moitra-over-traitor-remark-561381
-
-[Read on Telegram](https://t.me/livelawindia/126112)
+[Read on Telegram](https://t.me/livelawindia/126141)
 
 ---
-### 2026-12-06T10:56:06+00:00
-Management Trainee (Legal) Vacancy At Export Import Bank Of India
-https://www.livelaw.in/job-updates/management-trainee-legal-vacancy-at-export-import-bank-of-india-561382
+### 2026-12-07T06:23:05+00:00
+High Court Seeks Centre, Delhi Govt, NHAI Reports On Steps To Identify Uninsured Vehicles Plying On Roads
+https://www.livelaw.in/high-court/delhi-high-court/high-court-seeks-centre-delhi-govt-nhai-reports-on-steps-to-identify-uninsured-vehicles-plying-on-roads-561415
 
-[Read on Telegram](https://t.me/livelawindia/126113)
-
----
-### 2026-12-06T10:56:46+00:00
-Winter Internship Programme At Odisha Human Rights Commission
-https://www.livelaw.in/job-updates/winter-internship-programme-at-odisha-human-rights-commission-561383
-
-[Read on Telegram](https://t.me/livelawindia/126114)
+[Read on Telegram](https://t.me/livelawindia/126142)
 
 ---
-### 2026-12-06T13:45:07+00:00
-Mamata Banerjee Moves Supreme Court To Intervene In Challenge To Election Commissioners Appointment Act
-https://www.livelaw.in/top-stories/mamata-banerjee-moves-supreme-court-to-intervene-in-challenge-to-election-commissioners-appointment-act-561385
+### 2026-12-07T06:23:35+00:00
+'Limitation Cannot Be Defeated By Belated Claims Of Knowledge': J&K High Court Quashes Order Condoning 31-Year Delay In Land Dispute
+https://www.livelaw.in/high-court/jammu-kashmir/limitation-cannot-be-defeated-by-belated-claims-of-knowledge-jk-high-court-quashes-order-condoning-31-year-delay-in-land-dispute-561433
 
-[Read on Telegram](https://t.me/livelawindia/126115)
+[Read on Telegram](https://t.me/livelawindia/126143)
 
 ---
-### 2026-12-06T18:42:40+00:00
-NALSA Launches 8,053 Legal Services Clinics In Bihar Gram Panchayats; Unveils Digital Initiatives At Patna Conference
-https://www.livelaw.in/news-updates/nalsa-launches-8053-legal-services-clinics-in-bihar-gram-panchayats-unveils-digital-initiatives-at-patna-conference-561389
+### 2026-12-07T06:23:55+00:00
+'Injustice Not Defined By Gender': Kerala Court Acquits Film Director Liju Krishna In Rape Case Citing Possible Misuse Of Law
+https://www.livelaw.in/news-updates/kerala-court-director-liju-krishna-acquitted-rape-case-561434
 
-[Read on Telegram](https://t.me/livelawindia/126116)
+[Read on Telegram](https://t.me/livelawindia/126144)
+
+---
+### 2026-12-07T06:29:55+00:00
+Over ₹23 Lakh Compensation For Illegal Arrest: Allahabad High Court Orders ₹25K Per Day To 3 Men In Gangsters Act Case
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-25000-per-day-compensation-illegal-arrest-detention-gangsters-act-561436
+
+[Read on Telegram](https://t.me/livelawindia/126145)
+
+---
+### 2026-12-07T06:32:15+00:00
+Tenant's Psychiatric Illness Cannot Excuse Delay In Rent Deposit: Calcutta High Court
+https://www.livelaw.in/high-court/calcutta-high-court/tenants-psychiatric-illness-cannot-excuse-delay-in-rent-deposit-calcutta-high-court-561414
+
+[Read on Telegram](https://t.me/livelawindia/126146)
+
+---
+### 2026-12-07T06:41:15+00:00
+'Why Show Army In Bad Light?' : Supreme Court Rejects Salman Khan Film's Plea Against Direction To Remove 'Maatrubhumi' Film Song
+https://www.livelaw.in/top-stories/supreme-court-rejects-salman-khan-films-plea-against-direction-to-remove-maatrubhumi-film-song-561437
+
+[Read on Telegram](https://t.me/livelawindia/126147)
+
+---
+### 2026-12-07T06:43:15+00:00
+Land Leased By J&K Govt In Haryana Can't Be Bought By Tenants Under Punjab Security Of Land Tenures Act: P&H High Court
+https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-land-leased-by-jammu-kashmir-government-in-haryana-cant-be-bought-by-tenants-under-punjab-security-of-land-tenures-act-561425
+
+[Read on Telegram](https://t.me/livelawindia/126148)
+
+---
+### 2026-12-07T06:52:55+00:00
+P&H High Court Imposes ₹20K Costs On Litigant For Concealing Withdrawal Of Earlier FIR Quashing Plea
+https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-imposes-20000-costs-on-petitioner-for-misleading-concealing-earlier-quashing-petition-an-abuse-of-process-561429
+
+[Read on Telegram](https://t.me/livelawindia/126149)
+
+---
+### 2026-12-07T06:56:15+00:00
+'S 197 CrPC Sanction Only For Official Duties' : Supreme Court Allows Prosecution Of Cops In Women Assault Case
+https://www.livelaw.in/top-stories/s-197-crpc-sanction-only-for-official-duties-supreme-court-allows-prosecution-of-cops-in-women-assault-case-561438
+
+[Read on Telegram](https://t.me/livelawindia/126150)
+
+---
+### 2026-12-07T07:00:55+00:00
+Supreme Court Rejects Plea Seeking Implementation Of RTE Act, Various Labour Legislations
+https://www.livelaw.in/top-stories/supreme-court-rejects-plea-seeking-implementation-of-rte-act-various-labour-legislations-561439
+
+[Read on Telegram](https://t.me/livelawindia/126151)
+
+---
+### 2026-12-07T07:02:46+00:00
+Changes In Eligibility Criteria Can't Apply Retrospectively To Deny Appointment To Candidate Eligible On Date Of Application: AP High Court
+https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-sets-aside-rejection-claim-village-revenue-officer-appointment-561430
+
+[Read on Telegram](https://t.me/livelawindia/126152)
+
+---
+### 2026-12-07T07:15:25+00:00
+Delhi High Court Deprecates Practice Of Lawyers Withdrawing Cases And Later Claiming Lack Of Instructions From Clients
+https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-deprecates-practice-of-lawyers-withdrawing-cases-and-later-claiming-lack-of-instructions-from-clients-561441
+
+[Read on Telegram](https://t.me/livelawindia/126153)
 
 ---
