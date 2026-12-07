@@ -1,6 +1,54 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-12-06T15:02:27+00:00*
+*Last Updated: 2026-12-07T08:32:40+00:00*
+
+---
+
+### 2026-12-07T08:32:40+00:00
+UGC Constitutes Committee To Revisit Equity Regulations: Supreme Court Urges Stakeholders To Send Suggestions
+https://www.verdictum.in/supreme-court/ugc-constitutes-committee-revisit-equity-regulations-1627235
+
+[Source Link](https://t.me/verdictumlegalupdates/30657)
+
+---
+
+### 2026-12-07T07:52:19+00:00
+Supreme Court Junks PIL Seeking Enforcement Of RTE Act, Child Labour Laws; Asks Petitioner To Approach Authorities
+https://www.verdictum.in/supreme-court/supreme-court-junks-pil-seeking-enforcement-of-rte-act-child-labour-laws-asks-petitioner-to-approach-authorities-1627230
+
+[Source Link](https://t.me/verdictumlegalupdates/30656)
+
+---
+
+### 2026-12-07T07:02:38+00:00
+Supreme Court Allows Bilkis Bano To Be Impleaded In Appeals Of Two Convicts Granted Bail In 2002 Gujarat Riots Gangrape Case
+https://www.verdictum.in/supreme-court/allows-bilkis-bano-impleaded-appeals-two-convicts-granted-bail-2002-gujarat-riots-gangrape-1627221
+
+[Source Link](https://t.me/verdictumlegalupdates/30655)
+
+---
+
+### 2026-12-07T06:26:57+00:00
+National Commission For Scheduled Castes Cannot Direct Registration Of FIR: Delhi High Court
+https://www.verdictum.in/delhi-high-court/municipal-corporation-of-delhi-v-anju-bala-and-others-2026dhc10903-1627215
+
+[Source Link](https://t.me/verdictumlegalupdates/30654)
+
+---
+
+### 2026-12-07T05:22:56+00:00
+Decree Of Deputy Master Of English High Court Is Decree Of Notified “Superior Court” U/S 44A CPC: Bombay High Court
+https://www.verdictum.in/bombay-high-court/the-movies-begin-limited-v-sheetal-vinod-talwar-high-court-in-england-us-44a-cpc-1627212
+
+[Source Link](https://t.me/verdictumlegalupdates/30653)
+
+---
+
+### 2026-12-07T04:33:15+00:00
+Merit-Based Placement Against Horizontal ESM Quota Does Not Exhaust Reservation Benefit: Punjab & Haryana High Court
+https://www.verdictum.in/punjab-and-haryana-high-court/kaushalya-v-state-of-haryana-and-others-connected-with-shri-pal-and-another-v-state-of-haryana-and-others-1627203
+
+[Source Link](https://t.me/verdictumlegalupdates/30652)
 
 ---
 
@@ -113,54 +161,6 @@ Unauthorised Live-Streaming Of Court Proceedings  Amounts To Contempt Of Court: 
 https://www.verdictum.in/rajasthan-high-court/mahendra-kumar-regar-and-others-v-rajasthan-staff-selection-board-and-another-2026rj-jp49236-1627133
 
 [Source Link](https://t.me/verdictumlegalupdates/30638)
-
----
-
-### 2026-12-05T11:23:10+00:00
-Even Valid Limitation Objection To Application U/S 11(6) A&C Act Cannot Be Later Raised Before Arbitral Tribunal After Consenting To Appointment: Supreme Court
-https://www.verdictum.in/supreme-court/dhanalakshmi-srinivasan-charitable-and-educational-trust-v-ms-consolidated-construction-consortium-ltd-limitation-setting-award-1627132
-
-[Source Link](https://t.me/verdictumlegalupdates/30637)
-
----
-
-### 2026-12-05T10:42:49+00:00
-National Flag Must Fly Proudly, Daily In Every Prominent Public Place: Rajasthan High Court Directs 51 High-Mast Flags In Jaipur
-https://www.verdictum.in/rajasthan-high-court/priyanka-v-state-of-rajasthan-national-flag-mother-country-maternity-leave-1627128
-
-[Source Link](https://t.me/verdictumlegalupdates/30636)
-
----
-
-### 2026-12-05T10:02:29+00:00
-Husband's Higher Cost Of Living Abroad Does Not Take Away His Ability To Maintain Wife: Delhi High Court
-https://www.verdictum.in/delhi-high-court/aj-v-ag-singapore-delhi-husband-wife-1627131
-
-[Source Link](https://t.me/verdictumlegalupdates/30635)
-
----
-
-### 2026-12-05T09:19:08+00:00
-Determination Of Sexual Intent Behind Repeatedly Following A Minor Requires Trial: Karnataka High Court Refuses To Quash POCSO Case
-https://www.verdictum.in/karnataka-high-court/sathishkumar-ms-v-state-of-karnataka-and-another-2026khc66391-pocso-1627127
-
-[Source Link](https://t.me/verdictumlegalupdates/30634)
-
----
-
-### 2026-12-05T08:22:57+00:00
-Not Every Idol Installed In A Structure Is A Deity Whose Interests Prevail Over Statutory Provisions Governing The Land: Delhi High Court
-https://www.verdictum.in/delhi-high-court/deity-shri-laxmi-narayan-v-delhi-development-authority-nazul-property-god-resides-heart-and-soul-mortar-bricks-1627122
-
-[Source Link](https://t.me/verdictumlegalupdates/30633)
-
----
-
-### 2026-12-05T07:32:16+00:00
-Landowner Whose Un-Acquired Land Is Damaged In Public Project Cannot Be Left Remediless: Sikkim High Court
-https://www.verdictum.in/sikkim-high-court/ram-bdr-thapa-v-project-manager-national-highways-and-infrastructure-development-corporation-limited-1627120
-
-[Source Link](https://t.me/verdictumlegalupdates/30632)
 
 ---
 
