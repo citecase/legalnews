@@ -1,147 +1,146 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-07T13:02:37+00:00*
+*Last Updated: 2026-12-08T11:48:45+00:00*
 
 ---
 
-### 2026-12-07T13:02:37+00:00
-Karnataka High Court Disposes Of PIL Seeking Mandatory Fare Meters In Taxis After State Assures Compliance
-https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-disposes-pil-state-directs-cab-operating-state-install-fare-meters-561502
+### 2026-12-08T11:48:45+00:00
+Sabarimala Overcrowding: Kerala High Court Directs Chief Police Coordinator To Ensure Only Pass-Holders Are Permitted Entry
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-chief-police-coordinator-sabarimala-crowd-561662
 
-[Read on Telegram](https://t.me/livelawindia/126200)
-
----
-### 2026-12-07T13:17:27+00:00
-Jammu & Kashmir And Ladakh High Court Weekly Roundup
-November 30 – December 6, 2026
-https://www.livelaw.in/high-court/jammu-kashmir/jammu-kashmir-and-ladakh-high-court-weekly-roundupnovember-30-december-6-2026-561421
-
-[Read on Telegram](https://t.me/livelawindia/126201)
+[Read on Telegram](https://t.me/livelawindia/126285)
 
 ---
-### 2026-12-07T13:25:27+00:00
-Surat Rape Case: Narayan Sai Withdraws From Gujarat High Court Temporary Bail Plea To Visit Ailing Mother
-https://www.livelaw.in/high-court/gujarat-high-court/narayan-sai-withdraws-from-gujarat-high-court-temporary-bail-plea-to-visit-ailing-mother-561535
+### 2026-12-08T12:03:46+00:00
+MP State Consumer Commission Sets Aside Medical Negligence Finding After Doctor Alleges District Commission Relied On ChatGPT
+https://www.livelaw.in/news-updates/madhya-pradesh-consumer-dispute-redressal-commission-grants-relief-to-doctor-accused-of-medical-negligence-561667
 
-[Read on Telegram](https://t.me/livelawindia/126202)
-
----
-### 2026-12-07T13:29:47+00:00
-Complaints Alleging Financial Irregularities In Kitex Garments Being Examined By National Stock Exchange: SEBI Tells Kerala High Court
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-closes-probe-kitex-garments-financial-transactions-561537
-
-[Read on Telegram](https://t.me/livelawindia/126203)
+[Read on Telegram](https://t.me/livelawindia/126286)
 
 ---
-### 2026-12-07T13:38:07+00:00
-S. 138 NI Act | Expired Cheque Can't Be Revalidated By Altering Date Unilaterally : Supreme Court
-https://www.livelaw.in/supreme-court/s-138-ni-act-expired-cheque-cant-be-revalidated-by-altering-date-unilaterally-supreme-court-561541
+### 2026-12-08T13:06:56+00:00
+Lend To The Project, Not The Empire: Project-Wise Insolvency Under IBC
+https://www.livelaw.in/law-firms/law-firm-articles-/lend-project-empire-project-wise-insolvency-ibc-561677
 
-[Read on Telegram](https://t.me/livelawindia/126204)
-
----
-### 2026-12-07T13:42:27+00:00
-DA Arrears: P&H High Court Gives Punjab Chief Secretary 'One Last Opportunity' To Reply To Contempt Notice, Directs Him To Appear
-https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-da-arrears-contempt-punjab-chief-secretary-one-last-opportunity-to-reply-to-show-cause-directs-him-to-appear-in-person-561540
-
-[Read on Telegram](https://t.me/livelawindia/126205)
+[Read on Telegram](https://t.me/livelawindia/126287)
 
 ---
-### 2026-12-07T14:02:57+00:00
-Categories Of Family Members Eligible For Compassionate Appointment Can't Be Enlarged Beyond Express Terms Of Scheme: Chhattisgarh High Court
-https://www.livelaw.in/high-court/chhattisgarh-high-court/categories-eligible-family-members-compassionate-appointment-scheme-cant-enlarged-beyond-express-terms-561508
+### 2026-12-08T13:13:26+00:00
+Banke Bihari Temple 'Misused And Abused' By Goswamis In Past; Pilgrims Harassed: CJI Surya Kant
+https://www.livelaw.in/top-stories/supreme-court-banke-bihari-temple-management-goswamis-abuse-misuse-harassment-of-pilgrims-cji-surya-kant-561679
 
-[Read on Telegram](https://t.me/livelawindia/126206)
-
----
-### 2026-12-07T14:12:57+00:00
-Is Formal, Legal Mechanism Needed For Converting To Hinduism? Kerala High Court Asks In Christian Family's Reconversion Plea
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-christian-family-conversion-plea-561549
-
-[Read on Telegram](https://t.me/livelawindia/126207)
+[Read on Telegram](https://t.me/livelawindia/126288)
 
 ---
-### 2026-12-07T14:22:57+00:00
-Renukaswamy Murder Case: Karnataka High Court Grants Temporary Bail To Actress Pavitra Gowda To Attend Brother's Wedding
-https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-grants-temporary-bail-actress-pavitra-gowda-renukaswamy-murder-case-561551
+### 2026-12-08T13:20:47+00:00
+'Grant Of Monetary Compensation Not Sufficient' : Supreme Court Grants Pension Benefits To Wrongfully Terminated Employee
+https://www.livelaw.in/supreme-court/grant-of-monetary-compensation-not-sufficient-supreme-court-grants-pension-benefits-to-wrongfully-terminated-employee-561681
 
-[Read on Telegram](https://t.me/livelawindia/126208)
-
----
-### 2026-12-07T14:32:38+00:00
-Can Every Absconder Be Tried In Absentia? Understanding Limits Of Trial In Absentia Under Section 356 Of BNSS
-https://www.livelaw.in/articles/understanding-limits-trial-absentia-section356-bnss-561525
-
-[Read on Telegram](https://t.me/livelawindia/126209)
+[Read on Telegram](https://t.me/livelawindia/126289)
 
 ---
-### 2026-12-07T14:42:28+00:00
-Chhattisgarh High Court Denies Mother Custody Of Minor Daughters, Cites Their Emotional Bond & Sense Of Security With Grandfather
-https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-allow-grandfather-retain-custody-minor-granddaughters-561513
+### 2026-12-08T13:21:46+00:00
+2026 LiveLaw (SC) 1262 |  B.N. SINGH VERSUS M/S HINDUSTAN ANTIBIOTIC LTD
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1262-bn-singh-versus-ms-hindustan-antibiotic-ltd-561682
 
-[Read on Telegram](https://t.me/livelawindia/126210)
-
----
-### 2026-12-07T15:02:48+00:00
-Chhattisgarh High Court Grants Bail To Govt Employee In ₹46 Lakh Investment Fraud Case, Cites Absence Of Criminal Antecedents
-https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-grants-bail-govt-servant-46-lakh-investment-fraud-case-absence-criminal-antecedents-561514
-
-[Read on Telegram](https://t.me/livelawindia/126211)
+[Read on Telegram](https://t.me/livelawindia/126290)
 
 ---
-### 2026-12-07T15:12:48+00:00
-Undertaking Furnished Due To Lack Of Legal Awareness Can't Defeat Genuine Claim For Electrocution Compensation: Chhattisgarh High Court
-https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-upholds-rs-1149-lakh-compensation-pregnant-womans-electrocution-death-561532
+### 2026-12-08T13:23:46+00:00
+Supreme Court Replaces Arbitration Panel Headed By Ex-SC Judge With Sole Arbitrator In HCL-Rajasthan DISCOMs Dispute
+https://www.livelaw.in/arbitration-cases/supreme-court-replaces-arbitration-panel-headed-by-ex-sc-judge-with-sole-arbitrator-in-hcl-rajasthan-discoms-dispute-561683
 
-[Read on Telegram](https://t.me/livelawindia/126212)
-
----
-### 2026-12-07T15:25:58+00:00
-Judicial Officer Aman Sharma's Death: Supreme Court Questions Delhi Police Over Slack In Investigation
-https://www.livelaw.in/top-stories/supreme-court-judicial-officer-aman-sharma-death-suicide-matrimonial-pressure-delhi-police-questioned-for-not-being-prompt-need-for-fair-probe-561554
-
-[Read on Telegram](https://t.me/livelawindia/126213)
+[Read on Telegram](https://t.me/livelawindia/126291)
 
 ---
-### 2026-12-07T15:28:38+00:00
-2026 LiveLaw (SC) 1252 | CENTRAL BUREAU OF INVESTIGATION v.S. KANNAN
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1252-central-bureau-of-investigation-vs-kannan-561556
+### 2026-12-08T13:37:46+00:00
+DNA Evidence Alone Cannot Sustain Conviction Without Corroboration, Supreme Court Acquits Man In Child Rape-Murder Case
+https://www.livelaw.in/supreme-court/dna-evidence-alone-cannot-sustain-conviction-without-corroboration-supreme-court-acquits-man-in-child-rape-murder-case-561685
 
-[Read on Telegram](https://t.me/livelawindia/126214)
-
----
-### 2026-12-07T15:30:38+00:00
-2026 LiveLaw (SC) 1253 | Barasha Borah Bordoloi v. Diganta Borah
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1253-barasha-borah-bordoloi-v-diganta-borah-561557
-
-[Read on Telegram](https://t.me/livelawindia/126215)
+[Read on Telegram](https://t.me/livelawindia/126292)
 
 ---
-### 2026-12-07T15:32:58+00:00
-Inability To Conceive Children Or Taking Up Higher Studies Without Husband's Permission Not Ground For Divorce: Telangana High Court
-https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-taking-up-higher-studies-husband-permission-divorce-ground-561558
+### 2026-12-08T13:38:26+00:00
+2026 LiveLaw (SC) 1263 |  JAVED REHMAN SHAIKH VERSUS THE STATE OF MAHARASHTRA
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1263-javed-rehman-shaikh-versus-the-state-of-maharashtra-561686
 
-[Read on Telegram](https://t.me/livelawindia/126216)
-
----
-### 2026-12-07T15:34:38+00:00
-2026 LiveLaw (SC) 1254 | MOHAN CHANDRA P. VERSUS THE STATE OF KARNATAKA & ORS.
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1254-mohan-chandra-p-versus-the-state-of-karnataka-ors-561560
-
-[Read on Telegram](https://t.me/livelawindia/126217)
+[Read on Telegram](https://t.me/livelawindia/126293)
 
 ---
-### 2026-12-07T15:35:38+00:00
-2026 LiveLaw (SC) 1255 |M/s RMH Control System v. M/s Indo Swiss Electricals and Enterprises
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1255-ms-rmh-control-system-v-ms-indo-swiss-electricals-and-enterprises-561561
+### 2026-12-08T13:43:16+00:00
+Conflicting Eye-Test Reports In CRPF Recruitment; J&K&L High Court Orders Fresh Medical Exam By AIIMS Ophthalmologist
+https://www.livelaw.in/high-court/jammu-kashmir/conflicting-eye-test-reports-in-crpf-recruitment-jk-high-court-orders-fresh-medical-examination-by-aiims-ophthalmologist-561587
 
-[Read on Telegram](https://t.me/livelawindia/126218)
+[Read on Telegram](https://t.me/livelawindia/126294)
 
 ---
-### 2026-12-07T19:27:09+00:00
-LiveLaw High Courts Daily Highlights: December 07, 2026
-https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-07-2026-561568
+### 2026-12-08T13:43:26+00:00
+Accused Who Otherwise Deserves Bail Can't Be Denied It For Non-Disclosure Of Criminal Antecedents : Supreme Court
+https://www.livelaw.in/top-stories/accused-who-otherwise-deserves-bail-cant-be-denied-it-for-non-disclosure-of-criminal-antecedents-supreme-court-561687
 
-[Read on Telegram](https://t.me/livelawindia/126219)
+[Read on Telegram](https://t.me/livelawindia/126295)
+
+---
+### 2026-12-08T13:44:46+00:00
+2026 LiveLaw (SC) 1264 | YASH @ YASHLO .VS. STATE OF GUJARAT
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1264-yash-yashlo-vs-state-of-gujarat-561688
+
+[Read on Telegram](https://t.me/livelawindia/126296)
+
+---
+### 2026-12-08T13:51:06+00:00
+Kerala High Court Grants Escort Parole To Life Convict To Persuade Daughter To Attend School
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-one-days-escort-parole-life-convict-persuade-daughter-attend-school-561690
+
+[Read on Telegram](https://t.me/livelawindia/126297)
+
+---
+### 2026-12-08T14:02:56+00:00
+Repeated Harassment Of Minor Girls Can't Be Viewed Lightly: Gujarat High Court Denies Pre-Arrest Bail To Youth Accused Of Stalking
+https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-denies-anticipatory-bail-to-youth-accused-of-repeatedly-stalking-school-going-girl-561691
+
+[Read on Telegram](https://t.me/livelawindia/126298)
+
+---
+### 2026-12-08T14:32:36+00:00
+Who Owns Dead Singer's Voice? Phantom Ferrari And Gaps In Indian Law
+https://www.livelaw.in/articles/who-owns-dead-singer-voice-phantom-ferrari-gaps-indian-law-561529
+
+[Read on Telegram](https://t.me/livelawindia/126299)
+
+---
+### 2026-12-08T14:43:06+00:00
+No Criminal Conduct In 22 Years Indicates Reformation: P&H High Court Grants Probation To Convict In 2004 Assault Case
+https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-grants-probation-in-2004-assault-case-appellant-already-stands-reformed-after-22-years-without-any-other-case-561695
+
+[Read on Telegram](https://t.me/livelawindia/126300)
+
+---
+### 2026-12-08T14:54:26+00:00
+Instead Of Hailing Lord Muruga, They Praised CM : Madras High Court Rebukes Commentators' Conduct In Temple Event
+https://www.livelaw.in/high-court/madras-high-court/madras-high-court-no-praising-cm-soorasamharam-event-thiruchendur-561697
+
+[Read on Telegram](https://t.me/livelawindia/126301)
+
+---
+### 2026-12-08T15:15:50+00:00
+'Undertrial In Custody For Over 13 Years!' : CJI Expresses Surprise, Agrees To List Bail Plea
+https://www.livelaw.in/top-stories/supreme-court-undertrial-murder-accused-moves-sc-seeking-bail-custody-of-over-13-years-9-months-cji-asks-how-can-that-be-561698
+
+[Read on Telegram](https://t.me/livelawindia/126302)
+
+---
+### 2026-12-08T15:33:16+00:00
+Kerala High Court Grants Anticipatory Bail To POCSO Accused Who Married Survivor After She Attained Majority
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-pre-arrest-bail-pocso-accused-married-victim-561660
+
+[Read on Telegram](https://t.me/livelawindia/126303)
+
+---
+### 2026-12-08T15:46:56+00:00
+Sabarimala | 'Music No Solace To Pilgrims Denied Basic Amenities' : Kerala High Court Denies Permission For Nandagovindam Bhajans Concert
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-nandagovindam-bhajans-sabarimala-561699
+
+[Read on Telegram](https://t.me/livelawindia/126304)
 
 ---
