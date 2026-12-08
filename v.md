@@ -1,6 +1,118 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-12-07T08:32:40+00:00*
+*Last Updated: 2026-12-07T16:03:05+00:00*
+
+---
+
+### 2026-12-07T16:03:05+00:00
+Fundamental Right To Equality In Armed Forces Recruitment Cannot Be Waived: Delhi High Court Directs Women’s Consideration Against Unfilled Male Vacancies
+https://www.verdictum.in/delhi-high-court/poonam-chahar-v-union-of-india-and-others-2026dhc10753-db-army-recruitment-1627254
+
+[Source Link](https://t.me/verdictumlegalupdates/30671)
+
+---
+
+### 2026-12-07T15:32:24+00:00
+Prosecution Need Not Examine Every Permitted Witness: Supreme Court Restores Orders Dismissing Dayanidhi Maran, Sun TV CTO’s Applications In BSNL Exchange Case
+https://www.verdictum.in/supreme-court/central-bureau-of-investigation-v-s-kannan-with-connected-appeals-2026-insc-1319-1627253
+
+[Source Link](https://t.me/verdictumlegalupdates/30670)
+
+---
+
+### 2026-12-07T15:03:02+00:00
+Five-Year Tenure Or Higher Age-Limit Under Central Tribunals Reforms Legislation Does Not Become Condition Of Service Of State Tribunal Members: Bombay High Court
+https://www.verdictum.in/bombay-high-court/jayant-vitthalrao-dipte-v-state-of-maharashtra-retirement-age-tribunal-members-1627252
+
+[Source Link](https://t.me/verdictumlegalupdates/30669)
+
+---
+
+### 2026-12-07T14:32:29+00:00
+Proviso To Rule 88B(1) CGST Rules Barring Interest On Amounts Deposited In Electronic Cash Ledger Is Retrospective: Delhi High Court
+https://www.verdictum.in/delhi-high-court/parmanand-and-sons-food-products-pvt-ltd-v-union-of-india-rule-88b1-cgst-1627260
+
+[Source Link](https://t.me/verdictumlegalupdates/30668)
+
+---
+
+### 2026-12-07T14:02:48+00:00
+National Commission For Scheduled Castes Cannot Threaten SC/ST Act Prosecution To Secure Compliance With Its Directions: Delhi High Court
+https://www.verdictum.in/delhi-high-court/union-of-india-v-national-commission-for-scheduled-castes-ncsc-scst-act-atrocity-1627251
+
+[Source Link](https://t.me/verdictumlegalupdates/30667)
+
+---
+
+### 2026-12-07T13:33:07+00:00
+Calcutta High Court Seeks KMC Report On Action Against Illegal Buildings In Kolkata
+https://www.verdictum.in/calcutta-high-court/calcutta-high-court-seeks-kmc-report-on-action-against-illegal-buildings-in-kolkata-1627250
+
+[Source Link](https://t.me/verdictumlegalupdates/30666)
+
+---
+
+### 2026-12-07T13:12:26+00:00
+Final NCDRC Adjudication Requires Bench Of At Least Two Members: Delhi High Court Sets Aside Order In Mercedes-Benz Case
+https://www.verdictum.in/delhi-high-court/mercedes-benz-india-private-limited-v-universal-consortium-of-engineers-private-limited-2026dhc10894-1627241
+
+[Source Link](https://t.me/verdictumlegalupdates/30665)
+
+---
+
+### 2026-12-07T12:33:06+00:00
+Trial Judge Must Give Reasons For Imposing Maximum Sentence Where Law Prescribes No Minimum Or Permits Fine: Supreme Court
+https://www.verdictum.in/supreme-court/ashok-ram-v-state-of-uttarakhand-2026-insc-1305-trial-court-maximum-sentence-1627240
+
+[Source Link](https://t.me/verdictumlegalupdates/30664)
+
+---
+
+### 2026-12-07T12:22:25+00:00
+Probe Into Delhi Judicial Officer's Death Must Be Fair, Impartial: Supreme Court
+https://www.verdictum.in/supreme-court/supreme-court-says-probe-into-delhi-judicial-officers-death-must-be-fair-impartial-1627245
+
+[Source Link](https://t.me/verdictumlegalupdates/30663)
+
+---
+
+### 2026-12-07T11:52:44+00:00
+Supreme Court Refuses To Stay MP High Court Order Striking Down 27% OBC Quota, Seeks State's Reply in Four Weeks
+https://www.verdictum.in/supreme-court/sc-refuses-to-stay-mp-high-court-order-striking-down-27-obc-quota-1627244
+
+[Source Link](https://t.me/verdictumlegalupdates/30662)
+
+---
+
+### 2026-12-07T11:13:03+00:00
+Supreme Court Refuses To Lift Ban On 'Madirapan' Song From Salman Khan's 'Maatrubhumi', Asks "Why Show Army In Bad Shape?"
+https://www.verdictum.in/supreme-court/lift-ban-madirapan-song-salman-khan-maatrubhumi-1627243
+
+[Source Link](https://t.me/verdictumlegalupdates/30661)
+
+---
+
+### 2026-12-07T10:32:22+00:00
+Manipur Sexual Violence Case: Supreme Court Directs CBI To Arrange Delhi-Based Interpreter For Third Survivor's Testimony
+https://www.verdictum.in/supreme-court/directs-cbi-arrange-delhiinterpreter-third-survivor-testimony-1627242
+
+[Source Link](https://t.me/verdictumlegalupdates/30660)
+
+---
+
+### 2026-12-07T09:52:42+00:00
+Internal Management Reason Cannot Justify Violation Of Detenu's Fundamental Right To Representation Under Article 22(5) Constitution: Andhra Pradesh High Court
+https://www.verdictum.in/andhra-pradesh-high-court/boya-lakshmi-v-the-state-of-andhra-pradesh-advisory-board-preventive-detention-1627233
+
+[Source Link](https://t.me/verdictumlegalupdates/30659)
+
+---
+
+### 2026-12-07T09:13:21+00:00
+Supreme Court Seeks Centre's Response On PIL For Framework To Verify Credentials Of Digital Journalists
+https://www.verdictum.in/supreme-court/centre-response-pil-framework-verify-credentials-digital-journalists-1627237
+
+[Source Link](https://t.me/verdictumlegalupdates/30658)
 
 ---
 
@@ -49,118 +161,6 @@ Merit-Based Placement Against Horizontal ESM Quota Does Not Exhaust Reservation 
 https://www.verdictum.in/punjab-and-haryana-high-court/kaushalya-v-state-of-haryana-and-others-connected-with-shri-pal-and-another-v-state-of-haryana-and-others-1627203
 
 [Source Link](https://t.me/verdictumlegalupdates/30652)
-
----
-
-### 2026-12-06T15:02:27+00:00
-Interest On Statutory Interest Can Be Awarded In Cases Of Inordinate Delay In Income Tax Refund: Supreme Court
-https://www.verdictum.in/supreme-court/2026-insc-1315-union-of-india-ors-v-kanhaiya-lal-1627177
-
-[Source Link](https://t.me/verdictumlegalupdates/30651)
-
----
-
-### 2026-12-06T13:32:41+00:00
-Gross Violation Of Judicial Propriety: Calcutta High Court Pulls Up Judge For Copy Pasting From Earlier Judgment
-https://www.verdictum.in/calcutta-high-court/ms-andaman-timber-industries-ltd-v-collector-land-acquisition-and-another-2026chc-pb143-db-1627176
-
-[Source Link](https://t.me/verdictumlegalupdates/30650)
-
----
-
-### 2026-12-06T12:02:40+00:00
-Writ Of Mandamus Cannot Ordinarily Be Used To Secure Specific Performance Of Tender Contract Or Determinable Damages: Supreme Court
-https://www.verdictum.in/supreme-court/seclink-technologies-corporation-v-state-of-maharashtra-and-others-2026-insc-1316-1627175
-
-[Source Link](https://t.me/verdictumlegalupdates/30649)
-
----
-
-### 2026-12-06T10:32:59+00:00
-Person Unconnected With Scheduled Offence Can Face PMLA Prosecution For Knowingly Assisting Concealment Or Use Of Crime Proceeds: Calcutta High Court
-https://www.verdictum.in/calcutta-high-court/vineet-kothari-cw-ranjit-singh-kothari-and-others-v-enforcement-directorate-1627163
-
-[Source Link](https://t.me/verdictumlegalupdates/30648)
-
----
-
-### 2026-12-06T09:02:59+00:00
-Insurer's Branch Office Doesn't Give MACT Territorial Jurisdiction: Karnataka High Court
-https://www.verdictum.in/karnataka-high-court/nilabai-v-hussain-insurance-branch-office-motor-accident-jurisdiction-1627150
-
-[Source Link](https://t.me/verdictumlegalupdates/30647)
-
----
-
-### 2026-12-06T07:32:38+00:00
-Accused Allegedly Allured Married Lady To Get Divorce & Thereafter Refused To Marry Her: Chhattisgarh High Court Rejects Anticipatory Bail Plea
-https://www.verdictum.in/chhattisgarh-high-court/pallav-shukla-v-state-of-chhattisgarh-2026cghc49488-alluring-married-lady-divorce-anticipatory-bail-1627147
-
-[Source Link](https://t.me/verdictumlegalupdates/30646)
-
----
-
-### 2026-12-06T06:02:57+00:00
-Rent Court Cannot Order Repossession Of Guest Houses Excluded Under Tamil Nadu Landlords And Tenants Act: Madras High Court
-https://www.verdictum.in/madras-high-court/ms-t-nagar-chennai-stays-and-others-v-p-rajendran-and-another-2026mhc4850-1627140
-
-[Source Link](https://t.me/verdictumlegalupdates/30645)
-
----
-
-### 2026-12-06T04:32:16+00:00
-Rajasthan Service Rules| Maternity Leave Has To Be Counted By Occasions Availed During Service, Not By Total Number Of Children: Rajasthan High Court
-https://www.verdictum.in/rajasthan-high-court/priyanka-v-state-of-rajasthan-second-maternity-leave-to-women-government-employee-first-child-1627139
-
-[Source Link](https://t.me/verdictumlegalupdates/30644)
-
----
-
-### 2026-12-05T15:13:16+00:00
-'No Shortcut Method': Supreme Court Imposes Costs On Couple For Filing Article 32 Plea While Cases Were Pending Before Family Court
-https://www.verdictum.in/supreme-court/imposes-costs-couple-article-32-plea-matters-pending-family-court-high-court-1627149
-
-[Source Link](https://t.me/verdictumlegalupdates/30643)
-
----
-
-### 2026-12-05T14:33:15+00:00
-No Fresh Probe Into Matters Covered By Vantara SIT: Supreme Court Refers Wildlife Import Question To Larger Bench
-https://www.verdictum.in/supreme-court/no-fresh-probe-matters-closed-vantara-sit-findings-1627148
-
-[Source Link](https://t.me/verdictumlegalupdates/30642)
-
----
-
-### 2026-12-05T13:52:54+00:00
-No Circulation Of Letters For Adjournment To File Counter Or Rejoinder Affidavits: Supreme Court
-https://www.verdictum.in/supreme-court/no-letters-adjournment-file-counter-rejoinder-affidavit-1627145
-
-[Source Link](https://t.me/verdictumlegalupdates/30641)
-
----
-
-### 2026-12-05T13:22:53+00:00
-Bombay High Court Asks Meta Not To Suspend World Hindu Foundation's Instagram Handle Till December 7
-https://www.verdictum.in/bombay-high-court/world-hindu-foundation-v-union-of-india-meta-suspend-world-hindu-foundation-instagram-1627146
-
-[Source Link](https://t.me/verdictumlegalupdates/30640)
-
----
-
-### 2026-12-05T12:52:52+00:00
-Risk To Tenure In Elected Office Or To Political Career Is No Ground By Itself To Stay Conviction: Allahabad High Court
-https://www.verdictum.in/allahabad-high-court/omkar-gupta-v-state-of-uttar-pradesh-and-another-suspension-conviction-politician-1627138
-
-[Source Link](https://t.me/verdictumlegalupdates/30639)
-
----
-
-### 2026-12-05T12:02:51+00:00
-Unauthorised Live-Streaming Of Court Proceedings  Amounts To Contempt Of Court: Rajasthan High Court
-https://www.verdictum.in/rajasthan-high-court/mahendra-kumar-regar-and-others-v-rajasthan-staff-selection-board-and-another-2026rj-jp49236-1627133
-
-[Source Link](https://t.me/verdictumlegalupdates/30638)
 
 ---
 
