@@ -1,146 +1,147 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-07T05:43:04+00:00*
+*Last Updated: 2026-12-07T13:02:37+00:00*
 
 ---
 
-### 2026-12-07T05:43:04+00:00
-Chhattisgarh High Court Dismisses PIL Seeking Proof That Viruses Cause Diseases & Ban On Vaccines
-https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-dismisses-pil-challenging-germ-theory-disease-561406
+### 2026-12-07T13:02:37+00:00
+Karnataka High Court Disposes Of PIL Seeking Mandatory Fare Meters In Taxis After State Assures Compliance
+https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-disposes-pil-state-directs-cab-operating-state-install-fare-meters-561502
 
-[Read on Telegram](https://t.me/livelawindia/126134)
-
----
-### 2026-12-07T05:44:04+00:00
-Wronged But Not Compensated : An Account Of Wrongful Prosecution
-https://www.livelaw.in/articles/wronged-compensated-wrongful-prosecution-account-561410
-
-[Read on Telegram](https://t.me/livelawindia/126135)
+[Read on Telegram](https://t.me/livelawindia/126200)
 
 ---
-### 2026-12-07T05:53:24+00:00
-Death Due To Bomb Blast In Moving Vehicle Entitles Dependants To Compensation Under Motor Vehicles Act: P&H High Court
-https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-bomb-blast-in-passenger-jeep-is-an-accident-arising-out-of-use-of-motor-vehicle-561411
+### 2026-12-07T13:17:27+00:00
+Jammu & Kashmir And Ladakh High Court Weekly Roundup
+November 30 – December 6, 2026
+https://www.livelaw.in/high-court/jammu-kashmir/jammu-kashmir-and-ladakh-high-court-weekly-roundupnovember-30-december-6-2026-561421
 
-[Read on Telegram](https://t.me/livelawindia/126136)
-
----
-### 2026-12-07T06:01:44+00:00
-Five Years After Child's Death At Incomplete Ahgam Bridge, Father Moves J&K&L High Court Seeking Compensation
-https://www.livelaw.in/high-court/jammu-kashmir/five-years-after-childs-death-at-incomplete-ahgam-bridge-father-moves-jk-high-court-seeking-compensation-directions-for-filing-of-challan-561422
-
-[Read on Telegram](https://t.me/livelawindia/126137)
+[Read on Telegram](https://t.me/livelawindia/126201)
 
 ---
-### 2026-12-07T06:02:04+00:00
-LiveLaw Kerala High Court Weekly Round-Up: November 30 – December 6, 2026
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-weekly-round-up-november-december-2026-561412
+### 2026-12-07T13:25:27+00:00
+Surat Rape Case: Narayan Sai Withdraws From Gujarat High Court Temporary Bail Plea To Visit Ailing Mother
+https://www.livelaw.in/high-court/gujarat-high-court/narayan-sai-withdraws-from-gujarat-high-court-temporary-bail-plea-to-visit-ailing-mother-561535
 
-[Read on Telegram](https://t.me/livelawindia/126138)
-
----
-### 2026-12-07T06:03:24+00:00
-Supreme Court Allows Bilkis Bano To Join As Party In Convicts' Appeal
-https://www.livelaw.in/top-stories/supreme-court-allows-bilkis-bano-to-join-as-party-in-convicts-appeal-561424
-
-[Read on Telegram](https://t.me/livelawindia/126139)
+[Read on Telegram](https://t.me/livelawindia/126202)
 
 ---
-### 2026-12-07T06:12:24+00:00
-Rape FIR Lodged Nine Months After Alleged Incident: Chhattisgarh High Court Grants Pre-Arrest Bail To Accused
-https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-grants-anticipatory-bail-to-rape-accused-report-lodged-after-9-months-from-date-alleged-incident-561413
+### 2026-12-07T13:29:47+00:00
+Complaints Alleging Financial Irregularities In Kitex Garments Being Examined By National Stock Exchange: SEBI Tells Kerala High Court
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-closes-probe-kitex-garments-financial-transactions-561537
 
-[Read on Telegram](https://t.me/livelawindia/126140)
-
----
-### 2026-12-07T06:15:15+00:00
-Delhi Riots Larger Conspiracy Case: Court Allows Accused Shadab Ahmad To Attend LLB Classes, Appear For Exams In Ghaziabad
-https://www.livelaw.in/news-updates/delhi-riots-larger-conspiracy-case-court-allows-accused-shadab-ahmad-to-attend-llb-classes-appear-for-exams-in-ghaziabad-561428
-
-[Read on Telegram](https://t.me/livelawindia/126141)
+[Read on Telegram](https://t.me/livelawindia/126203)
 
 ---
-### 2026-12-07T06:23:05+00:00
-High Court Seeks Centre, Delhi Govt, NHAI Reports On Steps To Identify Uninsured Vehicles Plying On Roads
-https://www.livelaw.in/high-court/delhi-high-court/high-court-seeks-centre-delhi-govt-nhai-reports-on-steps-to-identify-uninsured-vehicles-plying-on-roads-561415
+### 2026-12-07T13:38:07+00:00
+S. 138 NI Act | Expired Cheque Can't Be Revalidated By Altering Date Unilaterally : Supreme Court
+https://www.livelaw.in/supreme-court/s-138-ni-act-expired-cheque-cant-be-revalidated-by-altering-date-unilaterally-supreme-court-561541
 
-[Read on Telegram](https://t.me/livelawindia/126142)
-
----
-### 2026-12-07T06:23:35+00:00
-'Limitation Cannot Be Defeated By Belated Claims Of Knowledge': J&K High Court Quashes Order Condoning 31-Year Delay In Land Dispute
-https://www.livelaw.in/high-court/jammu-kashmir/limitation-cannot-be-defeated-by-belated-claims-of-knowledge-jk-high-court-quashes-order-condoning-31-year-delay-in-land-dispute-561433
-
-[Read on Telegram](https://t.me/livelawindia/126143)
+[Read on Telegram](https://t.me/livelawindia/126204)
 
 ---
-### 2026-12-07T06:23:55+00:00
-'Injustice Not Defined By Gender': Kerala Court Acquits Film Director Liju Krishna In Rape Case Citing Possible Misuse Of Law
-https://www.livelaw.in/news-updates/kerala-court-director-liju-krishna-acquitted-rape-case-561434
+### 2026-12-07T13:42:27+00:00
+DA Arrears: P&H High Court Gives Punjab Chief Secretary 'One Last Opportunity' To Reply To Contempt Notice, Directs Him To Appear
+https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-da-arrears-contempt-punjab-chief-secretary-one-last-opportunity-to-reply-to-show-cause-directs-him-to-appear-in-person-561540
 
-[Read on Telegram](https://t.me/livelawindia/126144)
-
----
-### 2026-12-07T06:29:55+00:00
-Over ₹23 Lakh Compensation For Illegal Arrest: Allahabad High Court Orders ₹25K Per Day To 3 Men In Gangsters Act Case
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-25000-per-day-compensation-illegal-arrest-detention-gangsters-act-561436
-
-[Read on Telegram](https://t.me/livelawindia/126145)
+[Read on Telegram](https://t.me/livelawindia/126205)
 
 ---
-### 2026-12-07T06:32:15+00:00
-Tenant's Psychiatric Illness Cannot Excuse Delay In Rent Deposit: Calcutta High Court
-https://www.livelaw.in/high-court/calcutta-high-court/tenants-psychiatric-illness-cannot-excuse-delay-in-rent-deposit-calcutta-high-court-561414
+### 2026-12-07T14:02:57+00:00
+Categories Of Family Members Eligible For Compassionate Appointment Can't Be Enlarged Beyond Express Terms Of Scheme: Chhattisgarh High Court
+https://www.livelaw.in/high-court/chhattisgarh-high-court/categories-eligible-family-members-compassionate-appointment-scheme-cant-enlarged-beyond-express-terms-561508
 
-[Read on Telegram](https://t.me/livelawindia/126146)
-
----
-### 2026-12-07T06:41:15+00:00
-'Why Show Army In Bad Light?' : Supreme Court Rejects Salman Khan Film's Plea Against Direction To Remove 'Maatrubhumi' Film Song
-https://www.livelaw.in/top-stories/supreme-court-rejects-salman-khan-films-plea-against-direction-to-remove-maatrubhumi-film-song-561437
-
-[Read on Telegram](https://t.me/livelawindia/126147)
+[Read on Telegram](https://t.me/livelawindia/126206)
 
 ---
-### 2026-12-07T06:43:15+00:00
-Land Leased By J&K Govt In Haryana Can't Be Bought By Tenants Under Punjab Security Of Land Tenures Act: P&H High Court
-https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-land-leased-by-jammu-kashmir-government-in-haryana-cant-be-bought-by-tenants-under-punjab-security-of-land-tenures-act-561425
+### 2026-12-07T14:12:57+00:00
+Is Formal, Legal Mechanism Needed For Converting To Hinduism? Kerala High Court Asks In Christian Family's Reconversion Plea
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-christian-family-conversion-plea-561549
 
-[Read on Telegram](https://t.me/livelawindia/126148)
-
----
-### 2026-12-07T06:52:55+00:00
-P&H High Court Imposes ₹20K Costs On Litigant For Concealing Withdrawal Of Earlier FIR Quashing Plea
-https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-imposes-20000-costs-on-petitioner-for-misleading-concealing-earlier-quashing-petition-an-abuse-of-process-561429
-
-[Read on Telegram](https://t.me/livelawindia/126149)
+[Read on Telegram](https://t.me/livelawindia/126207)
 
 ---
-### 2026-12-07T06:56:15+00:00
-'S 197 CrPC Sanction Only For Official Duties' : Supreme Court Allows Prosecution Of Cops In Women Assault Case
-https://www.livelaw.in/top-stories/s-197-crpc-sanction-only-for-official-duties-supreme-court-allows-prosecution-of-cops-in-women-assault-case-561438
+### 2026-12-07T14:22:57+00:00
+Renukaswamy Murder Case: Karnataka High Court Grants Temporary Bail To Actress Pavitra Gowda To Attend Brother's Wedding
+https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-grants-temporary-bail-actress-pavitra-gowda-renukaswamy-murder-case-561551
 
-[Read on Telegram](https://t.me/livelawindia/126150)
-
----
-### 2026-12-07T07:00:55+00:00
-Supreme Court Rejects Plea Seeking Implementation Of RTE Act, Various Labour Legislations
-https://www.livelaw.in/top-stories/supreme-court-rejects-plea-seeking-implementation-of-rte-act-various-labour-legislations-561439
-
-[Read on Telegram](https://t.me/livelawindia/126151)
+[Read on Telegram](https://t.me/livelawindia/126208)
 
 ---
-### 2026-12-07T07:02:46+00:00
-Changes In Eligibility Criteria Can't Apply Retrospectively To Deny Appointment To Candidate Eligible On Date Of Application: AP High Court
-https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-sets-aside-rejection-claim-village-revenue-officer-appointment-561430
+### 2026-12-07T14:32:38+00:00
+Can Every Absconder Be Tried In Absentia? Understanding Limits Of Trial In Absentia Under Section 356 Of BNSS
+https://www.livelaw.in/articles/understanding-limits-trial-absentia-section356-bnss-561525
 
-[Read on Telegram](https://t.me/livelawindia/126152)
+[Read on Telegram](https://t.me/livelawindia/126209)
 
 ---
-### 2026-12-07T07:15:25+00:00
-Delhi High Court Deprecates Practice Of Lawyers Withdrawing Cases And Later Claiming Lack Of Instructions From Clients
-https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-deprecates-practice-of-lawyers-withdrawing-cases-and-later-claiming-lack-of-instructions-from-clients-561441
+### 2026-12-07T14:42:28+00:00
+Chhattisgarh High Court Denies Mother Custody Of Minor Daughters, Cites Their Emotional Bond & Sense Of Security With Grandfather
+https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-allow-grandfather-retain-custody-minor-granddaughters-561513
 
-[Read on Telegram](https://t.me/livelawindia/126153)
+[Read on Telegram](https://t.me/livelawindia/126210)
+
+---
+### 2026-12-07T15:02:48+00:00
+Chhattisgarh High Court Grants Bail To Govt Employee In ₹46 Lakh Investment Fraud Case, Cites Absence Of Criminal Antecedents
+https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-grants-bail-govt-servant-46-lakh-investment-fraud-case-absence-criminal-antecedents-561514
+
+[Read on Telegram](https://t.me/livelawindia/126211)
+
+---
+### 2026-12-07T15:12:48+00:00
+Undertaking Furnished Due To Lack Of Legal Awareness Can't Defeat Genuine Claim For Electrocution Compensation: Chhattisgarh High Court
+https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-upholds-rs-1149-lakh-compensation-pregnant-womans-electrocution-death-561532
+
+[Read on Telegram](https://t.me/livelawindia/126212)
+
+---
+### 2026-12-07T15:25:58+00:00
+Judicial Officer Aman Sharma's Death: Supreme Court Questions Delhi Police Over Slack In Investigation
+https://www.livelaw.in/top-stories/supreme-court-judicial-officer-aman-sharma-death-suicide-matrimonial-pressure-delhi-police-questioned-for-not-being-prompt-need-for-fair-probe-561554
+
+[Read on Telegram](https://t.me/livelawindia/126213)
+
+---
+### 2026-12-07T15:28:38+00:00
+2026 LiveLaw (SC) 1252 | CENTRAL BUREAU OF INVESTIGATION v.S. KANNAN
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1252-central-bureau-of-investigation-vs-kannan-561556
+
+[Read on Telegram](https://t.me/livelawindia/126214)
+
+---
+### 2026-12-07T15:30:38+00:00
+2026 LiveLaw (SC) 1253 | Barasha Borah Bordoloi v. Diganta Borah
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1253-barasha-borah-bordoloi-v-diganta-borah-561557
+
+[Read on Telegram](https://t.me/livelawindia/126215)
+
+---
+### 2026-12-07T15:32:58+00:00
+Inability To Conceive Children Or Taking Up Higher Studies Without Husband's Permission Not Ground For Divorce: Telangana High Court
+https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-taking-up-higher-studies-husband-permission-divorce-ground-561558
+
+[Read on Telegram](https://t.me/livelawindia/126216)
+
+---
+### 2026-12-07T15:34:38+00:00
+2026 LiveLaw (SC) 1254 | MOHAN CHANDRA P. VERSUS THE STATE OF KARNATAKA & ORS.
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1254-mohan-chandra-p-versus-the-state-of-karnataka-ors-561560
+
+[Read on Telegram](https://t.me/livelawindia/126217)
+
+---
+### 2026-12-07T15:35:38+00:00
+2026 LiveLaw (SC) 1255 |M/s RMH Control System v. M/s Indo Swiss Electricals and Enterprises
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1255-ms-rmh-control-system-v-ms-indo-swiss-electricals-and-enterprises-561561
+
+[Read on Telegram](https://t.me/livelawindia/126218)
+
+---
+### 2026-12-07T19:27:09+00:00
+LiveLaw High Courts Daily Highlights: December 07, 2026
+https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-07-2026-561568
+
+[Read on Telegram](https://t.me/livelawindia/126219)
 
 ---
