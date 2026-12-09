@@ -1,6 +1,110 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-12-08T15:32:47+00:00*
+*Last Updated: 2026-12-09T11:53:10+00:00*
+
+---
+
+### 2026-12-09T11:53:10+00:00
+Delhi NCR Rape Incidents| Supreme Court Says Undated Audit Reports Will Not Count As Compliance, Seeks Time-Bound Safety Measures
+https://www.verdictum.in/supreme-court/in-re-recent-rape-incidents-in-delhi-ncr-delhi-rape-cases-status-reports-and-action-plans-1627384
+
+[Source Link](https://t.me/verdictumlegalupdates/30706)
+
+---
+
+### 2026-12-09T11:12:54+00:00
+Rajasthan High Court Directs State To Provide Drinking Water, Toilets, Crèche In Family Courts, Prepare Uniform Infrastructure Plan
+https://www.verdictum.in/bombay-high-court/jago-janta-society-v-union-of-india-gaps-in-family-courts-1627383
+
+[Source Link](https://t.me/verdictumlegalupdates/30705)
+
+---
+
+### 2026-12-09T10:32:29+00:00
+Supreme Court Asks Solicitor General To Take Instructions On AAP MP Sanjay Singh's Plea Against Merger Of Seven Rajya Sabha MPs With BJP
+https://www.verdictum.in/supreme-court/solicitor-general-instructions-aap-mp-sanjay-singh-merger-seven-rajya-sabha-mp-bjp-1627382
+
+[Source Link](https://t.me/verdictumlegalupdates/30704)
+
+---
+
+### 2026-12-09T10:02:28+00:00
+Mere Allegation Of Being Present At Second Marriage No Ground To Face Charges: Supreme Court Sets Aside Complaint Against Relatives
+https://www.verdictum.in/supreme-court/a-v-state-of-maharashtra-2026-insc-1330-second-marriage-husband-relatives-1627381
+
+[Source Link](https://t.me/verdictumlegalupdates/30703)
+
+---
+
+### 2026-12-09T09:16:47+00:00
+Absence Of Formally Solemnised Marriage Not Decisive For The Purpose Of Section 5(n) POCSO Act: Delhi High Court
+https://www.verdictum.in/delhi-high-court/ajay-bobby-v-state-nct-of-delhi-formally-solemnised-marriage-aggravated-penetrative-sexual-assault-1627378
+
+[Source Link](https://t.me/verdictumlegalupdates/30702)
+
+---
+
+### 2026-12-09T08:32:36+00:00
+Incidents Before POCSO Act Commencement Cannot Be Clubbed With Later Incidents To Constitute Aggravated Penetrative Sexual Assault: Delhi High Court
+https://www.verdictum.in/delhi-high-court/manas-batolar-v-state-govt-of-nct-of-delhi-aggravated-penetrative-sexual-assault-1627375
+
+[Source Link](https://t.me/verdictumlegalupdates/30701)
+
+---
+
+### 2026-12-09T07:52:15+00:00
+Permanent Employee's Superannuation While Defending Award In His Favour Cannot Be Urged To Make Compensation "Only Appropriate Relief": Supreme Court
+https://www.verdictum.in/supreme-court/bn-singh-v-ms-hindustan-antibiotic-ltd-labour-court-award-permanent-employees-superannuation-1627373
+
+[Source Link](https://t.me/verdictumlegalupdates/30700)
+
+---
+
+### 2026-12-09T07:11:34+00:00
+Delhi High Court Refuses To Direct Disclosure Of Biological Mother's Identity To Adoptee In Absence Of Her Consent
+https://www.verdictum.in/delhi-high-court/ss-v-union-of-india-cara-biological-mother-right-to-privacy-1627370
+
+[Source Link](https://t.me/verdictumlegalupdates/30699)
+
+---
+
+### 2026-12-09T06:40:33+00:00
+Breaking: Supreme Court Says It Will Permit Urus At Thiruparankundram Dargah, Seeks ASI Report On Distance Between Dargah, Flag Post & Deepathoon
+https://www.verdictum.in/supreme-court/urus-thiruparankundram-dargah-asi-report-distance-dargah-flag-post-deepathoon-1627366
+
+[Source Link](https://t.me/verdictumlegalupdates/30698)
+
+---
+
+### 2026-12-09T06:06:12+00:00
+They Should Have Hailed Lord Muruga Alone: Madras HC Criticizes Temple Event Commentators Who Invoked “Arohara” For CM Vijay
+https://www.verdictum.in/madras-high-court/theeran-thirumurugan-v-the-principal-secretary-to-government-praise-cm-soorasamharam-ceremony-1627362
+
+[Source Link](https://t.me/verdictumlegalupdates/30697)
+
+---
+
+### 2026-12-09T05:38:11+00:00
+Conviction Can’t Be Recorded Solely On Strength Of DNA Evidence Without Independent Corroborative Proof: Supreme Court Sets Aside Conviction In Minor's Rape & Murder Case
+https://www.verdictum.in/supreme-court/javed-rehman-shaikh-v-the-state-of-maharashtra-2026-insc-1328-conviction-dna-evidence-1627357
+
+[Source Link](https://t.me/verdictumlegalupdates/30696)
+
+---
+
+### 2026-12-09T05:02:30+00:00
+Candidate Featuring In Any List Doesn’t Possess Indefeasible Right To Be Appointed To Post: Supreme Court Dismisses Tripura Police Constables' Appeal
+https://www.verdictum.in/supreme-court/shri-bidhan-bhowmik-v-the-state-of-tripura-2026-insc-1327-candidate-right-post-tripura-police-constables-1627356
+
+[Source Link](https://t.me/verdictumlegalupdates/30695)
+
+---
+
+### 2026-12-09T04:33:20+00:00
+Maintenance Order Already In Existence When Interim Order Was Passed Cannot By Itself Be Change In Circumstances U/S 25(2) DV Act: Orissa High Court
+https://www.verdictum.in/orissa-high-court/b-v-s-domestic-violence-act-interim-order-crpc-cpc-1627346
+
+[Source Link](https://t.me/verdictumlegalupdates/30694)
 
 ---
 
@@ -57,110 +161,6 @@ Banke Bihari Temple "Misused & Abused" By Those Managing It, Pilgrims Harassed: 
 https://www.verdictum.in/supreme-court/banke-bihari-temple-misused-abused-by-those-managing-it-pilgrims-harassed-1627316
 
 [Source Link](https://t.me/verdictumlegalupdates/30687)
-
----
-
-### 2026-12-08T12:02:19+00:00
-Supreme Court To Examine Expert Panel Report On Aravallis, Says Won't Deal With Individual Claims
-https://www.verdictum.in/supreme-court/expert-panel-report-on-aravallis-says-wont-deal-with-individual-claims-1627313
-
-[Source Link](https://t.me/verdictumlegalupdates/30686)
-
----
-
-### 2026-12-08T11:32:18+00:00
-Supreme Court Denies Bail To Shyamkanu Mahanta, Siddharth Sharma In Zubeen Garg Death Case
-https://www.verdictum.in/supreme-court/bail-denied-shyamkanu-mahanta-siddharth-sharma-zubeen-garg-death-case-1627312
-
-[Source Link](https://t.me/verdictumlegalupdates/30685)
-
----
-
-### 2026-12-08T11:02:18+00:00
-Passport Kept In Judicial Custody Does Not Authorise Foreigner’s Stay Beyond Visa Period: Delhi High Court
-https://www.verdictum.in/delhi-high-court/abdul-raheem-kamalideen-kehinde-v-state-2026dhc10808-foreigners-act-1627309
-
-[Source Link](https://t.me/verdictumlegalupdates/30684)
-
----
-
-### 2026-12-08T10:32:57+00:00
-Supreme Court Orders Reinstatement Of IAS Officer Rinku Dhugga In Thyagaraj Stadium Dog-Walking Row, Revives Chargesheet
-https://www.verdictum.in/supreme-court/reinstatement-ias-officer-rinku-dhugga-thyagaraj-stadium-dog-walking-row-1627311
-
-[Source Link](https://t.me/verdictumlegalupdates/30683)
-
----
-
-### 2026-12-08T09:47:56+00:00
-Supreme Court 5-Judge Bench To Hear CEC Act Challenge In January, Rejects Applications Seeking Recall Of Split Verdict
-https://www.verdictum.in/supreme-court/5-judge-bench-hear-cec-act-challenge-january-rejects-applications-seeking-recall-split-verdict-1627310
-
-[Source Link](https://t.me/verdictumlegalupdates/30682)
-
----
-
-### 2026-12-08T09:31:55+00:00
-Life Sentence U/S 409 IPC Cannot Be Decisive Measure Of Gravity Where Its Compatibility U/S 420 IPC Remains Open: Delhi High Court Grants Bail In ₹315 Crore NBFC Case
-https://www.verdictum.in/delhi-high-court/achal-kumar-jindal-v-state-nct-of-delhi-315-crore-nbfc-case-1627308
-
-[Source Link](https://t.me/verdictumlegalupdates/30681)
-
----
-
-### 2026-12-08T09:02:34+00:00
-Orissa High Court Refuses To Quash Two-Year Service Bond Requirement For PG, Super-Specialist Doctors
-https://www.verdictum.in/orissa-high-court/dr-avinash-taunk-v-state-of-odisha-and-others-medical-doctors-service-bond-pg-1627306
-
-[Source Link](https://t.me/verdictumlegalupdates/30680)
-
----
-
-### 2026-12-08T08:32:53+00:00
-Passage Of Time Cannot Extinguish Fundamental Right Of Rape Survivor To Make Reproductive Choice: Delhi High Court Allows Minor To Terminate 29-Week Pregnancy
-https://www.verdictum.in/delhi-high-court/minor-rape-survivor-through-father-v-state-government-of-nct-of-delhi-medical-termination-of-pregnancy-act-1627303
-
-[Source Link](https://t.me/verdictumlegalupdates/30679)
-
----
-
-### 2026-12-08T08:02:12+00:00
-No Prior Sanction Required To Prosecute Public Servant For Outraging Woman’s Modesty: Supreme Court Revives Case Against Assam Police Officers
-https://www.verdictum.in/supreme-court/barasha-borah-bordoloi-v-diganta-borah-and-indranil-barua-2026-insc-1321-1627302
-
-[Source Link](https://t.me/verdictumlegalupdates/30678)
-
----
-
-### 2026-12-08T07:32:51+00:00
-Where Fiduciary Relationship Exists, Burden Of Proving Good Faith Of Transaction Lies On Party In Position Of Active Confidence: Supreme Court
-https://www.verdictum.in/supreme-court/major-singh-d-v-ajmer-singh-d-thr-lrs-issueless-uncle-s-111-evidence-act-1627296
-
-[Source Link](https://t.me/verdictumlegalupdates/30677)
-
----
-
-### 2026-12-08T07:02:31+00:00
-Complainant Can’t Unilaterally Alter Cheque Date To Revalidate Stale Cheque: Supreme Court Acquits Accused
-https://www.verdictum.in/supreme-court/ms-rmh-control-system-v-ms-indo-swiss-electricals-enterprises-2026-insc-1322-complainant-cheque-1627291
-
-[Source Link](https://t.me/verdictumlegalupdates/30676)
-
----
-
-### 2026-12-08T06:17:09+00:00
-Supreme Court Agrees To Hear Thiruparankundram Sikandar Dargah's Plea Seeking Unobstructed Conduct Of Annual Urs From Dec 10
-https://www.verdictum.in/supreme-court/agrees-dargah-plea-seeking-unobstructed-conduct-annual-urs-december-10-1627289
-
-[Source Link](https://t.me/verdictumlegalupdates/30675)
-
----
-
-### 2026-12-08T05:52:40+00:00
-Weekly Overview| Supreme Court Judgments: November 30 – December 4, 2026
-https://www.verdictum.in/weekly-summary/weekly-overview-supreme-court-judgments-november-30-december-4-2026-1627286
-
-[Source Link](https://t.me/verdictumlegalupdates/30674)
 
 ---
 
