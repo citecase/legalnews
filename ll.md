@@ -1,146 +1,146 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-08T13:23:46+00:00*
+*Last Updated: 2026-12-09T11:32:07+00:00*
 
 ---
 
-### 2026-12-08T13:23:46+00:00
-Supreme Court Replaces Arbitration Panel Headed By Ex-SC Judge With Sole Arbitrator In HCL-Rajasthan DISCOMs Dispute
-https://www.livelaw.in/arbitration-cases/supreme-court-replaces-arbitration-panel-headed-by-ex-sc-judge-with-sole-arbitrator-in-hcl-rajasthan-discoms-dispute-561683
+### 2026-12-09T11:32:07+00:00
+Kerala High Court Hopes Centre Will Consider State's Demand For AIIMS By 2031; Highlights Need To Combat Infectious Diseases
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-disposes-pil-seeking-establishment-of-aiims-in-kerala-561825
 
-[Read on Telegram](https://t.me/livelawindia/126291)
-
----
-### 2026-12-08T13:37:46+00:00
-DNA Evidence Alone Cannot Sustain Conviction Without Corroboration, Supreme Court Acquits Man In Child Rape-Murder Case
-https://www.livelaw.in/supreme-court/dna-evidence-alone-cannot-sustain-conviction-without-corroboration-supreme-court-acquits-man-in-child-rape-murder-case-561685
-
-[Read on Telegram](https://t.me/livelawindia/126292)
+[Read on Telegram](https://t.me/livelawindia/126388)
 
 ---
-### 2026-12-08T13:38:26+00:00
-2026 LiveLaw (SC) 1263 |  JAVED REHMAN SHAIKH VERSUS THE STATE OF MAHARASHTRA
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1263-javed-rehman-shaikh-versus-the-state-of-maharashtra-561686
+### 2026-12-09T11:47:47+00:00
+Akash Custodial Death: Madras High Court Sets Aside Orders Accepting Bail Bonds Of Accused Cops, Says SC/ST Act Procedure Not Followed
+https://www.livelaw.in/high-court/madras-high-court/madras-high-court-akash-custodial-death-bail-accused-cops-cancelled-561829
 
-[Read on Telegram](https://t.me/livelawindia/126293)
-
----
-### 2026-12-08T13:43:16+00:00
-Conflicting Eye-Test Reports In CRPF Recruitment; J&K&L High Court Orders Fresh Medical Exam By AIIMS Ophthalmologist
-https://www.livelaw.in/high-court/jammu-kashmir/conflicting-eye-test-reports-in-crpf-recruitment-jk-high-court-orders-fresh-medical-examination-by-aiims-ophthalmologist-561587
-
-[Read on Telegram](https://t.me/livelawindia/126294)
+[Read on Telegram](https://t.me/livelawindia/126389)
 
 ---
-### 2026-12-08T13:43:26+00:00
-Accused Who Otherwise Deserves Bail Can't Be Denied It For Non-Disclosure Of Criminal Antecedents : Supreme Court
-https://www.livelaw.in/top-stories/accused-who-otherwise-deserves-bail-cant-be-denied-it-for-non-disclosure-of-criminal-antecedents-supreme-court-561687
+### 2026-12-09T11:50:07+00:00
+Calcutta High Court Withholds Salary Of Govt Officials Over False Report On Compensation To Families Of Inmates Who Died In Custody
+https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-withholds-salary-of-govt-officials-over-false-report-on-compensation-to-families-of-inmates-who-died-in-custody-561830
 
-[Read on Telegram](https://t.me/livelawindia/126295)
-
----
-### 2026-12-08T13:44:46+00:00
-2026 LiveLaw (SC) 1264 | YASH @ YASHLO .VS. STATE OF GUJARAT
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1264-yash-yashlo-vs-state-of-gujarat-561688
-
-[Read on Telegram](https://t.me/livelawindia/126296)
+[Read on Telegram](https://t.me/livelawindia/126390)
 
 ---
-### 2026-12-08T13:51:06+00:00
-Kerala High Court Grants Escort Parole To Life Convict To Persuade Daughter To Attend School
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-one-days-escort-parole-life-convict-persuade-daughter-attend-school-561690
+### 2026-12-09T11:51:47+00:00
+Aravalli Mining: Supreme Court Allows Uranium Corporation To Pursue Environmental Clearance, Says No Similar Benefit To Private Players
+https://www.livelaw.in/top-stories/supreme-court-aravalli-hills-ranges-mining-operations-uranium-corporation-terms-of-reference-extended-private-party-denied-similar-relief-561832
 
-[Read on Telegram](https://t.me/livelawindia/126297)
-
----
-### 2026-12-08T14:02:56+00:00
-Repeated Harassment Of Minor Girls Can't Be Viewed Lightly: Gujarat High Court Denies Pre-Arrest Bail To Youth Accused Of Stalking
-https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-denies-anticipatory-bail-to-youth-accused-of-repeatedly-stalking-school-going-girl-561691
-
-[Read on Telegram](https://t.me/livelawindia/126298)
+[Read on Telegram](https://t.me/livelawindia/126391)
 
 ---
-### 2026-12-08T14:32:36+00:00
-Who Owns Dead Singer's Voice? Phantom Ferrari And Gaps In Indian Law
-https://www.livelaw.in/articles/who-owns-dead-singer-voice-phantom-ferrari-gaps-indian-law-561529
+### 2026-12-09T12:02:57+00:00
+Availability Of Shooting Training Centres Not Sufficient Ground To Deny Arms Licence To Sportsperson: Telangana High Court
+https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-arms-licence-refused-training-facilities-misuse-sports-category-561831
 
-[Read on Telegram](https://t.me/livelawindia/126299)
-
----
-### 2026-12-08T14:43:06+00:00
-No Criminal Conduct In 22 Years Indicates Reformation: P&H High Court Grants Probation To Convict In 2004 Assault Case
-https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-grants-probation-in-2004-assault-case-appellant-already-stands-reformed-after-22-years-without-any-other-case-561695
-
-[Read on Telegram](https://t.me/livelawindia/126300)
+[Read on Telegram](https://t.me/livelawindia/126392)
 
 ---
-### 2026-12-08T14:54:26+00:00
-Instead Of Hailing Lord Muruga, They Praised CM : Madras High Court Rebukes Commentators' Conduct In Temple Event
-https://www.livelaw.in/high-court/madras-high-court/madras-high-court-no-praising-cm-soorasamharam-event-thiruchendur-561697
+### 2026-12-09T12:17:18+00:00
+Karnataka High Court Quashes FIR Against Man Over WhatsApp Status Linking Wayanad Landslides To Cow Slaughter
+https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-quashes-fir-whatsapp-post-police-conduct-preliminary-inquiry-establish-essential-ingredients-561833
 
-[Read on Telegram](https://t.me/livelawindia/126301)
-
----
-### 2026-12-08T15:15:50+00:00
-'Undertrial In Custody For Over 13 Years!' : CJI Expresses Surprise, Agrees To List Bail Plea
-https://www.livelaw.in/top-stories/supreme-court-undertrial-murder-accused-moves-sc-seeking-bail-custody-of-over-13-years-9-months-cji-asks-how-can-that-be-561698
-
-[Read on Telegram](https://t.me/livelawindia/126302)
+[Read on Telegram](https://t.me/livelawindia/126393)
 
 ---
-### 2026-12-08T15:33:16+00:00
-Kerala High Court Grants Anticipatory Bail To POCSO Accused Who Married Survivor After She Attained Majority
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-pre-arrest-bail-pocso-accused-married-victim-561660
+### 2026-12-09T12:32:38+00:00
+Wife Informing Passport Authority, Embassy About Husband's Maintenance Arrears Doesn't Amount To Defamation: Karnataka High Court
+https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-quashes-proceedings-against-wife-561835
 
-[Read on Telegram](https://t.me/livelawindia/126303)
-
----
-### 2026-12-08T15:46:56+00:00
-Sabarimala | 'Music No Solace To Pilgrims Denied Basic Amenities' : Kerala High Court Denies Permission For Nandagovindam Bhajans Concert
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-nandagovindam-bhajans-sabarimala-561699
-
-[Read on Telegram](https://t.me/livelawindia/126304)
+[Read on Telegram](https://t.me/livelawindia/126394)
 
 ---
-### 2026-12-08T18:18:09+00:00
-LiveLaw High Courts Daily Highlights: December 08, 2026
-https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-08-2026-561703
+### 2026-12-09T12:42:38+00:00
+State Can't Keep Physiotherapists On Contract For Years & Deny Regularisation Citing Administrative Reasons: P&H High Court
+https://www.livelaw.in/high-court/punjab-and-haryana-high-court/state-cant-keep-physiotherapists-on-contract-for-years-deny-regularisation-citing-administrative-reasons-561836
 
-[Read on Telegram](https://t.me/livelawindia/126305)
-
----
-### 2026-12-09T01:12:41+00:00
-26/11 Mumbai Terror Attacks: NIA Court Declares LeT Terrorists Hafiz Saeed, Others Proclaimed Offenders
-https://www.livelaw.in/news-updates/2611-mumbai-terror-attacks-nia-court-declares-let-terrorists-hafiz-saeed-others-proclaimed-offenders-561713
-
-[Read on Telegram](https://t.me/livelawindia/126306)
+[Read on Telegram](https://t.me/livelawindia/126395)
 
 ---
-### 2026-12-09T02:16:36+00:00
-DU Law Centre-1 Team Wins 5th MAIMS National Mock Trial Competition, 2026.
-https://www.livelaw.in/lawschool/news/du-law-centre-1-team-wins-5th-maims-national-mock-trial-competition-561714
+### 2026-12-09T13:30:30+00:00
+Failure To Provide Lawyer After Arrest & During First Remand Renders Arrest, Continued Incarceration Illegal: Allahabad High Court
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-lawyer-after-arrest-first-remand-continued-custody-561844
 
-[Read on Telegram](https://t.me/livelawindia/126307)
-
----
-### 2026-12-09T02:38:16+00:00
-NCDRC Admits Ola's Appeal Against Ccpa Order On Pre-Ride Tipping Feature, Stays ₹10 Lakh Penalty
-https://www.livelaw.in/law-firms/litigation/ncdrc-admits-olas-appeal-against-ccpa-order-on-pre-ride-tipping-feature-stays-10-lakh-penalty-561715
-
-[Read on Telegram](https://t.me/livelawindia/126308)
+[Read on Telegram](https://t.me/livelawindia/126396)
 
 ---
-### 2026-12-09T02:43:46+00:00
-Justice Chelameswar To Deliver Second Nyaya Vichara Lecture At CAIL, Bengaluru
-https://www.livelaw.in/lawschool/news/justice-chelameswar-deliver-second-nyaya-vichara-lecture-cail-bengaluru-561716
+### 2026-12-09T13:50:21+00:00
+Kerala High Court Allows Centre To Proceed On Show Cause Notice Against Reporter TV
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-withdraws-show-cause-notice-against-reporter-tv-561847
 
-[Read on Telegram](https://t.me/livelawindia/126309)
+[Read on Telegram](https://t.me/livelawindia/126397)
 
 ---
-### 2026-12-09T03:02:26+00:00
-Resign To Defect? Constitutional Loophole Threatening India's Anti-Defection Law
-https://www.livelaw.in/lawschool/articles/resign-defect-constitutional-loophole-threatening-india-anti-defection-law-561641
+### 2026-12-09T13:51:21+00:00
+TVK MLA Approaches Madras High Court Seeking Bail In Sexual Harassment Case
+https://www.livelaw.in/high-court/madras-high-court/madras-high-court-tvk-mla-bail-plea-sexual-harassment-case-561848
 
-[Read on Telegram](https://t.me/livelawindia/126310)
+[Read on Telegram](https://t.me/livelawindia/126398)
+
+---
+### 2026-12-09T14:25:11+00:00
+Withdraw PSOs Of Politicians Without Public Office, Deploy Them For Security Of Judicial Officers: Allahabad High Court To UP Govt
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-withdraw-psos-politicians-deploy-judges-561861
+
+[Read on Telegram](https://t.me/livelawindia/126399)
+
+---
+### 2026-12-09T14:26:31+00:00
+Cops Indulging In Custodial Violence & Fake Encounters Are 'Anti-Nationals' : Justice Ujjal Bhuyan
+https://www.livelaw.in/top-stories/custodial-violence-fake-encounters-are-anti-national-justice-ujjal-bhuyan-561863
+
+[Read on Telegram](https://t.me/livelawindia/126400)
+
+---
+### 2026-12-09T14:32:51+00:00
+Pay First, Ask Later: Why E-Challan Enforcement Needs Grievance System
+https://www.livelaw.in/articles/pay-first-ask-later-echallan-enforcement-grievance-system-561646
+
+[Read on Telegram](https://t.me/livelawindia/126401)
+
+---
+### 2026-12-09T14:34:31+00:00
+Candidates Must Disclose Every Conviction In Election Nomination, Irrespective Of Sentence : Supreme Court
+https://www.livelaw.in/supreme-court/candidates-must-disclose-every-conviction-in-election-nomination-irrespective-of-sentence-supreme-court-561868
+
+[Read on Telegram](https://t.me/livelawindia/126402)
+
+---
+### 2026-12-09T14:35:51+00:00
+2026 LiveLaw (SC) 1274 |  Mukesh Malhotra Versus Ramniwas Rawat & Ors.
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1274-mukesh-malhotra-versus-ramniwas-rawat-ors-561869
+
+[Read on Telegram](https://t.me/livelawindia/126403)
+
+---
+### 2026-12-09T16:26:34+00:00
+LiveLaw Daily | EWS Quota | Cockroach Janta Party Plea | Yasin Malik | 7 AAP MPs | Urs Row & More
+https://www.livelaw.in/podcast/ews-uapa-supreme-court-judiciary-clat-judiciary-cockroach-janta-party-neha-bora-news-india-561888
+
+[Read on Telegram](https://t.me/livelawindia/126404)
+
+---
+### 2026-12-09T18:27:27+00:00
+Supreme Court Daily Round-Up : December 9, 2026
+https://www.livelaw.in/top-stories/supreme-court-daily-round-up-december-9-2026-561883
+
+[Read on Telegram](https://t.me/livelawindia/126405)
+
+---
+### 2026-12-09T18:38:27+00:00
+LiveLaw High Courts Daily Highlights: December 09, 2026
+https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-09-2026-561890
+
+[Read on Telegram](https://t.me/livelawindia/126406)
+
+---
+### 2026-12-09T19:20:19+00:00
+Calcutta High Court To Consider PIL Seeking CBI Probe Into Alleged Police Encounter Deaths In West Bengal
+https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-to-consider-pil-seeking-cbi-probe-into-five-alleged-police-encounter-deaths-in-west-bengal-561891
+
+[Read on Telegram](https://t.me/livelawindia/126407)
 
 ---
