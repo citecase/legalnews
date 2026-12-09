@@ -1,51 +1,9 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-08T11:48:45+00:00*
+*Last Updated: 2026-12-08T13:23:46+00:00*
 
 ---
 
-### 2026-12-08T11:48:45+00:00
-Sabarimala Overcrowding: Kerala High Court Directs Chief Police Coordinator To Ensure Only Pass-Holders Are Permitted Entry
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-chief-police-coordinator-sabarimala-crowd-561662
-
-[Read on Telegram](https://t.me/livelawindia/126285)
-
----
-### 2026-12-08T12:03:46+00:00
-MP State Consumer Commission Sets Aside Medical Negligence Finding After Doctor Alleges District Commission Relied On ChatGPT
-https://www.livelaw.in/news-updates/madhya-pradesh-consumer-dispute-redressal-commission-grants-relief-to-doctor-accused-of-medical-negligence-561667
-
-[Read on Telegram](https://t.me/livelawindia/126286)
-
----
-### 2026-12-08T13:06:56+00:00
-Lend To The Project, Not The Empire: Project-Wise Insolvency Under IBC
-https://www.livelaw.in/law-firms/law-firm-articles-/lend-project-empire-project-wise-insolvency-ibc-561677
-
-[Read on Telegram](https://t.me/livelawindia/126287)
-
----
-### 2026-12-08T13:13:26+00:00
-Banke Bihari Temple 'Misused And Abused' By Goswamis In Past; Pilgrims Harassed: CJI Surya Kant
-https://www.livelaw.in/top-stories/supreme-court-banke-bihari-temple-management-goswamis-abuse-misuse-harassment-of-pilgrims-cji-surya-kant-561679
-
-[Read on Telegram](https://t.me/livelawindia/126288)
-
----
-### 2026-12-08T13:20:47+00:00
-'Grant Of Monetary Compensation Not Sufficient' : Supreme Court Grants Pension Benefits To Wrongfully Terminated Employee
-https://www.livelaw.in/supreme-court/grant-of-monetary-compensation-not-sufficient-supreme-court-grants-pension-benefits-to-wrongfully-terminated-employee-561681
-
-[Read on Telegram](https://t.me/livelawindia/126289)
-
----
-### 2026-12-08T13:21:46+00:00
-2026 LiveLaw (SC) 1262 |  B.N. SINGH VERSUS M/S HINDUSTAN ANTIBIOTIC LTD
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1262-bn-singh-versus-ms-hindustan-antibiotic-ltd-561682
-
-[Read on Telegram](https://t.me/livelawindia/126290)
-
----
 ### 2026-12-08T13:23:46+00:00
 Supreme Court Replaces Arbitration Panel Headed By Ex-SC Judge With Sole Arbitrator In HCL-Rajasthan DISCOMs Dispute
 https://www.livelaw.in/arbitration-cases/supreme-court-replaces-arbitration-panel-headed-by-ex-sc-judge-with-sole-arbitrator-in-hcl-rajasthan-discoms-dispute-561683
@@ -142,5 +100,47 @@ Sabarimala | 'Music No Solace To Pilgrims Denied Basic Amenities' : Kerala High 
 https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-nandagovindam-bhajans-sabarimala-561699
 
 [Read on Telegram](https://t.me/livelawindia/126304)
+
+---
+### 2026-12-08T18:18:09+00:00
+LiveLaw High Courts Daily Highlights: December 08, 2026
+https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-08-2026-561703
+
+[Read on Telegram](https://t.me/livelawindia/126305)
+
+---
+### 2026-12-09T01:12:41+00:00
+26/11 Mumbai Terror Attacks: NIA Court Declares LeT Terrorists Hafiz Saeed, Others Proclaimed Offenders
+https://www.livelaw.in/news-updates/2611-mumbai-terror-attacks-nia-court-declares-let-terrorists-hafiz-saeed-others-proclaimed-offenders-561713
+
+[Read on Telegram](https://t.me/livelawindia/126306)
+
+---
+### 2026-12-09T02:16:36+00:00
+DU Law Centre-1 Team Wins 5th MAIMS National Mock Trial Competition, 2026.
+https://www.livelaw.in/lawschool/news/du-law-centre-1-team-wins-5th-maims-national-mock-trial-competition-561714
+
+[Read on Telegram](https://t.me/livelawindia/126307)
+
+---
+### 2026-12-09T02:38:16+00:00
+NCDRC Admits Ola's Appeal Against Ccpa Order On Pre-Ride Tipping Feature, Stays ₹10 Lakh Penalty
+https://www.livelaw.in/law-firms/litigation/ncdrc-admits-olas-appeal-against-ccpa-order-on-pre-ride-tipping-feature-stays-10-lakh-penalty-561715
+
+[Read on Telegram](https://t.me/livelawindia/126308)
+
+---
+### 2026-12-09T02:43:46+00:00
+Justice Chelameswar To Deliver Second Nyaya Vichara Lecture At CAIL, Bengaluru
+https://www.livelaw.in/lawschool/news/justice-chelameswar-deliver-second-nyaya-vichara-lecture-cail-bengaluru-561716
+
+[Read on Telegram](https://t.me/livelawindia/126309)
+
+---
+### 2026-12-09T03:02:26+00:00
+Resign To Defect? Constitutional Loophole Threatening India's Anti-Defection Law
+https://www.livelaw.in/lawschool/articles/resign-defect-constitutional-loophole-threatening-india-anti-defection-law-561641
+
+[Read on Telegram](https://t.me/livelawindia/126310)
 
 ---
