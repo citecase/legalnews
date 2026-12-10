@@ -1,6 +1,46 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-12-09T11:53:10+00:00*
+*Last Updated: 2026-12-09T15:12:54+00:00*
+
+---
+
+### 2026-12-09T15:12:54+00:00
+Marriage Under Hindu Law Not Permissible Between Muslim & Hindu: Madhya Pradesh High Court Denies Anticipatory Bail To Kumbh Mela Star's Husband
+https://www.verdictum.in/madhya-pradesh-high-court/moh-farmaan-v-the-state-of-madhya-pradesh-2026mphc-ind33615-marriage-hindu-law-anticipatory-bail-1627397
+
+[Source Link](https://t.me/verdictumlegalupdates/30711)
+
+---
+
+### 2026-12-09T14:32:34+00:00
+Is Section 21 Notice Mandatory Before Seeking Appointment Of Arbitrator U/s. 11(5)? Supreme Court To Examine 'Discordant' Rulings
+https://www.verdictum.in/supreme-court/arbitration-conciliation-act-1996-section-21-notice-section-11-1627396
+
+[Source Link](https://t.me/verdictumlegalupdates/30710)
+
+---
+
+### 2026-12-09T13:52:53+00:00
+Lok Adalat Award Must Include Settlement Agreement Signed By Parties: Supreme Court Directs All Legal Services Authorities
+https://www.verdictum.in/supreme-court/lok-adalat-award-must-settlement-agreement-signed-parties-1627395
+
+[Source Link](https://t.me/verdictumlegalupdates/30709)
+
+---
+
+### 2026-12-09T13:03:12+00:00
+RFCTLARR Act |120 Day Cap U/s. 74 Is Inflexible; Delay Can't Be Condoned Even Under Article 142: Supreme Court
+https://www.verdictum.in/supreme-court/swarup-baburao-sawant-v-state-of-maharashtra-2026-insc-1284-fair-compensation-act-74-delay-1627394
+
+[Source Link](https://t.me/verdictumlegalupdates/30708)
+
+---
+
+### 2026-12-09T12:33:11+00:00
+Legal Representatives' Want Of Knowledge Cannot Relate Back To Inaction Prior To Original Litigant's Death: Supreme Court
+https://www.verdictum.in/supreme-court/shama-mehmood-ali-v-shirin-tarannum-1627390
+
+[Source Link](https://t.me/verdictumlegalupdates/30707)
 
 ---
 
@@ -121,46 +161,6 @@ AORs Must First Scan Through Pleadings Before Filing SLPs: Supreme Court Drops C
 https://www.verdictum.in/supreme-court/mohan-chandra-p-v-the-state-of-karnataka-2026-insc-1325-aors-pleadings-slps-appeals-1627325
 
 [Source Link](https://t.me/verdictumlegalupdates/30692)
-
----
-
-### 2026-12-08T14:32:46+00:00
-Stay On FIR Does Not By Itself Make Allegations In It Irrelevant To Preventive Detention: J&K And Ladakh High Court
-https://www.verdictum.in/jammu-ladakh-high-court/mohd-aslam-v-union-territory-of-jammu-and-kashmir-and-others-public-safety-act-1627323
-
-[Source Link](https://t.me/verdictumlegalupdates/30691)
-
----
-
-### 2026-12-08T14:02:44+00:00
-Pre-Cognizance Hearing Mandatory U/S 223(1) BNSS; Later Hearing Cannot Cure Breach: Madhya Pradesh High Court
-https://www.verdictum.in/madhya-pradesh-high-court/uma-sharma-and-saurabh-sharma-v-directorate-of-enforcement-2026mphc-jbp95545-1627322
-
-[Source Link](https://t.me/verdictumlegalupdates/30690)
-
----
-
-### 2026-12-08T13:32:23+00:00
-Child Born Out Of Rape Is Also A Victim Entitled To Compensation: Supreme Court
-https://www.verdictum.in/supreme-court/2026-insc-1320-kooda-rajan-koodakkal-rajan-v-state-of-kerala-1627321
-
-[Source Link](https://t.me/verdictumlegalupdates/30689)
-
----
-
-### 2026-12-08T13:03:01+00:00
-Supreme Court Refuses To Entertain Plea Of Arrested Punjab Minister, Asks High Court To Decide Pending Matter
-https://www.verdictum.in/supreme-court/plea-arrested-punjab-minister-asks-high-court-decide-pending-matter-1627320
-
-[Source Link](https://t.me/verdictumlegalupdates/30688)
-
----
-
-### 2026-12-08T12:32:20+00:00
-Banke Bihari Temple "Misused & Abused" By Those Managing It, Pilgrims Harassed: Supreme Court
-https://www.verdictum.in/supreme-court/banke-bihari-temple-misused-abused-by-those-managing-it-pilgrims-harassed-1627316
-
-[Source Link](https://t.me/verdictumlegalupdates/30687)
 
 ---
 
