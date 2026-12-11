@@ -1,146 +1,146 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-10T09:48:04+00:00*
+*Last Updated: 2026-12-11T06:12:48+00:00*
 
 ---
 
-### 2026-12-10T09:48:04+00:00
-PMLA | Limitation For Appeal Under S.42 Starts From Communication Of Tribunal Order, Not Pronouncement : Supreme Court
-https://www.livelaw.in/top-stories/supreme-court-pmla-limitation-period-be-computed-from-date-of-presentation-of-appeal-not-date-when-delay-condonation-application-filed-561979
+### 2026-12-11T06:12:48+00:00
+Police Can't Keep Investigation Pending Indefinitely After Court Rejects Closure Report & Orders Further Probe: Rajasthan High Court
+https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-directs-sp-barmer-ensure-completion-pending-investigation-562088
 
-[Read on Telegram](https://t.me/livelawindia/126473)
-
----
-### 2026-12-10T09:50:24+00:00
-2026 LiveLaw (SC) 1276 | Union of India v. Mansukh Shah HUF & Ors.
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1276-union-of-india-v-mansukh-shah-huf-ors-561980
-
-[Read on Telegram](https://t.me/livelawindia/126474)
+[Read on Telegram](https://t.me/livelawindia/126532)
 
 ---
-### 2026-12-10T09:52:24+00:00
-Mercedes-Benz Crash: Kerala High Court Returns Plea Against Minor's Bail After Reserving Verdict; Matter To Go Before Roster Bench
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-mercedes-benz-crash-bail-cancellation-561981
+### 2026-12-11T06:13:48+00:00
+Delhi High Court Permits Lawrence Bishnoi's Brother To Attend Father's Funeral & Post Last Rites Rituals Virtually From Jail
+https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-permits-lawrence-bishnois-brother-to-attend-fathers-funeral-post-last-rites-rituals-virtually-from-jail-562092
 
-[Read on Telegram](https://t.me/livelawindia/126475)
-
----
-### 2026-12-10T09:59:44+00:00
-Karnataka High Court Directs Parents Contesting Child Custody To Mandatorily Submit Parenting Plans & Custody Affidavits
-https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-filing-parenting-plan-mandatory-child-custody-matters-561983
-
-[Read on Telegram](https://t.me/livelawindia/126476)
+[Read on Telegram](https://t.me/livelawindia/126533)
 
 ---
-### 2026-12-10T10:12:25+00:00
-Muslim Widow Does Not Automatically Become Legal Guardian Of Minor Child's Property: Gujarat High Court
-https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-muslim-widow-does-not-automatically-become-legal-guardian-of-childs-property-561984
+### 2026-12-11T06:32:29+00:00
+Money Suit Limitation Runs From Accrual Of Right To Sue Upon Refusal To Repay, Not Loan Date: Meghalaya High Court
+https://www.livelaw.in/high-court/meghalaya-high-court/meghalaya-high-court-money-suit-limitation-runs-accrual-sue-right-561930
 
-[Read on Telegram](https://t.me/livelawindia/126477)
-
----
-### 2026-12-10T10:32:55+00:00
-'What's The Problem In Giving Scholarships To Children?' Kerala High Court Says Mayilpeely Young Scholar Exam Results Should Be Declared
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-mayilpeeli-scholarship-exam-result-561987
-
-[Read on Telegram](https://t.me/livelawindia/126478)
+[Read on Telegram](https://t.me/livelawindia/126534)
 
 ---
-### 2026-12-10T10:33:55+00:00
-Votes Secured Through Corrupt Practice Must Be Excluded, Runner-Up Can Be Declared Winner Without Fresh Poll : Supreme Court
-https://www.livelaw.in/supreme-court/votes-secured-through-corrupt-practice-must-be-excluded-runner-up-can-be-declared-winner-without-fresh-poll-supreme-court-561988
+### 2026-12-11T06:36:19+00:00
+Additional Public Prosecutors And Public Prosecutor Vacancy At Shahdolpur District
+https://www.livelaw.in/job-updates/additional-public-prosecutors-and-public-prosecutor-vacancy-at-shahdolpur-district-562094
 
-[Read on Telegram](https://t.me/livelawindia/126479)
-
----
-### 2026-12-10T10:42:35+00:00
-Kerala High Court Permits Congress MLA IC Balakrishnan To Withdraw Plea To Quash Corruption FIR, Gives Liberty To Challenge Final Report
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-ic-balakrishnan-mla-vigilance-case-561989
-
-[Read on Telegram](https://t.me/livelawindia/126480)
+[Read on Telegram](https://t.me/livelawindia/126535)
 
 ---
-### 2026-12-10T11:22:45+00:00
-Supreme Court Seeks West Bengal Govt Response On Alleged Denial Of Social Welfare Benefits To SIR-Deleted Voters
-https://www.livelaw.in/top-stories/supreme-court-seeks-west-bengal-govt-response-on-voters-being-denied-welfare-benefits-after-sir-deletion-sg-tushar-mehta-prashant-bhushan-clash-561995
+### 2026-12-11T06:37:19+00:00
+Legal Researcher Vacancy At Rajasthan High Court, Jodhpur
+https://www.livelaw.in/job-updates/legal-researcher-vacancy-at-rajasthan-high-court-jodhpur-562095
 
-[Read on Telegram](https://t.me/livelawindia/126481)
-
----
-### 2026-12-10T11:37:45+00:00
-Ex Parte Disposal Of Appeal Without Hearing Counsel, Resting Only On State's Statement Warrants Recall: Meghalaya High Court
-https://www.livelaw.in/high-court/meghalaya-high-court/meghalaya-high-court-ex-parte-disposal-writ-appeal-without-hearing-counsel-561928
-
-[Read on Telegram](https://t.me/livelawindia/126482)
+[Read on Telegram](https://t.me/livelawindia/126536)
 
 ---
-### 2026-12-10T11:43:55+00:00
-DMK MLA Moves Madras High Court Seeking Anticipatory Bail In Case Over Using 'Vulgar Language' Against CM Vijay During Protest
-https://www.livelaw.in/high-court/madras-high-court/madras-high-court-dmk-mla-anticipatory-bail-vulgar-language-cm-vijay-562000
+### 2026-12-11T06:38:39+00:00
+Consultant (Legal) Vacancy At National Legal Services Authority, New Delhi
+https://www.livelaw.in/job-updates/consultant-legal-vacancy-at-national-legal-services-authority-new-delhi-562096
 
-[Read on Telegram](https://t.me/livelawindia/126483)
-
----
-### 2026-12-10T12:12:55+00:00
-Research Head Vacancy At Criminal Justice And Police Accountability Project (CPA Project)
-https://www.livelaw.in/job-updates/research-head-vacancy-at-criminal-justice-and-police-accountability-project-cpa-project-562006
-
-[Read on Telegram](https://t.me/livelawindia/126484)
+[Read on Telegram](https://t.me/livelawindia/126537)
 
 ---
-### 2026-12-10T12:33:06+00:00
-Tags Without Users: Why North East's GI Boom Leaves Its Weavers Unprotected
-https://www.livelaw.in/articles/tags-without-users-north-east-gi-boom-weavers-unprotected-561759
+### 2026-12-11T06:40:19+00:00
+Member (Judicial) Vacancy At Customs, Excise And Service Tax Appellate Tribunal
+https://www.livelaw.in/job-updates/member-judicial-vacancy-at-customs-excise-and-service-tax-appellate-tribunal-562098
 
-[Read on Telegram](https://t.me/livelawindia/126485)
-
----
-### 2026-12-10T12:39:27+00:00
-All India Judicial Services To Become A Reality? | Here's What Happened Before The Supreme Court
-https://www.livelaw.in/videos/all-india-judicial-service-judiciary-cji-surya-kant-upsc-exam-lawyers-advocates-news-india-562011
-
-[Read on Telegram](https://t.me/livelawindia/126486)
+[Read on Telegram](https://t.me/livelawindia/126538)
 
 ---
-### 2026-12-10T13:00:46+00:00
-Delhi High Court Restrains Instagram User From Sharing Journalist's Video Recorded Covertly Using Ray-Ban Meta Smart Glasses
-https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-restrains-instagram-user-from-sharing-journalists-video-recorded-covertly-using-ray-ban-meta-smart-glasses-562014
+### 2026-12-11T06:51:39+00:00
+Advocate Commissioner Can Be Appointed Before Commencement Of Trial To Demarcate Disputed Property: AP High Court
+https://www.livelaw.in/high-court/andhra-pradesh-high-court/andhra-pradesh-high-court-statutory-bar-appointing-advocate-commissioner-before-trial-property-disputes-562101
 
-[Read on Telegram](https://t.me/livelawindia/126487)
-
----
-### 2026-12-10T13:08:06+00:00
-Veeramani POCSO Case | Look Out Circular Issued Against Daughter: State Tells Madras High Court
-https://www.livelaw.in/high-court/madras-high-court/madras-high-court-veeramani-pocso-case-look-out-circular-against-daughter-562016
-
-[Read on Telegram](https://t.me/livelawindia/126488)
+[Read on Telegram](https://t.me/livelawindia/126539)
 
 ---
-### 2026-12-10T13:17:57+00:00
-Delhi High Court Suspects Sessions Court Order Was Generated Using AI, Seeks Judge's Explanation
-https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-suspects-sessions-court-order-was-generated-using-ai-seeks-judges-explanation-562017
+### 2026-12-11T06:58:39+00:00
+SARFAESI | Supreme Court Refuses To Interfere With Bombay HC Ruling Allowing Property Secured Bank To Be Handed Over To ARC
+https://www.livelaw.in/supreme-court/supreme-court-refuses-interfere-bombay-hc-ruling-handing-possession-asset-reconstruction-company-562107
 
-[Read on Telegram](https://t.me/livelawindia/126489)
-
----
-### 2026-12-10T13:32:57+00:00
-Death Of Person In Judicial Custody Must Be Examined With Utmost Seriousness Even If It Occurs In Hospital: Madras High Court
-https://www.livelaw.in/high-court/madras-high-court/madras-high-court-death-judicial-custody-undergoing-treatment-serious-sensitive-562019
-
-[Read on Telegram](https://t.me/livelawindia/126490)
+[Read on Telegram](https://t.me/livelawindia/126540)
 
 ---
-### 2026-12-10T13:37:57+00:00
-Mere Change In Use Of Premises Does Not Breach Status Quo Order; Breach Requires Proof Of Altered Possession: Sikkim High Court
-https://www.livelaw.in/high-court/sikkim-high-court/sikkim-high-court-mere-change-premises-breach-status-quo-order-561927
+### 2026-12-11T07:00:39+00:00
+Banks That Were IBA Members In 1993 Obliged To Update Retirees' Pensions On Lines Of Scheme For RBI Pensioners : Supreme Court
+https://www.livelaw.in/top-stories/banks-that-were-iba-members-in-1993-obliged-to-update-retirees-pensions-on-lines-of-scheme-for-rbi-pensioners-supreme-court-562108
 
-[Read on Telegram](https://t.me/livelawindia/126491)
+[Read on Telegram](https://t.me/livelawindia/126541)
 
 ---
-### 2026-12-10T13:42:37+00:00
-Madras High Court Defers NIRF Rankings In Four Categories Till December 21 Amid Challenge To Negative Marking Method
-https://www.livelaw.in/high-court/madras-high-court/madras-high-court-defer-nirf-2026-ranking-interim-order-562024
+### 2026-12-11T07:02:19+00:00
+'Can't Be Left To Die In Prison': Rajasthan High Court Suspends NDPS Convict's Sentence On Medical Ground
+https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-suspends-ndps-convict-sentence-medical-ground-562102
 
-[Read on Telegram](https://t.me/livelawindia/126492)
+[Read on Telegram](https://t.me/livelawindia/126542)
+
+---
+### 2026-12-11T07:12:19+00:00
+Pedestrian Crossing Highway Doesn't By Itself Establish Contributory Negligence: P&H High Court Sets Aside 50% Deduction In Accident Compensation
+https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-removes-50-deduction-in-accident-death-case-562104
+
+[Read on Telegram](https://t.me/livelawindia/126543)
+
+---
+### 2026-12-11T07:22:29+00:00
+Police Surveillance Can't Be Used As Punishment For Past Criminal Conduct: Rajasthan High Court Orders Removal Of Name From History Sheet
+https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-directs-removal-man-name-from-history-sheet-562105
+
+[Read on Telegram](https://t.me/livelawindia/126544)
+
+---
+### 2026-12-11T07:23:09+00:00
+UAPA | Accused Can Move High Court For Bail Instead Of Filing Appeal Under NIA Act If Special CBI Court Denies Relief: Gauhati High Court
+https://www.livelaw.in/high-court/gauhati-high-court/gauhati-high-court-bail-cbi-court-uapa-562109
+
+[Read on Telegram](https://t.me/livelawindia/126545)
+
+---
+### 2026-12-11T07:49:10+00:00
+Sohrabuddin Encounter Case: Supreme Court Questions CBI Over 92 Witnesses Turning Hostile, Says Credibility Of Justice System At Stake
+https://www.livelaw.in/top-stories/sohrabuddin-encounter-case-supreme-court-questions-cbi-over-92-witnesses-turning-hostile-says-credibility-of-justice-system-at-stake-562119
+
+[Read on Telegram](https://t.me/livelawindia/126546)
+
+---
+### 2026-12-11T07:59:10+00:00
+Supreme Court Transfers Twisha Sharma Death Case Trial To Delhi, Grants Bail To Mother-in-Law Giribala Singh
+https://www.livelaw.in/top-stories/supreme-court-transfers-twisha-sharma-death-case-trial-to-delhi-grants-bail-to-mother-in-law-giribala-singh-562121
+
+[Read on Telegram](https://t.me/livelawindia/126547)
+
+---
+### 2026-12-11T08:09:00+00:00
+Sabarimala Overcrowding: Kerala High Court Orders Strict Enforcement Of 90,000 Daily Pilgrim Cap; Restricts Spot Bookings
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-orders-strict-enforcement-of-90000-daily-cap-at-sabarimala-562124
+
+[Read on Telegram](https://t.me/livelawindia/126548)
+
+---
+### 2026-12-11T08:10:20+00:00
+Karnataka Assembly Passes Bill Mandating Prior Permission For Gatherings Of Over 20 Persons On Govt Property
+https://www.livelaw.in/news-updates/bills-passed-regulating-use-govt-premises-public-property-compulsory-registration-associations-562125
+
+[Read on Telegram](https://t.me/livelawindia/126549)
+
+---
+### 2026-12-11T08:38:00+00:00
+Requiring English As A Compulsory B.Ed. Subject For English Teachers' Recruitment Is Not Arbitrary: HP High Court
+https://www.livelaw.in/high-court/himachal-pradesh-high-court/himachal-pradesh-high-court-recruitment-eligibility-criteria-policy-matters-arbitrary-561931
+
+[Read on Telegram](https://t.me/livelawindia/126550)
+
+---
+### 2026-12-11T08:41:20+00:00
+PCS 2026 Reservation Row: UPPSC Moves Allahabad High Court To Recall Order Recording Assurance On Reserved Candidates' Adjustment
+https://www.livelaw.in/high-court/allahabad-high-court/uppsc-recall-allahabad-hc-order-pcs-2026-reservation-562133
+
+[Read on Telegram](https://t.me/livelawindia/126551)
 
 ---
