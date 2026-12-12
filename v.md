@@ -1,6 +1,78 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-12-11T15:32:47+00:00*
+*Last Updated: 2026-12-12T09:12:40+00:00*
+
+---
+
+### 2026-12-12T09:12:40+00:00
+Retired Employees Cannot Be Treated As Spent Force: Supreme Court Grants Pension Updation Benefit To Retired Bank Employees
+https://www.verdictum.in/supreme-court/mc-singla-v-union-of-india-rbi-pension-scheme-bipartite-1627597
+
+[Source Link](https://t.me/verdictumlegalupdates/30763)
+
+---
+
+### 2026-12-12T08:32:38+00:00
+National Council Of Churches Moves Supreme Court To Expunge Madras High Court's 'Leopard Will Not Change Its Spots' Remarks On Christianity
+https://www.verdictum.in/supreme-court/national-council-churches-madras-high-court-leopard-not-change-spots-christianity-1627600
+
+[Source Link](https://t.me/verdictumlegalupdates/30762)
+
+---
+
+### 2026-12-12T07:52:58+00:00
+Right To Spend Time Isn't Authority To Decide: Delhi High Court Directs OCI Processing Without Father's NOC
+https://www.verdictum.in/delhi-high-court/father-right-spend-time-child-oci-processing-father-noc-1627595
+
+[Source Link](https://t.me/verdictumlegalupdates/30761)
+
+---
+
+### 2026-12-12T07:12:37+00:00
+Gossip Can Become Instrument Of Reputational Destruction: Karnataka High Court Upholds Suspension Of 2 Constables
+https://www.verdictum.in/karnataka-high-court/chandrappa-anr-v-the-state-of-karnataka-2026khc-d21092-db-unverified-gossip-constables-1627589
+
+[Source Link](https://t.me/verdictumlegalupdates/30760)
+
+---
+
+### 2026-12-12T06:32:56+00:00
+Ad Hoc Civil Judge (Senior Division) Excluded From Participating In Delhi HC Limited Competitive Examination, 2026: Delhi High Court
+https://www.verdictum.in/delhi-high-court/himanshu-sehloth-v-high-court-of-delhi-2026dhc11115-db-ad-hoc-civil-judge-delhi-hc-limited-competitive-examination-1627582
+
+[Source Link](https://t.me/verdictumlegalupdates/30759)
+
+---
+
+### 2026-12-12T05:53:15+00:00
+Motor Accident Compensation Under Conventional Heads: Supreme Court Clarifies Retrospective Application Of Pranay Sethi Judgment
+https://www.verdictum.in/supreme-court/hasina-yasmin-others-v-national-insurance-2026-insc-1344-motor-accident-compensation-1627577
+
+[Source Link](https://t.me/verdictumlegalupdates/30758)
+
+---
+
+### 2026-12-12T05:12:35+00:00
+Supreme Court To Test Vires Of CAPF Act 2026 After Centre Relies On It To Defend Deputation Levels
+https://www.verdictum.in/supreme-court/vires-of-2026-act-centre-defends-capf-deputation-cadre-review-continue-1627572
+
+[Source Link](https://t.me/verdictumlegalupdates/30757)
+
+---
+
+### 2026-12-12T04:32:14+00:00
+Plaintiff Can’t Seek Status-Quo After Forcibly Dispossessing Defendant: Supreme Court
+https://www.verdictum.in/supreme-court/sarita-devi-jain-v-dyotikana-medhi-and-others-2026-insc-1339-possession-injunction-1627548
+
+[Source Link](https://t.me/verdictumlegalupdates/30756)
+
+---
+
+### 2026-12-11T16:02:48+00:00
+Legal Consultant Vacancy At National Council for Teacher Education (NCTE)
+https://www.verdictum.in/job-updates/national-council-for-teacher-education-1627543
+
+[Source Link](https://t.me/verdictumlegalupdates/30755)
 
 ---
 
@@ -89,78 +161,6 @@ Place Before Parliamentarians: Supreme Court Turns Down PIL For Transferable Vot
 https://www.verdictum.in/supreme-court/pil-for-transferable-vote-system-to-elect-pm-cms-1627529
 
 [Source Link](https://t.me/verdictumlegalupdates/30744)
-
----
-
-### 2026-12-11T10:02:15+00:00
-Kerala High Court Directs Strict Enforcement Of 90,000 Daily Pilgrim Ceiling In Sabarimala; Allows Suspension Of Spot Booking
-https://www.verdictum.in/kerala-high-court/in-re-travancore-devaswom-board-request-for-transparent-execution-of-sponsored-works-at-sabarimala-through-tender-procedures-1627528
-
-[Source Link](https://t.me/verdictumlegalupdates/30743)
-
----
-
-### 2026-12-11T09:32:53+00:00
-Apex Court Grants Bail To Ex District Judge Giribala Singh In Twisha Sharma's Death Case, Transfers Trial From Bhopal To Delhi
-https://www.verdictum.in/supreme-court/bail-ex-district-judge-giribala-singh-twisha-sharmas-death-case-transfers-trial-delhi-1627527
-
-[Source Link](https://t.me/verdictumlegalupdates/30742)
-
----
-
-### 2026-12-11T09:02:52+00:00
-Delhi High Court Allows Anmol Bishnoi To Attend Father’s Funeral Virtually From Jail
-https://www.verdictum.in/delhi-high-court/anmol-bishnoi-to-attend-fathers-funeral-virtually-from-jail-1627524
-
-[Source Link](https://t.me/verdictumlegalupdates/30741)
-
----
-
-### 2026-12-11T08:32:51+00:00
-Shoddy Investigation Or Lapse In Witness Protection: Apex Court Questions CBI Over 92 Hostile Witnesses In Sohrabuddin Shaikh Case, Reserves Orders
-https://www.verdictum.in/supreme-court/questions-cbi-92-hostile-witnesses-sohrabuddin-shaikh-reserves-orders-1627523
-
-[Source Link](https://t.me/verdictumlegalupdates/30740)
-
----
-
-### 2026-12-11T08:02:10+00:00
-Reliance & Centre Settle KG Basin Gas Migration Dispute Through Mediation: Supreme Court Told
-https://www.verdictum.in/supreme-court/reliance-centre-settle-kg-basin-gas-migration-dispute-through-mediation-1627515
-
-[Source Link](https://t.me/verdictumlegalupdates/30739)
-
----
-
-### 2026-12-11T07:33:09+00:00
-Public Importance Of Project Can’t Excuse Breach But May Shape Relief: Karnataka High Court Restores ISRO Land Acquisition Proceedings
-https://www.verdictum.in/karnataka-high-court/the-state-of-karnataka-anr-v-p-lakshmipathy-raju-ors-and-connected-matters-1627513
-
-[Source Link](https://t.me/verdictumlegalupdates/30738)
-
----
-
-### 2026-12-11T07:02:48+00:00
-Any Disregard Of Apex Court's Directions Strikes At Very Foundation Of Rule Of Law: Supreme Court Warns In Jojari River Pollution Case
-https://www.verdictum.in/supreme-court/in-re-2-million-lives-at-risk-contamination-in-jojari-river-rajasthan-2026-insc-1342-environmental-compensation-1627507
-
-[Source Link](https://t.me/verdictumlegalupdates/30737)
-
----
-
-### 2026-12-11T06:14:27+00:00
-Breaking: Supreme Court To Hear Tamil Nadu Chief Secretary's Plea For Exemption From Personal Appearance In Thiruparankundram Contempt Case
-https://www.verdictum.in/supreme-court/tamil-nadu-chief-secretary-exemption-personal-appearance-thiruparankundram-contempt-case-1627508
-
-[Source Link](https://t.me/verdictumlegalupdates/30736)
-
----
-
-### 2026-12-11T06:02:26+00:00
-Daily Wage Workers Cannot Be Made To Work For Decades Without Giving Opportunity Of Attaining Employment Security: Supreme Court
-https://www.verdictum.in/supreme-court/popatbhai-kanabhai-makwana-v-the-secretary-education-department-2026-insc-1341-employment-1627502
-
-[Source Link](https://t.me/verdictumlegalupdates/30735)
 
 ---
 
