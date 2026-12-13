@@ -1,146 +1,146 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-12T11:51:06+00:00*
+*Last Updated: 2026-12-13T05:56:45+00:00*
 
 ---
 
-### 2026-12-12T11:51:06+00:00
-Retiree Deserves Same Fairness & Dignity As Employee In Active Service; Pension Not Charity : Supreme Court
-https://www.livelaw.in/top-stories/retiree-deserves-same-fairness-dignity-as-employee-in-active-service-pension-not-charity-supreme-court-562312
+### 2026-12-13T05:56:45+00:00
+Important MCQs Based On Latest Supreme Court Judgments For Judicial Service Examinations
+https://www.livelaw.in/law-exams/judicial-service-examinations-mcqs-supreme-court-judgments-562357
 
-[Read on Telegram](https://t.me/livelawindia/126660)
-
----
-### 2026-12-12T11:52:26+00:00
-2026 LiveLaw (SC) 1285 | M.C. Singla v. Union of India
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1285-mc-singla-v-union-of-india-562313
-
-[Read on Telegram](https://t.me/livelawindia/126661)
+[Read on Telegram](https://t.me/livelawindia/126692)
 
 ---
-### 2026-12-12T12:11:46+00:00
-Public Sector Bank Retirees Entitled To Pension Updation On RBI Pattern From March 2019: Supreme Court
-https://www.livelaw.in/supreme-court/public-sector-bank-retirees-entitled-to-pension-updation-on-rbi-pattern-from-march-2019-supreme-court-562314
+### 2026-12-13T06:02:26+00:00
+Who Guards Guardian? Judicial Independence In PMLA Adjudication
+https://www.livelaw.in/articles/judicial-independence-pmla-adjudication-562287
 
-[Read on Telegram](https://t.me/livelawindia/126662)
-
----
-### 2026-12-12T12:19:26+00:00
-Advent Of Artificial Intelligence Does Not Diminish Importance Of Human Lawyers: CJI Surya Kant
-https://www.livelaw.in/top-stories/cji-surya-kant-advent-of-artificial-intelligence-does-not-diminish-importance-of-lawyers-562315
-
-[Read on Telegram](https://t.me/livelawindia/126663)
+[Read on Telegram](https://t.me/livelawindia/126693)
 
 ---
-### 2026-12-12T13:03:06+00:00
-Advisory Board's Consideration Cannot Substitute Govt's Independent Examination Of PSA Detenu's Representation: J&K&L High Court
-https://www.livelaw.in/high-court/jammu-kashmir/government-can-consider-psa-detenus-representation-after-advisory-board-opinion-detention-confirmation-if-decision-is-independent-and-expeditious-jkl-high-court-562157
+### 2026-12-13T06:15:45+00:00
+Allahabad High Court Flags Possible UP Police Practice Of Detaining Persons At Locations Without CCTV Surveillance
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-up-police-detainees-without-cctv-surveillance-562358
 
-[Read on Telegram](https://t.me/livelawindia/126664)
-
----
-### 2026-12-12T13:03:16+00:00
-President Gives Assent To Constitution 107th Amendment & Delimitation Acts
-https://www.livelaw.in/top-stories/president-gives-assent-to-constitution-107th-amendment-delimitation-acts-562316
-
-[Read on Telegram](https://t.me/livelawindia/126665)
+[Read on Telegram](https://t.me/livelawindia/126694)
 
 ---
-### 2026-12-12T13:07:26+00:00
-Affordable Health Care, Right Here, Right Now!
-https://www.livelaw.in/articles/affordable-health-care-right-here-right-now-562317
+### 2026-12-13T06:19:06+00:00
+Churches' Council Moves Supreme Court Against Madras High Court's Remarks On Christianity & Christian Institutions
+https://www.livelaw.in/top-stories/churches-council-moves-supreme-court-against-madras-high-courts-remarks-on-christianity-christian-institutions-562359
 
-[Read on Telegram](https://t.me/livelawindia/126666)
-
----
-### 2026-12-12T13:21:26+00:00
-LawFoyer International Journal Of Doctrinal Legal Research Invites Manuscripts For Volume 4, Issue 4;Submit Manuscript By December 30
-https://www.livelaw.in/lawschool/call-for-papers/lawfoyer-international-journal-of-doctrinal-legal-research-invites-manuscripts-562322
-
-[Read on Telegram](https://t.me/livelawindia/126667)
+[Read on Telegram](https://t.me/livelawindia/126695)
 
 ---
-### 2026-12-12T13:34:26+00:00
-Supreme Court Directs Contractor To Clear 69 Lakh MT Waste At Ghazipur Dumpsite Within 16 Months
-https://www.livelaw.in/supreme-court/supreme-court-directs-contractor-to-clear-69-lakh-mt-waste-at-ghazipur-dumpsite-within-16-months-562323
+### 2026-12-13T07:02:36+00:00
+Patient's Death After Surgery Not By Itself Proof Of Medical Negligence: Patna High Court Quashes Criminal Case Against Two Doctors
+https://www.livelaw.in/high-court/patna-high-court/patna-high-court-doctrine-res-ipsa-loquitur-applied-mechanically-cases-medical-treatment-562352
 
-[Read on Telegram](https://t.me/livelawindia/126668)
-
----
-### 2026-12-12T13:44:07+00:00
-NALSAR University Invites Papers For Volume II Of Indian Journal Of Child & Youth Justice
-https://www.livelaw.in/lawschool/call-for-papers/nalsar-university-invites-papers-for-volume-ii-of-indian-journal-of-child-youth-justice-562324
-
-[Read on Telegram](https://t.me/livelawindia/126669)
+[Read on Telegram](https://t.me/livelawindia/126696)
 
 ---
-### 2026-12-12T13:48:07+00:00
-'Thiruparankundram: Let Mediation Begin', Writes Justice K Kannan
-https://www.livelaw.in/articles/thiruparankundram-after-judgment-let-mediation-begin-562325
+### 2026-12-13T07:12:36+00:00
+Wife Insisting On Ordering Food From Market, Asking Husband To Wash Clothes Not Mental Cruelty: Chhattisgarh High Court
+https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-wife-insisting-ordering-food-market-asking-husband-wash-clothes-doesnt-amount-mental-cruelty-562348
 
-[Read on Telegram](https://t.me/livelawindia/126670)
-
----
-### 2026-12-12T13:59:17+00:00
-Oriental Insurance Directed To Pay ₹50,000 Compensation For Unexplained Deductions In Flood-Damaged Car Claim
-https://www.livelaw.in/consumer-cases/oriental-insurance-directed-to-pay-50000-compensation-for-unexplained-deductions-in-flood-damaged-car-claim-562326
-
-[Read on Telegram](https://t.me/livelawindia/126671)
+[Read on Telegram](https://t.me/livelawindia/126697)
 
 ---
-### 2026-12-12T14:02:17+00:00
-Presolv360 Hosts Online Dispute Resolution Summit In Chennai, Bringing Together Legal Experts And Banking Industry Leaders
-https://www.livelaw.in/events/presolv360-hosts-online-dispute-resolution-summit-in-chennai-bringing-together-legal-experts-and-banking-industry-leaders-562327
+### 2026-12-13T07:29:46+00:00
+Young Professional (Legal) Vacancy At Ministry Of Steel
+https://www.livelaw.in/job-updates/young-professional-legal-vacancy-at-ministry-of-steel-562360
 
-[Read on Telegram](https://t.me/livelawindia/126672)
-
----
-### 2026-12-12T14:02:27+00:00
-LiveLaw Academy Announces Judiciary Civil Law Mastery Programme on CPC, TPA, Registration Act and Specific Relief Act
-https://www.livelaw.in/top-stories/livelaw-academy-announces-judiciary-civil-law-mastery-programme-on-cpc-tpa-registration-act-and-specific-relief-act-562328
-
-[Read on Telegram](https://t.me/livelawindia/126673)
+[Read on Telegram](https://t.me/livelawindia/126698)
 
 ---
-### 2026-12-12T14:07:17+00:00
-MPSLSA Releases Cyber Suraksha Scheme, 2026 On Human Rights Day
-https://www.livelaw.in/news-updates/mpslsa-releases-cyber-suraksha-scheme-2026-on-human-rights-day-562329
+### 2026-12-13T07:30:46+00:00
+Additional Director (Prosecution) Vacancy At Directorate Of Enforcement
+https://www.livelaw.in/job-updates/additional-director-prosecution-vacancy-at-directorate-of-enforcement-562361
 
-[Read on Telegram](https://t.me/livelawindia/126674)
-
----
-### 2026-12-12T14:23:57+00:00
-National Lok Adalat at Punjab & Haryana High Court Settles 339 of 575 Cases, Awards ₹13.87 Crore
-https://www.livelaw.in/high-court/punjab-and-haryana-high-court/national-lok-adalat-at-punjab-haryana-high-court-settles-339-of-575-cases-awards-1387-crore-562330
-
-[Read on Telegram](https://t.me/livelawindia/126675)
+[Read on Telegram](https://t.me/livelawindia/126699)
 
 ---
-### 2026-12-12T14:26:37+00:00
-NLIU Invites Submissions For Volume V Of Journal For Legislative Drafting And Parliamentary Research; Deadline January 3
-https://www.livelaw.in/lawschool/call-for-papers/nliu-invites-submissions-volumev-journal-legislative-drafting-parliamentary-research-562331
+### 2026-12-13T07:38:26+00:00
+Delhi High Court Allows Vinesh Phogat To Participate In Haryana State Wrestling Trials Amid Suspension
+https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-allows-vinesh-phogat-to-participate-in-haryana-state-wrestling-trials-amid-suspension-562362
 
-[Read on Telegram](https://t.me/livelawindia/126676)
-
----
-### 2026-12-12T14:32:37+00:00
-Mediation Under Section 59A: Negotiating Group Insolvency Within Clock
-https://www.livelaw.in/lawschool/articles/mediation-section59a-negotiating-group-insolvency-within-clock-562199
-
-[Read on Telegram](https://t.me/livelawindia/126677)
+[Read on Telegram](https://t.me/livelawindia/126700)
 
 ---
-### 2026-12-12T14:33:57+00:00
-Umar Khalid, Sharjeel Imam Bail Pleas Sent To Justice Sundresh's 3-Judge Bench
-https://www.livelaw.in/top-stories/umar-khalid-sharjeel-imam-bail-pleas-sent-to-justice-sundreshs-3-judge-bench-562332
+### 2026-12-13T07:52:26+00:00
+Participation In Unlawful Assembly Can Attract Murder Charge Even Without Specific Fatal Blow: J&K&L High Court Denies Bail
+https://www.livelaw.in/high-court/jammu-kashmir/participation-in-unlawful-assembly-can-attract-murder-charge-even-without-specific-fatal-blow-jkl-high-court-denies-bail-to-accused-after-seven-years-in-custody-562355
 
-[Read on Telegram](https://t.me/livelawindia/126678)
+[Read on Telegram](https://t.me/livelawindia/126701)
 
 ---
-### 2026-12-12T20:31:19+00:00
-Courts This Week | Allahabad HC Withdraws Noida DM's NSA Powers, CJI On AIJS, EWS Quota & More
-https://www.livelaw.in/videos/supreme-court-allahabad-high-court-nsa-judiciary-upsc-clat-news-india-562341
+### 2026-12-13T07:53:26+00:00
+Corporate Counsel (Legal) Vacancy At Wipro Limited
+https://www.livelaw.in/job-updates/corporate-counsel-legal-vacancy-at-wipro-limited-562363
 
-[Read on Telegram](https://t.me/livelawindia/126679)
+[Read on Telegram](https://t.me/livelawindia/126702)
+
+---
+### 2026-12-13T08:27:58+00:00
+'Sanctity Of Test Identification Parade Destroyed If Police Show Accused's Photographs To Witness Beforehand': Jharkhand High Court
+https://www.livelaw.in/high-court/jharkhand-high-court/jharkhand-high-court-sanctity-test-identification-parade-destroyed-police-show-accused-photographs-witness-562353
+
+[Read on Telegram](https://t.me/livelawindia/126703)
+
+---
+### 2026-12-13T08:47:56+00:00
+Counsel Vacancy At Citi Bank India
+https://www.livelaw.in/job-updates/counsel-vacancy-at-citi-bank-india-562367
+
+[Read on Telegram](https://t.me/livelawindia/126704)
+
+---
+### 2026-12-13T09:03:06+00:00
+Education Officer's Prior Approval Required To Appoint Part-Time Shikshan Sevak As Full-Time Assistant Teacher: Bombay High Court
+https://www.livelaw.in/high-court/bombay-high-court/education-officers-prior-approval-required-to-appoint-part-time-shikshan-sevak-as-full-time-assistant-teacher-bombay-high-court-562370
+
+[Read on Telegram](https://t.me/livelawindia/126705)
+
+---
+### 2026-12-13T09:33:07+00:00
+Who Owns Look? BYD–Land Rover Dispute And Design Monopolies
+https://www.livelaw.in/articles/byd-land-rover-dispute-design-monopolies-562288
+
+[Read on Telegram](https://t.me/livelawindia/126706)
+
+---
+### 2026-12-13T11:03:07+00:00
+Former CONFED Employees Absorbed Into Government Departments Entitled To Salary Arrears For Intervening Period: J&K High Court
+https://www.livelaw.in/high-court/jammu-kashmir/former-confed-employees-absorbed-into-government-departments-entitled-to-salary-arrears-for-intervening-period-jk-high-court-562373
+
+[Read on Telegram](https://t.me/livelawindia/126707)
+
+---
+### 2026-12-13T11:32:37+00:00
+Government Cannot Impose Contractual Penalty Without Executing Mandatory Written Agreement Under Article 299: J&K&L High Court
+https://www.livelaw.in/high-court/jammu-kashmir/government-cannot-impose-contractual-penalty-without-executing-mandatory-written-agreement-under-article-299-jkl-high-court-562354
+
+[Read on Telegram](https://t.me/livelawindia/126708)
+
+---
+### 2026-12-13T11:44:57+00:00
+Algorithm Cannot Substitute Application Of Judicial Mind: Justice Vikram Nath On AI In Litigation
+https://www.livelaw.in/top-stories/algorithm-cannot-substitute-application-of-judicial-mind-justice-vikram-nath-on-ai-in-litigation-562374
+
+[Read on Telegram](https://t.me/livelawindia/126709)
+
+---
+### 2026-12-13T11:55:57+00:00
+Governments Must Avoid Routine Appeals, Concede Genuine Claims Of Citizens : CJI Surya Kant
+https://www.livelaw.in/top-stories/governments-must-avoid-routine-appeals-concede-genuine-claims-of-citizens-cji-surya-kant-562375
+
+[Read on Telegram](https://t.me/livelawindia/126710)
+
+---
+### 2026-12-13T12:19:27+00:00
+At SCAORA Conference, Judges & Senior Advocates Flag Risks Of AI Use By Lawyers
+https://www.livelaw.in/top-stories/at-scaora-conference-judges-senior-advocates-flag-risks-of-ai-use-by-lawyers-562376
+
+[Read on Telegram](https://t.me/livelawindia/126711)
 
 ---
