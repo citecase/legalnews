@@ -1,6 +1,62 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-12-13T04:32:34+00:00*
+*Last Updated: 2026-12-13T15:03:00+00:00*
+
+---
+
+### 2026-12-13T15:03:00+00:00
+Expert – Legal & Regulatory Vacancy At National Industrial Corridor Development Corporation Limited
+https://www.verdictum.in/job-updates/national-industrial-corridor-development-corporation-limited-1627614
+
+[Source Link](https://t.me/verdictumlegalupdates/30779)
+
+---
+
+### 2026-12-13T13:32:39+00:00
+Commissioner's Remand Order Is A "Final Order" For Filing Second Appeal U/S 331(4) Zamindari Abolition Act: Allahabad High Court
+https://www.verdictum.in/allahabad-high-court/2026-ahc-254886-saud-ali-khan-v-state-of-up-1627641
+
+[Source Link](https://t.me/verdictumlegalupdates/30778)
+
+---
+
+### 2026-12-13T12:02:18+00:00
+Stalling Entire Project Uncalled For: Telangana High Court Asks Power Grid Corporation To Ensure Litigant’s Property Damage Is Minimized
+https://www.verdictum.in/telangana-high-court/power-grid-corporation-of-india-limited-v-chenwala-mahipal-reddy-stalling-entire-project-property-1627639
+
+[Source Link](https://t.me/verdictumlegalupdates/30777)
+
+---
+
+### 2026-12-13T10:32:38+00:00
+Motor Accident Claims Tribunal Has No Power To Strike Off Insurer’s Defence: Allahabad High Court
+https://www.verdictum.in/allahabad-high-court/icici-lombard-general-insurance-co-ltd-thru-power-of-attorney-holder-mr-sumit-kumar-v-uttam-kumar-and-4-others-2026ahc-lko86880-1627638
+
+[Source Link](https://t.me/verdictumlegalupdates/30776)
+
+---
+
+### 2026-12-13T09:02:17+00:00
+Serving Arrest Memo Alone Does Not Substitute Furnishing Grounds Of Arrest: Madras High Court Sets Aside Remand In NDPS Case
+https://www.verdictum.in/madras-high-court/lovaraj-v-state-represented-by-inspector-of-police-guduvanchery-pew-unit-chennai-1627637
+
+[Source Link](https://t.me/verdictumlegalupdates/30775)
+
+---
+
+### 2026-12-13T07:32:56+00:00
+Some Kind Of Nexus Between Counsel & Claims Tribunal: Madhya Pradesh High Court Orders Enquiry Against MACT's Presiding Officer
+https://www.verdictum.in/madhya-pradesh-high-court/khushboo-tomar-v-satendra-singh-bhadoria-2026mphc-jbp96444-counsel-claims-tribunal-enquiry-mact-presiding-officer-1627620
+
+[Source Link](https://t.me/verdictumlegalupdates/30774)
+
+---
+
+### 2026-12-13T06:02:35+00:00
+Reliance On Wrong Bylaw Won't Nullify State Bar Council's Order When Power Exists: Madhya Pradesh High Court
+https://www.verdictum.in/madhya-pradesh-high-court/2026-mphc-gwl-36269-district-advocates-bar-association-v-state-bar-council-1627619
+
+[Source Link](https://t.me/verdictumlegalupdates/30773)
 
 ---
 
@@ -105,62 +161,6 @@ Gossip Can Become Instrument Of Reputational Destruction: Karnataka High Court U
 https://www.verdictum.in/karnataka-high-court/chandrappa-anr-v-the-state-of-karnataka-2026khc-d21092-db-unverified-gossip-constables-1627589
 
 [Source Link](https://t.me/verdictumlegalupdates/30760)
-
----
-
-### 2026-12-12T06:32:56+00:00
-Ad Hoc Civil Judge (Senior Division) Excluded From Participating In Delhi HC Limited Competitive Examination, 2026: Delhi High Court
-https://www.verdictum.in/delhi-high-court/himanshu-sehloth-v-high-court-of-delhi-2026dhc11115-db-ad-hoc-civil-judge-delhi-hc-limited-competitive-examination-1627582
-
-[Source Link](https://t.me/verdictumlegalupdates/30759)
-
----
-
-### 2026-12-12T05:53:15+00:00
-Motor Accident Compensation Under Conventional Heads: Supreme Court Clarifies Retrospective Application Of Pranay Sethi Judgment
-https://www.verdictum.in/supreme-court/hasina-yasmin-others-v-national-insurance-2026-insc-1344-motor-accident-compensation-1627577
-
-[Source Link](https://t.me/verdictumlegalupdates/30758)
-
----
-
-### 2026-12-12T05:12:35+00:00
-Supreme Court To Test Vires Of CAPF Act 2026 After Centre Relies On It To Defend Deputation Levels
-https://www.verdictum.in/supreme-court/vires-of-2026-act-centre-defends-capf-deputation-cadre-review-continue-1627572
-
-[Source Link](https://t.me/verdictumlegalupdates/30757)
-
----
-
-### 2026-12-12T04:32:14+00:00
-Plaintiff Can’t Seek Status-Quo After Forcibly Dispossessing Defendant: Supreme Court
-https://www.verdictum.in/supreme-court/sarita-devi-jain-v-dyotikana-medhi-and-others-2026-insc-1339-possession-injunction-1627548
-
-[Source Link](https://t.me/verdictumlegalupdates/30756)
-
----
-
-### 2026-12-11T16:02:48+00:00
-Legal Consultant Vacancy At National Council for Teacher Education (NCTE)
-https://www.verdictum.in/job-updates/national-council-for-teacher-education-1627543
-
-[Source Link](https://t.me/verdictumlegalupdates/30755)
-
----
-
-### 2026-12-11T15:32:47+00:00
-Widowed Muslim Mother Cannot Sell Or Mortgage Minor Child’s Property Even As Co-Heir: Gujarat High Court
-https://www.verdictum.in/gujarat-high-court/hamidaben-anvarhusain-sota-dhobi-v-na-muslim-minor-inheritance-rights-1627542
-
-[Source Link](https://t.me/verdictumlegalupdates/30754)
-
----
-
-### 2026-12-11T15:03:03+00:00
-Disturbing Privacy For No Reason: Delhi High Court Restrains Instagram User From Uploading Video Recorded Via Meta Glasses
-https://www.verdictum.in/delhi-high-court/a-v-aryan-dev-neekhra-cringistaan-privacy-instagram-user-uploading-video-meta-glasses-1627541
-
-[Source Link](https://t.me/verdictumlegalupdates/30753)
 
 ---
 
