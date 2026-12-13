@@ -1,6 +1,78 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-12-12T09:12:40+00:00*
+*Last Updated: 2026-12-13T04:32:34+00:00*
+
+---
+
+### 2026-12-13T04:32:34+00:00
+Silence Of Rule Doesn’t Bar Condonation Of Delay: Sikkim High Court
+https://www.verdictum.in/sikkim-high-court/ms-zuventus-healthcare-limited-v-union-of-india-and-others-budgetary-support-scheme-1627612
+
+[Source Link](https://t.me/verdictumlegalupdates/30772)
+
+---
+
+### 2026-12-12T14:32:47+00:00
+Professional Expert (Legal) Vacancy At Translational Health Science and Technology Institute
+https://www.verdictum.in/job-updates/translational-health-science-and-technology-institute-1627611
+
+[Source Link](https://t.me/verdictumlegalupdates/30771)
+
+---
+
+### 2026-12-12T13:52:26+00:00
+Furlough Not Barred Under Rule 1224(i) Of Delhi Prison Rules Once Sentence For UAPA Conviction Is Served: Delhi High Court
+https://www.verdictum.in/delhi-high-court/faiyaz-ahmed-lone-v-state-of-nct-of-delhi-ipc-waging-war-uapa-jaish-e-mohammad-links-1627610
+
+[Source Link](https://t.me/verdictumlegalupdates/30770)
+
+---
+
+### 2026-12-12T13:12:45+00:00
+Can An Accused Be Produced Before Jurisdictional Magistrate Who Isn’t “Nearest Magistrate”?: Bombay High Court Refers Issue To Larger Bench
+https://www.verdictum.in/bombay-high-court/dharmendra-rajendra-gupta-v-state-of-maharashtra-accused-production-magistrate-article22-1627609
+
+[Source Link](https://t.me/verdictumlegalupdates/30769)
+
+---
+
+### 2026-12-12T12:33:24+00:00
+Not Part Of Original Conspiracy: Gujarat High Court Grants Bail To Advocate Booked In Human Trafficking Case
+https://www.verdictum.in/gujarat-high-court/neha-jaypritsinh-yadav-v-state-of-gujarat-original-conspiracy-bail-advocate-human-trafficking-1627608
+
+[Source Link](https://t.me/verdictumlegalupdates/30768)
+
+---
+
+### 2026-12-12T11:52:43+00:00
+Courts Must Hear Competing Eligible Bidders Before Granting Such Relief To A Disqualified Bidder That Affects Them: Supreme Court
+https://www.verdictum.in/supreme-court/ms-guru-ramdas-constructions-v-government-of-nct-of-delhi-and-others-2026-insc-1346-1627607
+
+[Source Link](https://t.me/verdictumlegalupdates/30767)
+
+---
+
+### 2026-12-12T11:12:42+00:00
+Death In Judicial Custody Requires Utmost Seriousness & Sensitivity: Madras High Court Directs Preservation Of CCTV Footage, Production Of Inquest Report
+https://www.verdictum.in/madras-high-court/s-pavithra-v-state-of-tamil-nadu-death-in-judicial-custody-hospital-1627606
+
+[Source Link](https://t.me/verdictumlegalupdates/30766)
+
+---
+
+### 2026-12-12T10:32:41+00:00
+Google India Not Liable For YouTube Defamation: Karnataka High Court
+https://www.verdictum.in/karnataka-high-court/2026-khc-68656-google-india-pvt-v-anthony-raj-1627604
+
+[Source Link](https://t.me/verdictumlegalupdates/30765)
+
+---
+
+### 2026-12-12T09:52:41+00:00
+Failure Of Commercial Venture Insufficient To Sustain Prosecution: Telangana High Court Quashes Criminal Case Against Company Directors
+https://www.verdictum.in/telangana-high-court/b-sidda-ramireddy-v-state-of-telangana-and-another-criminal-prosecution-1627603
+
+[Source Link](https://t.me/verdictumlegalupdates/30764)
 
 ---
 
@@ -89,78 +161,6 @@ Disturbing Privacy For No Reason: Delhi High Court Restrains Instagram User From
 https://www.verdictum.in/delhi-high-court/a-v-aryan-dev-neekhra-cringistaan-privacy-instagram-user-uploading-video-meta-glasses-1627541
 
 [Source Link](https://t.me/verdictumlegalupdates/30753)
-
----
-
-### 2026-12-11T14:32:42+00:00
-Mother Taking Child Into Her Care Can’t Be Charged With Kidnapping Unless Lawfully Divested Of Guardianship: Punjab & Haryana High Court
-https://www.verdictum.in/punjab-and-haryana-high-court/spk-v-state-of-punjab-and-another-child-custody-parent-kidnapping-mother-1627540
-
-[Source Link](https://t.me/verdictumlegalupdates/30752)
-
----
-
-### 2026-12-11T14:02:41+00:00
-Burden Of Establishing Entitlement To Disability Pension Does Not Automatically Shift To Claimant Under Armed Forces Personnel Entitlement Rules 2008: Bombay High Court
-https://www.verdictum.in/bombay-high-court/brig-d-arul-barnabas-udayakumar-retd-v-union-of-india-retired-brigadiers-petition-diabetes-1627539
-
-[Source Link](https://t.me/verdictumlegalupdates/30751)
-
----
-
-### 2026-12-11T13:32:21+00:00
-Mere Fact That Payment Was Stopped Not Sufficient To Rebut Presumption U/S.139 Of NI Act: Madras High Court
-https://www.verdictum.in/madras-high-court/indian-power-projects-limited-anr-v-vgajarajan-payment-liability-rebut-presumption-sec139-ni-act-1627538
-
-[Source Link](https://t.me/verdictumlegalupdates/30750)
-
----
-
-### 2026-12-11T13:03:00+00:00
-DM's Role Is Worthy Of Highest Derision: Allahabad High Court Directs Immediate Withdrawal Of Noida DM’s NSA Detention Powers
-https://www.verdictum.in/allahabad-high-court/satyam-verma-detenue-v-union-of-india-and-others-2026ahc253933-db-noida-dm-1627537
-
-[Source Link](https://t.me/verdictumlegalupdates/30749)
-
----
-
-### 2026-12-11T12:32:38+00:00
-Supreme Court Stays Madras HC Order For Fresh Arbitration Between BSNL & Isha Foundation In ₹2.5 Crs Bill Dispute
-https://www.verdictum.in/supreme-court/madras-hc-order-stay-fresh-arbitration-between-bsnl-isha-foundation-in-25-crs-bill-dispute-1627536
-
-[Source Link](https://t.me/verdictumlegalupdates/30748)
-
----
-
-### 2026-12-11T12:02:57+00:00
-Hyper-Technical Insistence On Year Or Form Of OBC-NCL Certificate Defeats Object Of Reservation: Delhi High Court Restores Diploma Seats Cancelled Midway
-https://www.verdictum.in/delhi-high-court/dr-manisha-lohia-v-national-board-of-examination-in-medical-sciences-nbemss-cancellation-three-doctors-diploma-1627532
-
-[Source Link](https://t.me/verdictumlegalupdates/30747)
-
----
-
-### 2026-12-11T11:32:56+00:00
-Information Overload As Everything Gets Reported: Madras High Court Suggests Classification Of Judgments As Precedential/Non- Precedential
-https://www.verdictum.in/madras-high-court/the-secretary-to-government-v-svelusamy-judgments-orders-classified-precedential-1627531
-
-[Source Link](https://t.me/verdictumlegalupdates/30746)
-
----
-
-### 2026-12-11T11:02:35+00:00
-CBI Special Court, Not NIA Court, Must Try UAPA Cases Investigated By CBI; Bail Plea In Such Matters Maintainable U/S 483 BNSS: Gauhati High Court
-https://www.verdictum.in/guwahati-high-court/thounaojam-chingkheinganba-meitei-v-union-of-india-2026gau-as18236-1627530
-
-[Source Link](https://t.me/verdictumlegalupdates/30745)
-
----
-
-### 2026-12-11T10:32:54+00:00
-Place Before Parliamentarians: Supreme Court Turns Down PIL For Transferable Vote System To Elect PM & CMs
-https://www.verdictum.in/supreme-court/pil-for-transferable-vote-system-to-elect-pm-cms-1627529
-
-[Source Link](https://t.me/verdictumlegalupdates/30744)
 
 ---
 
