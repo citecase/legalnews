@@ -1,166 +1,166 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-12-13T15:03:00+00:00*
+*Last Updated: 2026-12-14T14:33:09+00:00*
 
 ---
 
-### 2026-12-13T15:03:00+00:00
-Expert – Legal & Regulatory Vacancy At National Industrial Corridor Development Corporation Limited
-https://www.verdictum.in/job-updates/national-industrial-corridor-development-corporation-limited-1627614
+### 2026-12-14T14:33:09+00:00
+Kerala High Court Permits Publication Of Mayilpeely Scholarship Exam Result
+https://www.verdictum.in/kerala-high-court/anoop-kumar-t-v-state-of-kerala-govt-guidelines-mayilpeely-young-scholar-exam-1627746
 
-[Source Link](https://t.me/verdictumlegalupdates/30779)
-
----
-
-### 2026-12-13T13:32:39+00:00
-Commissioner's Remand Order Is A "Final Order" For Filing Second Appeal U/S 331(4) Zamindari Abolition Act: Allahabad High Court
-https://www.verdictum.in/allahabad-high-court/2026-ahc-254886-saud-ali-khan-v-state-of-up-1627641
-
-[Source Link](https://t.me/verdictumlegalupdates/30778)
+[Source Link](https://t.me/verdictumlegalupdates/30799)
 
 ---
 
-### 2026-12-13T12:02:18+00:00
-Stalling Entire Project Uncalled For: Telangana High Court Asks Power Grid Corporation To Ensure Litigant’s Property Damage Is Minimized
-https://www.verdictum.in/telangana-high-court/power-grid-corporation-of-india-limited-v-chenwala-mahipal-reddy-stalling-entire-project-property-1627639
+### 2026-12-14T13:32:19+00:00
+Merely Forwarding Acquisition Proposal To Government Does Not Constitute "Step Of Acquisition" Under MRTP Act: Bombay High Court
+https://www.verdictum.in/bombay-high-court/khalid-jalaluddin-ansari-and-others-v-state-of-maharashtra-and-others-2026bhc-as48803-db-1627734
 
-[Source Link](https://t.me/verdictumlegalupdates/30777)
-
----
-
-### 2026-12-13T10:32:38+00:00
-Motor Accident Claims Tribunal Has No Power To Strike Off Insurer’s Defence: Allahabad High Court
-https://www.verdictum.in/allahabad-high-court/icici-lombard-general-insurance-co-ltd-thru-power-of-attorney-holder-mr-sumit-kumar-v-uttam-kumar-and-4-others-2026ahc-lko86880-1627638
-
-[Source Link](https://t.me/verdictumlegalupdates/30776)
+[Source Link](https://t.me/verdictumlegalupdates/30798)
 
 ---
 
-### 2026-12-13T09:02:17+00:00
-Serving Arrest Memo Alone Does Not Substitute Furnishing Grounds Of Arrest: Madras High Court Sets Aside Remand In NDPS Case
-https://www.verdictum.in/madras-high-court/lovaraj-v-state-represented-by-inspector-of-police-guduvanchery-pew-unit-chennai-1627637
+### 2026-12-14T13:02:58+00:00
+High Court Can Dismiss Writ Petition On Ground Of Delay Even After Interim Order For Filing Affidavit: Supreme Court
+https://www.verdictum.in/supreme-court/ms-grand-tower-private-ltd-v-state-of-haryana-dismiss-delay-affidavit-facts-interim-order-1627732
 
-[Source Link](https://t.me/verdictumlegalupdates/30775)
-
----
-
-### 2026-12-13T07:32:56+00:00
-Some Kind Of Nexus Between Counsel & Claims Tribunal: Madhya Pradesh High Court Orders Enquiry Against MACT's Presiding Officer
-https://www.verdictum.in/madhya-pradesh-high-court/khushboo-tomar-v-satendra-singh-bhadoria-2026mphc-jbp96444-counsel-claims-tribunal-enquiry-mact-presiding-officer-1627620
-
-[Source Link](https://t.me/verdictumlegalupdates/30774)
+[Source Link](https://t.me/verdictumlegalupdates/30797)
 
 ---
 
-### 2026-12-13T06:02:35+00:00
-Reliance On Wrong Bylaw Won't Nullify State Bar Council's Order When Power Exists: Madhya Pradesh High Court
-https://www.verdictum.in/madhya-pradesh-high-court/2026-mphc-gwl-36269-district-advocates-bar-association-v-state-bar-council-1627619
+### 2026-12-14T12:32:57+00:00
+Supreme Court Slams CBI Over ‘Selective’ Probe In Builder-Bank Nexus, Flags Sparing Of Top Brass
+https://www.verdictum.in/supreme-court/cbi-slammed-over-selective-probe-in-builder-bank-nexus-1627731
 
-[Source Link](https://t.me/verdictumlegalupdates/30773)
-
----
-
-### 2026-12-13T04:32:34+00:00
-Silence Of Rule Doesn’t Bar Condonation Of Delay: Sikkim High Court
-https://www.verdictum.in/sikkim-high-court/ms-zuventus-healthcare-limited-v-union-of-india-and-others-budgetary-support-scheme-1627612
-
-[Source Link](https://t.me/verdictumlegalupdates/30772)
+[Source Link](https://t.me/verdictumlegalupdates/30796)
 
 ---
 
-### 2026-12-12T14:32:47+00:00
-Professional Expert (Legal) Vacancy At Translational Health Science and Technology Institute
-https://www.verdictum.in/job-updates/translational-health-science-and-technology-institute-1627611
+### 2026-12-14T12:04:17+00:00
+Pollution Control Boards Are "Thoroughly Useless", Says Supreme Court
+https://www.verdictum.in/supreme-court/pollution-control-boards-thoroughly-useless-supreme-court-1627727
 
-[Source Link](https://t.me/verdictumlegalupdates/30771)
-
----
-
-### 2026-12-12T13:52:26+00:00
-Furlough Not Barred Under Rule 1224(i) Of Delhi Prison Rules Once Sentence For UAPA Conviction Is Served: Delhi High Court
-https://www.verdictum.in/delhi-high-court/faiyaz-ahmed-lone-v-state-of-nct-of-delhi-ipc-waging-war-uapa-jaish-e-mohammad-links-1627610
-
-[Source Link](https://t.me/verdictumlegalupdates/30770)
+[Source Link](https://t.me/verdictumlegalupdates/30795)
 
 ---
 
-### 2026-12-12T13:12:45+00:00
-Can An Accused Be Produced Before Jurisdictional Magistrate Who Isn’t “Nearest Magistrate”?: Bombay High Court Refers Issue To Larger Bench
-https://www.verdictum.in/bombay-high-court/dharmendra-rajendra-gupta-v-state-of-maharashtra-accused-production-magistrate-article22-1627609
+### 2026-12-14T11:32:16+00:00
+Supreme Court Asks Centre & States To Set Up More Exclusive Courts For NDPS, NIA Cases
+https://www.verdictum.in/supreme-court/centre-states-to-set-up-more-exclusive-courts-for-ndps-nia-cases-1627722
 
-[Source Link](https://t.me/verdictumlegalupdates/30769)
-
----
-
-### 2026-12-12T12:33:24+00:00
-Not Part Of Original Conspiracy: Gujarat High Court Grants Bail To Advocate Booked In Human Trafficking Case
-https://www.verdictum.in/gujarat-high-court/neha-jaypritsinh-yadav-v-state-of-gujarat-original-conspiracy-bail-advocate-human-trafficking-1627608
-
-[Source Link](https://t.me/verdictumlegalupdates/30768)
+[Source Link](https://t.me/verdictumlegalupdates/30794)
 
 ---
 
-### 2026-12-12T11:52:43+00:00
-Courts Must Hear Competing Eligible Bidders Before Granting Such Relief To A Disqualified Bidder That Affects Them: Supreme Court
-https://www.verdictum.in/supreme-court/ms-guru-ramdas-constructions-v-government-of-nct-of-delhi-and-others-2026-insc-1346-1627607
+### 2026-12-14T11:02:35+00:00
+Candidate Must Disclose Conviction Irrespective Of Period Of Imprisonment Or Punishment: Supreme Court
+https://www.verdictum.in/supreme-court/mukesh-malhotra-v-ramniwas-rawat-election-candidate-corruption-1627723
 
-[Source Link](https://t.me/verdictumlegalupdates/30767)
-
----
-
-### 2026-12-12T11:12:42+00:00
-Death In Judicial Custody Requires Utmost Seriousness & Sensitivity: Madras High Court Directs Preservation Of CCTV Footage, Production Of Inquest Report
-https://www.verdictum.in/madras-high-court/s-pavithra-v-state-of-tamil-nadu-death-in-judicial-custody-hospital-1627606
-
-[Source Link](https://t.me/verdictumlegalupdates/30766)
+[Source Link](https://t.me/verdictumlegalupdates/30793)
 
 ---
 
-### 2026-12-12T10:32:41+00:00
-Google India Not Liable For YouTube Defamation: Karnataka High Court
-https://www.verdictum.in/karnataka-high-court/2026-khc-68656-google-india-pvt-v-anthony-raj-1627604
+### 2026-12-14T10:33:13+00:00
+Mediation Rooted In Annals Of Our Heritage; Can Resolve Intricate Technical & Commercial Disputes: Supreme Court
+https://www.verdictum.in/supreme-court/reliance-industries-limited-v-union-of-india-litigation-arbitration-heritage-1627721
 
-[Source Link](https://t.me/verdictumlegalupdates/30765)
-
----
-
-### 2026-12-12T09:52:41+00:00
-Failure Of Commercial Venture Insufficient To Sustain Prosecution: Telangana High Court Quashes Criminal Case Against Company Directors
-https://www.verdictum.in/telangana-high-court/b-sidda-ramireddy-v-state-of-telangana-and-another-criminal-prosecution-1627603
-
-[Source Link](https://t.me/verdictumlegalupdates/30764)
+[Source Link](https://t.me/verdictumlegalupdates/30792)
 
 ---
 
-### 2026-12-12T09:12:40+00:00
-Retired Employees Cannot Be Treated As Spent Force: Supreme Court Grants Pension Updation Benefit To Retired Bank Employees
-https://www.verdictum.in/supreme-court/mc-singla-v-union-of-india-rbi-pension-scheme-bipartite-1627597
+### 2026-12-14T10:02:33+00:00
+Allegations Of Wife Not Doing Cooking Are Normal Wear & Tear Of Married Life, Not Cruelty: Chhattisgarh High Court
+https://www.verdictum.in/chhattisgarh-high-court/h-v-r-wife-not-cooking-or-doing-household-work-1627719
 
-[Source Link](https://t.me/verdictumlegalupdates/30763)
-
----
-
-### 2026-12-12T08:32:38+00:00
-National Council Of Churches Moves Supreme Court To Expunge Madras High Court's 'Leopard Will Not Change Its Spots' Remarks On Christianity
-https://www.verdictum.in/supreme-court/national-council-churches-madras-high-court-leopard-not-change-spots-christianity-1627600
-
-[Source Link](https://t.me/verdictumlegalupdates/30762)
+[Source Link](https://t.me/verdictumlegalupdates/30791)
 
 ---
 
-### 2026-12-12T07:52:58+00:00
-Right To Spend Time Isn't Authority To Decide: Delhi High Court Directs OCI Processing Without Father's NOC
-https://www.verdictum.in/delhi-high-court/father-right-spend-time-child-oci-processing-father-noc-1627595
+### 2026-12-14T09:32:52+00:00
+Members Of Unlawful Assembly Need Not Commit Specific Act To Be Liable If There Was Common Object: J&K&L High Court
+https://www.verdictum.in/jammu-ladakh-high-court/sunil-kumar-sharma-v-union-territory-of-jammu-and-kashmir-unlawful-assembly-1627717
 
-[Source Link](https://t.me/verdictumlegalupdates/30761)
+[Source Link](https://t.me/verdictumlegalupdates/30790)
 
 ---
 
-### 2026-12-12T07:12:37+00:00
-Gossip Can Become Instrument Of Reputational Destruction: Karnataka High Court Upholds Suspension Of 2 Constables
-https://www.verdictum.in/karnataka-high-court/chandrappa-anr-v-the-state-of-karnataka-2026khc-d21092-db-unverified-gossip-constables-1627589
+### 2026-12-14T09:03:11+00:00
+Supreme Court Proposes Former CJI As Sole Arbitrator In Rs 1 Lakh Crore Kalyani Family Inheritance Dispute
+https://www.verdictum.in/supreme-court/former-cji-as-sole-arbitrator-in-rs-1-lakh-crore-kalyani-family-inheritance-dispute-1627704
 
-[Source Link](https://t.me/verdictumlegalupdates/30760)
+[Source Link](https://t.me/verdictumlegalupdates/30789)
+
+---
+
+### 2026-12-14T08:32:30+00:00
+Supreme Court Sets Aside High Court Order Denying Bail To Suspended Punjab DIG HS Bhullar, Remits Plea For Fresh Consideration
+https://www.verdictum.in/supreme-court/high-court-order-denying-bail-suspended-punjab-dig-hs-bhullar-1627709
+
+[Source Link](https://t.me/verdictumlegalupdates/30788)
+
+---
+
+### 2026-12-14T07:32:49+00:00
+Supreme Court Allows Tamil Nadu To Withdraw Plea Against Madras High Court Order On Removal Of Periyar Statue From Thanjavur Temple Land
+https://www.verdictum.in/supreme-court/tamil-nadu-withdraw-plea-removal-periyar-statue-thanjavur-temple-land-1627701
+
+[Source Link](https://t.me/verdictumlegalupdates/30787)
+
+---
+
+### 2026-12-14T07:32:08+00:00
+"Surrender First, Then Apply": Supreme Court Refuses Anand Mohan's Plea For More Time To Surrender In IAS G Krishnaiah Murder Case
+https://www.verdictum.in/supreme-court/anand-mohans-plea-more-time-surrender-ias-g-krishnaiah-murder-case-refused-1627702
+
+[Source Link](https://t.me/verdictumlegalupdates/30786)
+
+---
+
+### 2026-12-14T07:01:48+00:00
+Rajasthan High Court Upholds State’s Power To Frame Rules For Registration Of Biodiesel Dealers
+https://www.verdictum.in/rajasthan-high-court/rajasthan-petroleum-dealers-association-v-union-of-india-and-others-2026rj-jd60681-db-1627698
+
+[Source Link](https://t.me/verdictumlegalupdates/30785)
+
+---
+
+### 2026-12-14T06:35:47+00:00
+Mere FIR And Charge-Sheet In Separate Criminal Case Cannot Prove Adultery As Ground For Divorce: Jharkhand High Court
+https://www.verdictum.in/jharkhand-high-court/mere-fir-and-charge-sheet-in-separate-criminal-case-cannot-prove-adultery-as-ground-for-divorce-jharkhand-high-court-1627696
+
+[Source Link](https://t.me/verdictumlegalupdates/30784)
+
+---
+
+### 2026-12-14T06:03:46+00:00
+Abhishek Banerjee Moves Supreme Court Against Security Downgrade From Z-Plus To X Category; Bench Declines Next-Day Listing
+https://www.verdictum.in/supreme-court/abhishek-banerjee-against-security-downgrade-z-plus-x-category-1627692
+
+[Source Link](https://t.me/verdictumlegalupdates/30783)
+
+---
+
+### 2026-12-14T05:32:45+00:00
+Challenge To Validity Of Talaq Can’t Be Done By Converting Summary Proceedings Into Regular Adversarial Trial: Kerala High Court
+https://www.verdictum.in/kerala-high-court/a-v-b-2026ker94066-challenge-validity-extra-judicial-divorce-talaq-summary-proceedings-1627691
+
+[Source Link](https://t.me/verdictumlegalupdates/30782)
+
+---
+
+### 2026-12-14T05:02:44+00:00
+Approach Cannot Be To Somehow Reject Project Affected Persons' Claims: Bombay HC Quashes CIDCO's Rejection In Navi Mumbai Airport Case
+https://www.verdictum.in/bombay-high-court/cidco-rejection-navi-mumbai-airport-project-affected-person-claim-1627688
+
+[Source Link](https://t.me/verdictumlegalupdates/30781)
+
+---
+
+### 2026-12-14T04:32:53+00:00
+Supreme Court Explains "Sterling Witness" Test; Acquits Man Accused Of Abetment In 1992 Rape Case
+https://www.verdictum.in/supreme-court/govind-v-state-of-madhya-pradesh-legal-aid-contradictory-versions-1627682
+
+[Source Link](https://t.me/verdictumlegalupdates/30780)
 
 ---
 
