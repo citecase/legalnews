@@ -1,146 +1,146 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-14T04:44:05+00:00*
+*Last Updated: 2026-12-15T07:32:08+00:00*
 
 ---
 
-### 2026-12-14T04:44:05+00:00
-Deputy Legal Adviser Vacancy At National Commission For Homoeopathy
-https://www.livelaw.in/job-updates/deputy-legal-adviser-vacancy-at-national-commission-for-homoeopathy-562404
+### 2026-12-15T07:32:08+00:00
+Past Juvenile Record Cannot Be Relied Upon To Pass Prevention Detention Order Except In Special Circumstances: AP High Court
+https://www.livelaw.in/high-court/andhra-pradesh-high-court/andhra-pradesh-high-court-quashes-preventive-detention-order-juvenile-offence-562593
 
-[Read on Telegram](https://t.me/livelawindia/126728)
-
----
-### 2026-12-14T04:47:25+00:00
-Detailed Analysis Of Each Accused's Role Not Mandatory While Framing Charges If Record Discloses Prima Facie Case: J&K&L High Court
-https://www.livelaw.in/high-court/jammu-kashmir/detailed-analysis-of-each-accuseds-role-not-mandatory-while-framing-charges-if-record-discloses-prima-facie-case-jk-high-court-562378
-
-[Read on Telegram](https://t.me/livelawindia/126729)
+[Read on Telegram](https://t.me/livelawindia/126850)
 
 ---
-### 2026-12-14T04:52:45+00:00
-Chhattisgarh High Court Grants Bail To Three Gang Rape Accused After 10 Months In Custody; Notes Victim's Statements Don't Implicate Them
-https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-grants-bail-to-three-accused-in-minor-gang-rape-case-victim-not-named-applicants-562392
+### 2026-12-15T07:42:28+00:00
+Defendant's Temporary Absence From Locality Doesn't Invalidate Substituted Service Of Summons Through Newspaper Publication: Rajasthan High Court
+https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-claim-of-newspaper-wide-circulation-insufficient-set-aside-ex-parte-decree-562601
 
-[Read on Telegram](https://t.me/livelawindia/126730)
-
----
-### 2026-12-14T05:01:35+00:00
-Calcutta High Court Initiates Suo Motu Criminal Contempt Against Abhishek Banerjee Over Remarks Blaming Judiciary After Convoy Attack
-https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-initiates-suo-motu-criminal-contempt-against-abhishek-banerjee-over-remarks-blaming-judiciary-after-convoy-attack-562405
-
-[Read on Telegram](https://t.me/livelawindia/126731)
+[Read on Telegram](https://t.me/livelawindia/126851)
 
 ---
-### 2026-12-14T05:02:55+00:00
-Rajasthan High Court Directs Centre To Convene Meeting On Additional Land Allotment For AIIMS Jodhpur's Expansion; Cites Right To Health
-https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-directs-centre-convene-meeting-additional-land-allocation-aiims-jodhpur-expansion-562393
+### 2026-12-15T07:46:28+00:00
+Plea Challenging Delimitation Bills Withdrawn From Punjab & Haryana High Court
+https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-dismissed-as-withdrawn-plea-challenging-delimitation-bill-562609
 
-[Read on Telegram](https://t.me/livelawindia/126732)
-
----
-### 2026-12-14T05:12:37+00:00
-Money Recovery Suit Arising From Settlement Agreement Doesn't By Itself Qualify As Commercial Dispute: Karnataka High Court
-https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-not-all-money-recovery-suits-commercial-562394
-
-[Read on Telegram](https://t.me/livelawindia/126733)
+[Read on Telegram](https://t.me/livelawindia/126852)
 
 ---
-### 2026-12-14T05:22:56+00:00
-Long Possession Of Property Doesn't Confer Title By Adverse Possession Unless Hostile Possession Is Established: Chhattisgarh High Court Reiterates
-https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-adverse-possession-requires-12-years-hostile-uninterrupted-possession-562395
+### 2026-12-15T07:53:08+00:00
+Police Personnel Expected To Maintain Highest Standards Of Integrity: AP High Court Upholds Cop's Removal Over Illicit Relationship
+https://www.livelaw.in/high-court/andhra-pradesh-high-court/andhra-pradesh-high-court-upholds-removal-police-constable-illicit-relationship-married-woman-562602
 
-[Read on Telegram](https://t.me/livelawindia/126734)
-
----
-### 2026-12-14T05:32:36+00:00
-Police Officers Prima Facie Acted In Concert To Conceal Evidence: Rajasthan High Court Summons SP & DSP In NDPS Case
-https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-expresses-apprehension-police-officers-concerted-attempt-conceal-evidence-562396
-
-[Read on Telegram](https://t.me/livelawindia/126735)
+[Read on Telegram](https://t.me/livelawindia/126853)
 
 ---
-### 2026-12-14T05:42:36+00:00
-Employees Who Earn Functional Promotion Cannot Claim Further In-Situ Promotion Under 1996 Pay Scale Rules: J&K&L High Court
-https://www.livelaw.in/high-court/jammu-kashmir/employees-who-earn-functional-promotion-cannot-claim-further-in-situ-promotion-under-1996-pay-scale-rules-jkl-high-court-562397
+### 2026-12-15T07:57:28+00:00
+Kerala High Court Expresses Concern Over Security Arrangements At Guruvayur Temple, Orders Comprehensive Safety Audit
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-safety-at-guruvayoor-temple-comprehensive-safety-audit-562612
 
-[Read on Telegram](https://t.me/livelawindia/126736)
-
----
-### 2026-12-14T05:49:26+00:00
-'Show Restraint': Calcutta High Court Tells Abhishek Banerjee In Suo Moto Contempt Case Over Comments Against Judiciary
-https://www.livelaw.in/high-court/calcutta-high-court/show-some-restraint-calcutta-high-court-tells-abhishek-banerjee-in-suo-moto-contempt-case-over-comments-against-judiciary-562412
-
-[Read on Telegram](https://t.me/livelawindia/126737)
+[Read on Telegram](https://t.me/livelawindia/126854)
 
 ---
-### 2026-12-14T05:49:36+00:00
-Trinamool MP Abhishek Banerjee Moves Supreme Court Seeking Security, "No Urgency To Hear Tomorrow," Says CJI
-https://www.livelaw.in/top-stories/trinamool-mp-abhishek-banerjee-moves-supreme-court-seeking-security-no-urgency-to-hear-tomorrow-says-cji-562413
+### 2026-12-15T08:02:58+00:00
+Unrecognised College No Ground To Deny Govt Job If Admission & Diploma Granted By State University: Rajasthan High Court
+https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-state-deny-appointment-institute-lack-of-noc-562605
 
-[Read on Telegram](https://t.me/livelawindia/126738)
-
----
-### 2026-12-14T05:53:06+00:00
-LiveLaw Gujarat High Court Weekly Round-Up: December 7 - December 13, 2026
-https://www.livelaw.in/high-court/gujarat-high-court/livelaw-gujarat-high-court-weekly-round-up-562406
-
-[Read on Telegram](https://t.me/livelawindia/126739)
+[Read on Telegram](https://t.me/livelawindia/126855)
 
 ---
-### 2026-12-14T05:58:26+00:00
-Supreme Court Rejects Anand Mohan's Plea To Extend Time To Surrender In IAS Officer's Murder Case
-https://www.livelaw.in/top-stories/supreme-court-rejects-anand-mohans-plea-to-extend-time-to-surrender-in-ias-officers-murder-case-562415
+### 2026-12-15T08:03:38+00:00
+'Will Deal With Iron Fist': Supreme Court Dissatisfied With Congress Kerala's Apology Over Post Against CJI Surya Kant
+https://www.livelaw.in/top-stories/will-deal-with-iron-fist-supreme-court-dissatisfied-with-congress-keralas-apology-over-post-against-cji-surya-kant-562616
 
-[Read on Telegram](https://t.me/livelawindia/126740)
-
----
-### 2026-12-14T06:02:46+00:00
-Bombay High Court Rejects Skoda Volkswagen's Challenge To $1.4 Billion Tax Demand
-https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-rejects-skoda-volkswagens-challenge-to-14-billion-tax-demand-562417
-
-[Read on Telegram](https://t.me/livelawindia/126741)
+[Read on Telegram](https://t.me/livelawindia/126856)
 
 ---
-### 2026-12-14T06:03:06+00:00
-Sticker Proves Nothing: Why Advocate Stickers Need To Be Verified
-https://www.livelaw.in/articles/sticker-proves-nothing-advocate-stickers-verified-562319
+### 2026-12-15T08:22:58+00:00
+State Can't Seek Delay Condonation Over Bureaucratic Lethargy: MP High Court Rejects Plea Against Acquittal In Graft Case
+https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-state-cannot-seek-117-days-of-condonation-over-bureaucratic-lethargy-562613
 
-[Read on Telegram](https://t.me/livelawindia/126742)
-
----
-### 2026-12-14T06:20:57+00:00
-Civil Judge Exam : Plea In Supreme Court To Clarify If Practice In SC & HCs Will Qualify For Practice Rule
-https://www.livelaw.in/top-stories/civil-judge-exam-plea-in-supreme-court-to-clarify-if-practice-in-sc-hcs-will-qualify-for-practice-rule-562419
-
-[Read on Telegram](https://t.me/livelawindia/126743)
+[Read on Telegram](https://t.me/livelawindia/126857)
 
 ---
-### 2026-12-14T06:37:37+00:00
-Tamil Nadu Govt Withdraws Plea In Supreme Court Challenging Madras HC Order To Remove Periyar Statue From Temple Land
-https://www.livelaw.in/top-stories/tamil-nadu-govt-withdraws-plea-in-supreme-court-challenging-madras-hc-order-to-remove-periyar-statue-from-temple-land-562422
+### 2026-12-15T08:27:58+00:00
+Madras High Court Grants Anticipatory Bail To DMK MLA GV Markandayan Booked For Making Comments Against MP Durai Vaiko
+https://www.livelaw.in/high-court/madras-high-court/madras-high-court-gv-markandayan-durai-vaiko-anticipatory-bail-granted-562619
 
-[Read on Telegram](https://t.me/livelawindia/126744)
-
----
-### 2026-12-14T06:45:17+00:00
-Supreme Court Issues Notice On Plea Challenging Anticipatory Bail To Kerala Judge In Minor Son's Benz Car Accident Case
-https://www.livelaw.in/top-stories/supreme-court-issues-notice-on-plea-challenging-anticipatory-bail-to-kerala-judge-in-minor-sons-benz-car-accident-case-562424
-
-[Read on Telegram](https://t.me/livelawindia/126745)
+[Read on Telegram](https://t.me/livelawindia/126858)
 
 ---
-### 2026-12-14T07:16:07+00:00
-Kerala High Court Allows SFI Leader To Use Central University Hostel For Now; Defers Decision On Library Ban
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-sfi-leader-evicted-central-university-hostel-562426
+### 2026-12-15T08:32:58+00:00
+S. 43(5) BNSS Restricting Women's Arrest At Night Is Directory; Its Violation Doesn't Automatically Entitle Accused To Bail: Telangana High Court
+https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-women-arrest-at-night-accused-bail-under-ndps-act-562618
 
-[Read on Telegram](https://t.me/livelawindia/126746)
+[Read on Telegram](https://t.me/livelawindia/126859)
 
 ---
-### 2026-12-14T07:22:47+00:00
-BBMP Elections | Supreme Court Reluctant To Extend Deadline Beyond Feb 15, Asks Karnataka SEC To Submit Poll Schedule By Dec 16
-https://www.livelaw.in/top-stories/bbmp-elections-supreme-court-reluctant-to-extend-deadline-beyond-feb-15-asks-karnataka-sec-to-submit-poll-schedule-by-dec-16-562427
+### 2026-12-15T08:49:28+00:00
+Air India Crash : Supreme Court Asks AAIB To Submit Report In Sealed Cover
+https://www.livelaw.in/top-stories/supreme-court-air-india-ahmedabad-plane-crash-aaib-report-to-be-filed-in-sealed-cover-sc-to-consider-public-disclosure-after-perusing-contents-562627
 
-[Read on Telegram](https://t.me/livelawindia/126747)
+[Read on Telegram](https://t.me/livelawindia/126860)
+
+---
+### 2026-12-15T08:50:48+00:00
+Supreme Court Grants 3 Day Custody Parole To Al-Falah University Chairman Jawad Siddiqui To Visit Ailing Wife
+https://www.livelaw.in/news-updates/supreme-court-grants-3-day-custody-parole-to-al-falah-university-chairman-jawad-siddiqui-to-visit-ailing-wife-562628
+
+[Read on Telegram](https://t.me/livelawindia/126861)
+
+---
+### 2026-12-15T08:52:48+00:00
+Land Allotted To Displaced Families Devolves By Survivorship, Not Inheritance: J&K&L High Court
+https://www.livelaw.in/high-court/jammu-kashmir/land-allotted-to-displaced-families-devolves-by-survivorship-not-inheritance-jkl-high-court-upholds-partition-of-evacuee-property-562631
+
+[Read on Telegram](https://t.me/livelawindia/126862)
+
+---
+### 2026-12-15T09:11:08+00:00
+'Betrayal Of Divine Trust': P&H High Court Refuses To Suspend Gurmeet Ram Rahim's 20-Year Sentence In Rape Cases
+https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-rejects-gurmeet-ram-rahims-plea-to-suspend-sentences-in-2-rape-cases-562636
+
+[Read on Telegram](https://t.me/livelawindia/126863)
+
+---
+### 2026-12-15T09:22:28+00:00
+Karnataka High Court Upholds Penalty On Cop Who Let Ambulance Pass During CM's Convoy Movement Without Alerting Control Room
+https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-escort-security-arrangements-provided-highest-dignitaries-minor-penalty-imposed-traffic-constable-562638
+
+[Read on Telegram](https://t.me/livelawindia/126864)
+
+---
+### 2026-12-15T09:25:28+00:00
+Supreme Court Relaxes Bail Condition Of Congress MLA Kawasi Lakhma In Chhattisgarh Liquor Scam Cases; Allows Visit To Constituency
+https://www.livelaw.in/top-stories/supreme-court-relaxes-bail-condition-of-congress-mla-kawasi-lakhma-in-chhattisgarh-liquor-scam-cases-allows-visit-to-constituency-562639
+
+[Read on Telegram](https://t.me/livelawindia/126865)
+
+---
+### 2026-12-15T09:33:18+00:00
+Telangana High Court Asks State To Consider Enhancing Advocates' Medical Insurance Cover To ₹5 Lakh; Cites Rising Healthcare Costs
+https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-directs-state-bar-council-decide-advocates-plea-issuing-health-cards-562642
+
+[Read on Telegram](https://t.me/livelawindia/126866)
+
+---
+### 2026-12-15T09:33:28+00:00
+Access To Justice Isn't Just Theory, I Had To Prove To My Own Self
+https://www.livelaw.in/lawschool/articles/access-justice-isnt-just-theory-562465
+
+[Read on Telegram](https://t.me/livelawindia/126867)
+
+---
+### 2026-12-15T09:39:18+00:00
+Calcutta High Court Seeks Report On Bangladeshi, Rohingya Prisoners Lodged In Bengal Jails Despite Completing Sentences
+https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-seeks-report-on-bangladeshi-rohingya-prisoners-lodged-in-west-bengal-jails-despite-completing-sentences-562645
+
+[Read on Telegram](https://t.me/livelawindia/126868)
+
+---
+### 2026-12-15T09:42:18+00:00
+CMRL-Exalogic Money Laundering Case: Kerala High Court Grants Three CMRL Officials Interim Protection From Arrest By ED
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-money-laundering-case-cmrl-exalogic-562644
+
+[Read on Telegram](https://t.me/livelawindia/126869)
 
 ---
