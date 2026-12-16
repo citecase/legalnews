@@ -1,6 +1,118 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-12-15T14:02:57+00:00*
+*Last Updated: 2026-12-16T08:42:32+00:00*
+
+---
+
+### 2026-12-16T08:42:32+00:00
+Written Request For Personal Hearing In Faceless Assessment Cannot Be Disregarded Merely Because "Seek Video Conferencing" Button Was Not Clicked: Supreme Court
+https://www.verdictum.in/supreme-court/nem-chand-ghiya-v-deputy-commissioner-of-income-tax-assistant-commissioner-of-income-tax-41-video-conferencing-technology-1627862
+
+[Source Link](https://t.me/verdictumlegalupdates/30836)
+
+---
+
+### 2026-12-16T08:12:51+00:00
+Delhi High Court Refuses Z  Security Cover To MP Pappu Yadav
+https://www.verdictum.in/delhi-high-court/delhi-high-court-refuses-z-security-cover-to-mp-pappu-yadav-1627860
+
+[Source Link](https://t.me/verdictumlegalupdates/30835)
+
+---
+
+### 2026-12-16T07:42:30+00:00
+Madras High Court Grants Conditional Bail To TVK MLA Arul Vignesh In Woman Officer’s Harassment Case
+https://www.verdictum.in/madras-high-court/madras-high-court-grants-conditional-bail-to-tvk-mla-arul-vignesh-in-woman-officers-harassment-case-1627865
+
+[Source Link](https://t.me/verdictumlegalupdates/30834)
+
+---
+
+### 2026-12-16T07:12:29+00:00
+Assessment Of Threat Perception Is Not Judicial Work: Supreme Court To Hear Abhishek Banerjee's Plea Against Security Downgrade Tomorrow
+https://www.verdictum.in/supreme-court/hear-abhishek-banerjee-plea-against-security-downgrade-tomorrow-1627867
+
+[Source Link](https://t.me/verdictumlegalupdates/30833)
+
+---
+
+### 2026-12-16T06:42:28+00:00
+No Urgency: Supreme Court Declines Urgent Listing Of Sukesh Chandrashekhar's Plea Against Netflix Documentary
+https://www.verdictum.in/supreme-court/urgent-listing-sukesh-chandrashekhar-against-netflix-documentary-1627863
+
+[Source Link](https://t.me/verdictumlegalupdates/30832)
+
+---
+
+### 2026-12-16T06:12:27+00:00
+Trial In Wrong District Not Vitiated Without Failure Of Justice: J&K & Ladakh High Court
+https://www.verdictum.in/jammu-ladakh-high-court/union-territory-v-abid-ahmad-ganie-462-crpc-trial-wrong-district-1627855
+
+[Source Link](https://t.me/verdictumlegalupdates/30831)
+
+---
+
+### 2026-12-16T05:33:07+00:00
+One-Year Bar On Divorce Petition U/S 14 HMA Does Not Apply To Nullity Plea U/S 11: Rajasthan High Court
+https://www.verdictum.in/rajasthan-high-court/ks-v-nks-2026rj-jd58794-db-section-11-section-14-hindu-marriage-act-1627852
+
+[Source Link](https://t.me/verdictumlegalupdates/30830)
+
+---
+
+### 2026-12-16T05:16:26+00:00
+Breaking| General TET Not Mandatory For Special Educators Over And Above RCI Qualification: Supreme Court
+https://www.verdictum.in/supreme-court/general-tet-not-mandatory-special-educators-over-rci-qualification-1627853
+
+[Source Link](https://t.me/verdictumlegalupdates/30829)
+
+---
+
+### 2026-12-16T05:02:45+00:00
+Allahabad High Court Seeks Information On Primary Schools’ Closure & Teachers Securing Appointment On Basis Of Forged Documents
+https://www.verdictum.in/allahabad-high-court/kusumlata-v-state-of-up-information-primary-school-closure-teacher-appointment-forged-documents-1627851
+
+[Source Link](https://t.me/verdictumlegalupdates/30828)
+
+---
+
+### 2026-12-16T04:32:34+00:00
+Siblings Not Entitled To Claim Loss Of Consortium In Motor Accident Cases Without Proof Of Full Dependency: Chhattisgarh High Court
+https://www.verdictum.in/chhattisgarh-high-court/smt-shesh-kumari-porte-and-others-v-krishna-kumar-dhruw-and-others-2026cghc50306-1627823
+
+[Source Link](https://t.me/verdictumlegalupdates/30827)
+
+---
+
+### 2026-12-15T16:03:10+00:00
+Assistant Manager (Legal) Vacancy At Andhra Pradesh Capital Region Development Authority
+https://www.verdictum.in/job-updates/andhra-pradesh-capital-region-development-authority-1627815
+
+[Source Link](https://t.me/verdictumlegalupdates/30826)
+
+---
+
+### 2026-12-15T15:33:09+00:00
+Public Prosecutor Must Independently Decide On Withdrawal Of Prosecution Even If Govt Instructs: Supreme Court Reiterates
+https://www.verdictum.in/supreme-court/premwati-v-the-state-of-uttar-pradesh-2026-insc-1354-public-prosecutor-decision-government-1627824
+
+[Source Link](https://t.me/verdictumlegalupdates/30825)
+
+---
+
+### 2026-12-15T15:02:48+00:00
+Ballot-Snatching By Advocates During Counting Is "Gross Misconduct": Allahabad High Court Annuls Prayagraj District Bar Association Election
+https://www.verdictum.in/allahabad-high-court/manoj-kumar-singh-lokesh-v-state-of-uttar-pradesh-and-others-connected-matters-1627816
+
+[Source Link](https://t.me/verdictumlegalupdates/30824)
+
+---
+
+### 2026-12-15T14:33:07+00:00
+Mere Delay In Finalising Provisional Customs Assessment Does Not Amount To Deemed Finalisation: Bombay High Court
+https://www.verdictum.in/bombay-high-court/skoda-auto-volkswagen-india-pvt-ltd-v-union-of-india-us-181d-begins-only-once-importer-furnishes-1627814
+
+[Source Link](https://t.me/verdictumlegalupdates/30823)
 
 ---
 
@@ -49,118 +161,6 @@ Supreme Court Initiates Contempt Action Against Noida Bar Association For Beatin
 https://www.verdictum.in/supreme-court/contempt-action-against-noida-bar-association-for-beating-litigants-at-lok-adalat-1627805
 
 [Source Link](https://t.me/verdictumlegalupdates/30817)
-
----
-
-### 2026-12-15T10:49:06+00:00
-Breaking| 'Passing The Buck Will Not Be Tolerated': Supreme Court Slams Madurai Collector, TN Officials In Thiruparankundram Deepam Case
-https://www.verdictum.in/supreme-court/slams-madurai-collector-tn-officials-thiruparankundram-deepam-contempt-case-1627806
-
-[Source Link](https://t.me/verdictumlegalupdates/30816)
-
----
-
-### 2026-12-15T10:32:25+00:00
-Prosecutrix's Story Inherently Improbable And Unbelievable: Supreme Court Upholds Quashing Of Rape Case Against Sri Ramachandrapura Math Seer
-https://www.verdictum.in/supreme-court/state-of-karnataka-v-mg-gopal-sri-ramachandrapura-math-seer-alleged-rape-case-1627802
-
-[Source Link](https://t.me/verdictumlegalupdates/30815)
-
----
-
-### 2026-12-15T10:03:04+00:00
-Supreme Court Allows Ex- Chhattisgarh Minister Out On Bail In Liquor Scam Cases To Visit His Constituency Five Days A Month
-https://www.verdictum.in/supreme-court/ex-chhattisgarh-minister-out-on-bail-liquor-scam-cases-visit-his-constituency-five-days-a-month-1627798
-
-[Source Link](https://t.me/verdictumlegalupdates/30814)
-
----
-
-### 2026-12-15T09:33:03+00:00
-Supreme Court Grants Al Falah University Chairman 3-Day Custody Parole To Care For Wife With Cancer
-https://www.verdictum.in/supreme-court/al-falah-university-chairman-granted-3-day-custody-parole-1627797
-
-[Source Link](https://t.me/verdictumlegalupdates/30813)
-
----
-
-### 2026-12-15T09:02:22+00:00
-Six-Month Suspension Of Wrestler Vinesh Phogat Is Stayed: Delhi High Court Clarifies
-https://www.verdictum.in/delhi-high-court/six-month-suspension-wrestler-vinesh-phogat-stayed-1627796
-
-[Source Link](https://t.me/verdictumlegalupdates/30812)
-
----
-
-### 2026-12-15T08:33:02+00:00
-Chargesheet Filed By CID, CCB Or SIT Not Non-Est Merely Because Not Forwarded By Police Station In-Charge: Supreme Court
-https://www.verdictum.in/supreme-court/state-of-karnataka-v-mg-gopal-cid-ccb-sit-chargesheet-1627787
-
-[Source Link](https://t.me/verdictumlegalupdates/30811)
-
----
-
-### 2026-12-15T07:58:01+00:00
-Breaking| Remorse Does Not Seem From Heart, Comes Only From The Pen: Supreme Court Finds KPCC Apology Affidavits Unconvincing Over Post Against CJI
-https://www.verdictum.in/supreme-court/finds-kpcc-apology-affidavits-unconvincing-over-post-against-cji-1627795
-
-[Source Link](https://t.me/verdictumlegalupdates/30810)
-
----
-
-### 2026-12-15T07:39:40+00:00
-Supreme Court Protects Doctors Providing Consensual Medical Services To Transgender Persons
-https://www.verdictum.in/supreme-court/protects-doctors-providing-consensual-medical-services-transgender-persons-1627791
-
-[Source Link](https://t.me/verdictumlegalupdates/30809)
-
----
-
-### 2026-12-15T07:02:29+00:00
-Mere Withdrawal From Religious Congregation Cannot Be Ground To Dismiss Approved Teacher Of Christian Minority School: Calcutta High Court
-https://www.verdictum.in/calcutta-high-court/pj-shaini-v-state-of-west-bengal-christian-minority-school-1627784
-
-[Source Link](https://t.me/verdictumlegalupdates/30808)
-
----
-
-### 2026-12-15T06:18:28+00:00
-Breaking| Not Comfortable With Observations: Supreme Court Proposes To Erase Madras HC's Remarks On Christianity
-https://www.verdictum.in/supreme-court/national-council-of-churches-remarks-expunge-madras-high-court-christianity-1627783
-
-[Source Link](https://t.me/verdictumlegalupdates/30807)
-
----
-
-### 2026-12-15T06:02:47+00:00
-Weekly Overview| Supreme Court Judgments: December 7 – December 11, 2026
-https://www.verdictum.in/weekly-summary/weekly-overview-supreme-court-judgments-december-7-december-11-2026-1627779
-
-[Source Link](https://t.me/verdictumlegalupdates/30806)
-
----
-
-### 2026-12-15T05:40:06+00:00
-Delhi High Court Directs Union Government To Constitute National Sports Tribunal Within Four Weeks
-https://www.verdictum.in/delhi-high-court/table-tennis-federation-of-india-v-union-of-india-and-another-2026dhc11175-1627772
-
-[Source Link](https://t.me/verdictumlegalupdates/30805)
-
----
-
-### 2026-12-15T05:02:45+00:00
-Adult Family Members Have No Indefeasible Right To Occupy Senior Citizens’ Home Citing "No Alternative Accomodation": Chhattisgarh High Court
-https://www.verdictum.in/chhattisgarh-high-court/santoshi-sharma-and-another-v-ajay-sharma-and-others-2026cghc49374-1627771
-
-[Source Link](https://t.me/verdictumlegalupdates/30804)
-
----
-
-### 2026-12-15T04:32:35+00:00
-Prosecution Sanction Can Only Be Reconsidered On Fresh Material: Bombay High Court Quashes Subsequent Sanction Against Revenue Officials
-https://www.verdictum.in/bombay-high-court/rajendra-piraji-bagde-v-state-of-maharashtra-and-connected-matter-2026bhc-aug58383-db-1627737
-
-[Source Link](https://t.me/verdictumlegalupdates/30803)
 
 ---
 
