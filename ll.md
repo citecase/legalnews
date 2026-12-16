@@ -1,146 +1,146 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-15T07:32:08+00:00*
+*Last Updated: 2026-12-16T03:42:39+00:00*
 
 ---
 
-### 2026-12-15T07:32:08+00:00
-Past Juvenile Record Cannot Be Relied Upon To Pass Prevention Detention Order Except In Special Circumstances: AP High Court
-https://www.livelaw.in/high-court/andhra-pradesh-high-court/andhra-pradesh-high-court-quashes-preventive-detention-order-juvenile-offence-562593
+### 2026-12-16T03:42:39+00:00
+UP Govt Moves Supreme Court Challenging High Court Judgment Quashing NSA Detention Of Journalist Satyam Verma
+https://www.livelaw.in/top-stories/up-govt-moves-supreme-court-challenging-high-court-judgment-quashing-nsa-detention-of-journalist-satyam-verma-562747
 
-[Read on Telegram](https://t.me/livelawindia/126850)
-
----
-### 2026-12-15T07:42:28+00:00
-Defendant's Temporary Absence From Locality Doesn't Invalidate Substituted Service Of Summons Through Newspaper Publication: Rajasthan High Court
-https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-claim-of-newspaper-wide-circulation-insufficient-set-aside-ex-parte-decree-562601
-
-[Read on Telegram](https://t.me/livelawindia/126851)
+[Read on Telegram](https://t.me/livelawindia/126928)
 
 ---
-### 2026-12-15T07:46:28+00:00
-Plea Challenging Delimitation Bills Withdrawn From Punjab & Haryana High Court
-https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-dismissed-as-withdrawn-plea-challenging-delimitation-bill-562609
+### 2026-12-16T03:53:02+00:00
+Unjust Enrichment | Claim For Refund Of Invalidly Levied Fee Must Be Tested On Preponderance Of Probabilities: Allahabad High Court
+https://www.livelaw.in/high-court/allahabad-high-court/non-passing-of-struck-down-levy-to-be-proved-on-preponderance-of-probabilities-not-conclusively-allahabad-high-court-562746
 
-[Read on Telegram](https://t.me/livelawindia/126852)
-
----
-### 2026-12-15T07:53:08+00:00
-Police Personnel Expected To Maintain Highest Standards Of Integrity: AP High Court Upholds Cop's Removal Over Illicit Relationship
-https://www.livelaw.in/high-court/andhra-pradesh-high-court/andhra-pradesh-high-court-upholds-removal-police-constable-illicit-relationship-married-woman-562602
-
-[Read on Telegram](https://t.me/livelawindia/126853)
+[Read on Telegram](https://t.me/livelawindia/126929)
 
 ---
-### 2026-12-15T07:57:28+00:00
-Kerala High Court Expresses Concern Over Security Arrangements At Guruvayur Temple, Orders Comprehensive Safety Audit
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-safety-at-guruvayoor-temple-comprehensive-safety-audit-562612
+### 2026-12-16T04:02:19+00:00
+'Vicarious Conviction Alien To Criminal Jurisprudence': Karnataka High Court Recalls Judgment Sentencing MD For Company's Cheque Bounce Offence
+https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-recalls-order-four-years-sentencing-accused-cheque-bounce-case-562740
 
-[Read on Telegram](https://t.me/livelawindia/126854)
-
----
-### 2026-12-15T08:02:58+00:00
-Unrecognised College No Ground To Deny Govt Job If Admission & Diploma Granted By State University: Rajasthan High Court
-https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-state-deny-appointment-institute-lack-of-noc-562605
-
-[Read on Telegram](https://t.me/livelawindia/126855)
+[Read on Telegram](https://t.me/livelawindia/126930)
 
 ---
-### 2026-12-15T08:03:38+00:00
-'Will Deal With Iron Fist': Supreme Court Dissatisfied With Congress Kerala's Apology Over Post Against CJI Surya Kant
-https://www.livelaw.in/top-stories/will-deal-with-iron-fist-supreme-court-dissatisfied-with-congress-keralas-apology-over-post-against-cji-surya-kant-562616
+### 2026-12-16T04:12:59+00:00
+Allahabad High Court Awards ₹1 Lakh Costs To Widow Whose Kisan Bima Claim Remained Unpaid For Over 8 Years
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-awards-costs-widow-kisan-bima-claim-went-unpaid-562749
 
-[Read on Telegram](https://t.me/livelawindia/126856)
-
----
-### 2026-12-15T08:22:58+00:00
-State Can't Seek Delay Condonation Over Bureaucratic Lethargy: MP High Court Rejects Plea Against Acquittal In Graft Case
-https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-state-cannot-seek-117-days-of-condonation-over-bureaucratic-lethargy-562613
-
-[Read on Telegram](https://t.me/livelawindia/126857)
+[Read on Telegram](https://t.me/livelawindia/126931)
 
 ---
-### 2026-12-15T08:27:58+00:00
-Madras High Court Grants Anticipatory Bail To DMK MLA GV Markandayan Booked For Making Comments Against MP Durai Vaiko
-https://www.livelaw.in/high-court/madras-high-court/madras-high-court-gv-markandayan-durai-vaiko-anticipatory-bail-granted-562619
+### 2026-12-16T04:22:49+00:00
+“Not Practical”: Madras High Court Dismisses Plea Asking ECI To Distribute Pamphlets On Candidates' Criminal Antecedents & Qualifications
+https://www.livelaw.in/high-court/madras-high-court/madras-high-court-eci-pamphlets-candidate-details-dismissed-562750
 
-[Read on Telegram](https://t.me/livelawindia/126858)
-
----
-### 2026-12-15T08:32:58+00:00
-S. 43(5) BNSS Restricting Women's Arrest At Night Is Directory; Its Violation Doesn't Automatically Entitle Accused To Bail: Telangana High Court
-https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-women-arrest-at-night-accused-bail-under-ndps-act-562618
-
-[Read on Telegram](https://t.me/livelawindia/126859)
+[Read on Telegram](https://t.me/livelawindia/126932)
 
 ---
-### 2026-12-15T08:49:28+00:00
-Air India Crash : Supreme Court Asks AAIB To Submit Report In Sealed Cover
-https://www.livelaw.in/top-stories/supreme-court-air-india-ahmedabad-plane-crash-aaib-report-to-be-filed-in-sealed-cover-sc-to-consider-public-disclosure-after-perusing-contents-562627
+### 2026-12-16T04:32:30+00:00
+Compassionate Appointment Can't Be Transferred Even If Beneficiary Is Unable To Join On Medical Grounds: Chhattisgarh High Court
+https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-compassionate-appointment-granted-one-dependent-family-member-cant-transferred-another-562743
 
-[Read on Telegram](https://t.me/livelawindia/126860)
-
----
-### 2026-12-15T08:50:48+00:00
-Supreme Court Grants 3 Day Custody Parole To Al-Falah University Chairman Jawad Siddiqui To Visit Ailing Wife
-https://www.livelaw.in/news-updates/supreme-court-grants-3-day-custody-parole-to-al-falah-university-chairman-jawad-siddiqui-to-visit-ailing-wife-562628
-
-[Read on Telegram](https://t.me/livelawindia/126861)
+[Read on Telegram](https://t.me/livelawindia/126933)
 
 ---
-### 2026-12-15T08:52:48+00:00
-Land Allotted To Displaced Families Devolves By Survivorship, Not Inheritance: J&K&L High Court
-https://www.livelaw.in/high-court/jammu-kashmir/land-allotted-to-displaced-families-devolves-by-survivorship-not-inheritance-jkl-high-court-upholds-partition-of-evacuee-property-562631
+### 2026-12-16T04:42:30+00:00
+Insurer Liable For Accident Occurring Before Issuance Of Policy If Risk Was Covered From Earlier Specified Time: Rajasthan High Court
+https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-insurer-deny-accident-claim-policy-generated-after-accident-562753
 
-[Read on Telegram](https://t.me/livelawindia/126862)
-
----
-### 2026-12-15T09:11:08+00:00
-'Betrayal Of Divine Trust': P&H High Court Refuses To Suspend Gurmeet Ram Rahim's 20-Year Sentence In Rape Cases
-https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-rejects-gurmeet-ram-rahims-plea-to-suspend-sentences-in-2-rape-cases-562636
-
-[Read on Telegram](https://t.me/livelawindia/126863)
+[Read on Telegram](https://t.me/livelawindia/126934)
 
 ---
-### 2026-12-15T09:22:28+00:00
-Karnataka High Court Upholds Penalty On Cop Who Let Ambulance Pass During CM's Convoy Movement Without Alerting Control Room
-https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-escort-security-arrangements-provided-highest-dignitaries-minor-penalty-imposed-traffic-constable-562638
+### 2026-12-16T04:52:30+00:00
+Pre-Litigation Conciliation Proceedings Before Lok Adalat Can't Be Transferred To Family Court: Allahabad High Court
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-prelitigation-conciliation-case-lok-adalat-transferred-family-court-562751
 
-[Read on Telegram](https://t.me/livelawindia/126864)
-
----
-### 2026-12-15T09:25:28+00:00
-Supreme Court Relaxes Bail Condition Of Congress MLA Kawasi Lakhma In Chhattisgarh Liquor Scam Cases; Allows Visit To Constituency
-https://www.livelaw.in/top-stories/supreme-court-relaxes-bail-condition-of-congress-mla-kawasi-lakhma-in-chhattisgarh-liquor-scam-cases-allows-visit-to-constituency-562639
-
-[Read on Telegram](https://t.me/livelawindia/126865)
+[Read on Telegram](https://t.me/livelawindia/126935)
 
 ---
-### 2026-12-15T09:33:18+00:00
-Telangana High Court Asks State To Consider Enhancing Advocates' Medical Insurance Cover To ₹5 Lakh; Cites Rising Healthcare Costs
-https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-directs-state-bar-council-decide-advocates-plea-issuing-health-cards-562642
+### 2026-12-16T05:00:18+00:00
+NUJS To Host 2nd National Trial And Advocacy Competition From January 22–24, 2027
+https://www.livelaw.in/lawschool/competitions/nujs-to-host-2nd-national-trial-and-advocacy-competition-from-january-2224-2027-562758
 
-[Read on Telegram](https://t.me/livelawindia/126866)
-
----
-### 2026-12-15T09:33:28+00:00
-Access To Justice Isn't Just Theory, I Had To Prove To My Own Self
-https://www.livelaw.in/lawschool/articles/access-justice-isnt-just-theory-562465
-
-[Read on Telegram](https://t.me/livelawindia/126867)
+[Read on Telegram](https://t.me/livelawindia/126936)
 
 ---
-### 2026-12-15T09:39:18+00:00
-Calcutta High Court Seeks Report On Bangladeshi, Rohingya Prisoners Lodged In Bengal Jails Despite Completing Sentences
-https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-seeks-report-on-bangladeshi-rohingya-prisoners-lodged-in-west-bengal-jails-despite-completing-sentences-562645
+### 2026-12-16T05:02:50+00:00
+Default Bail | Court Holidays Must Be Included In Computing Statutory Period For Filing Chargesheet: Chhattisgarh High Court
+https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-grants-default-bail-four-ndps-case-court-holidays-counted-computing-statutory-period-filing-chargesheet-562754
 
-[Read on Telegram](https://t.me/livelawindia/126868)
+[Read on Telegram](https://t.me/livelawindia/126937)
 
 ---
-### 2026-12-15T09:42:18+00:00
-CMRL-Exalogic Money Laundering Case: Kerala High Court Grants Three CMRL Officials Interim Protection From Arrest By ED
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-money-laundering-case-cmrl-exalogic-562644
+### 2026-12-16T05:05:10+00:00
+Bar On Bypassing Statutory Tribunal Transcends Mere Entertainability of Writ Petition, Borders On Maintainability – Calcutta High Court
+https://www.livelaw.in/law-firms/litigation/bar-on-bypassing-statutory-tribunal-transcends-mere-entertainability-of-writ-petition-borders-on-maintainability-calcutta-high-court-562761
 
-[Read on Telegram](https://t.me/livelawindia/126869)
+[Read on Telegram](https://t.me/livelawindia/126938)
+
+---
+### 2026-12-16T05:13:00+00:00
+Challenge To Disciplinary Inquiry Report Premature Until Disciplinary Authority Takes Final Decision: Rajasthan High Court
+https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-challenge-disciplinary-inquiry-report-premature-disciplinary-authority-562756
+
+[Read on Telegram](https://t.me/livelawindia/126939)
+
+---
+### 2026-12-16T05:17:40+00:00
+Plea In Supreme Court Seeks Verification Of 80 Lakh Suspected Duplicate Entries In Uttar Pradesh Draft Voter List
+https://www.livelaw.in/top-stories/plea-in-supreme-court-seeks-verification-of-80-lakh-suspected-duplicate-entries-in-uttar-pradesh-draft-voter-list-562763
+
+[Read on Telegram](https://t.me/livelawindia/126940)
+
+---
+### 2026-12-16T05:20:40+00:00
+Actual Sale Not Necessary To Establish Territorial Jurisdiction In Online Trademark Infringement Suits: Delhi High Court Full Bench
+https://www.livelaw.in/high-court/delhi-high-court/actual-sale-not-necessary-to-establish-territorial-jurisdiction-in-online-trademark-infringement-suits-delhi-high-court-full-bench-562764
+
+[Read on Telegram](https://t.me/livelawindia/126941)
+
+---
+### 2026-12-16T05:32:00+00:00
+Madras High Court Grants Bail To TVK MLA In Sexual Harassment Case, Asks Him To Stay Out Of Constituency For 8 Weeks
+https://www.livelaw.in/high-court/madras-high-court/madras-high-court-tvk-mla-sexual-harassment-case-bail-granted-562768
+
+[Read on Telegram](https://t.me/livelawindia/126942)
+
+---
+### 2026-12-16T05:33:00+00:00
+Case That India Forgot
+https://www.livelaw.in/articles/case-that-india-forgot-562468
+
+[Read on Telegram](https://t.me/livelawindia/126943)
+
+---
+### 2026-12-16T05:33:10+00:00
+Court Can't Decree A Suit As A Formality Solely Because Proceedings Are Ex Parte: Allahabad High Court
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-court-decree-suit-formality-merely-ex-parte-562757
+
+[Read on Telegram](https://t.me/livelawindia/126944)
+
+---
+### 2026-12-16T05:34:20+00:00
+Contractor Must Exhaust Pre-Arbitral Steps Before Seeking Arbitration: Delhi High Court
+https://www.livelaw.in/law-firms/litigation/contractor-must-exhaust-pre-arbitral-steps-before-seeking-arbitration-delhi-high-court-562769
+
+[Read on Telegram](https://t.me/livelawindia/126945)
+
+---
+### 2026-12-16T05:43:00+00:00
+TET Not Mandatory For Special Educators With RCI Qualifications : Supreme Court
+https://www.livelaw.in/top-stories/tet-not-mandatory-for-special-educators-with-rci-qualifications-supreme-court-562771
+
+[Read on Telegram](https://t.me/livelawindia/126946)
+
+---
+### 2026-12-16T05:43:11+00:00
+Gossip Silently Kills Reputation: Karnataka High Court Refuses To Stay Suspension Of Cops Accused Of Branding Senior Officer 'Corrupt'
+https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-refuses-stay-constables-suspension-gossiping-about-senior-562760
+
+[Read on Telegram](https://t.me/livelawindia/126947)
 
 ---
