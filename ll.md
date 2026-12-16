@@ -1,146 +1,146 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-16T03:42:39+00:00*
+*Last Updated: 2026-12-16T09:57:22+00:00*
 
 ---
 
-### 2026-12-16T03:42:39+00:00
-UP Govt Moves Supreme Court Challenging High Court Judgment Quashing NSA Detention Of Journalist Satyam Verma
-https://www.livelaw.in/top-stories/up-govt-moves-supreme-court-challenging-high-court-judgment-quashing-nsa-detention-of-journalist-satyam-verma-562747
+### 2026-12-16T09:57:22+00:00
+Stricter The Law, Stricter The Requirement To Adhere To Procedure : Supreme Court
+https://www.livelaw.in/top-stories/supreme-court-restores-acquittal-illicit-liquor-case-562844
 
-[Read on Telegram](https://t.me/livelawindia/126928)
-
----
-### 2026-12-16T03:53:02+00:00
-Unjust Enrichment | Claim For Refund Of Invalidly Levied Fee Must Be Tested On Preponderance Of Probabilities: Allahabad High Court
-https://www.livelaw.in/high-court/allahabad-high-court/non-passing-of-struck-down-levy-to-be-proved-on-preponderance-of-probabilities-not-conclusively-allahabad-high-court-562746
-
-[Read on Telegram](https://t.me/livelawindia/126929)
+[Read on Telegram](https://t.me/livelawindia/126995)
 
 ---
-### 2026-12-16T04:02:19+00:00
-'Vicarious Conviction Alien To Criminal Jurisprudence': Karnataka High Court Recalls Judgment Sentencing MD For Company's Cheque Bounce Offence
-https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-recalls-order-four-years-sentencing-accused-cheque-bounce-case-562740
+### 2026-12-16T09:58:02+00:00
+2026 LiveLaw (SC) 1303 | Totu v State of Himachal Pradesh
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1303-totu-v-state-of-himachal-pradesh-562845
 
-[Read on Telegram](https://t.me/livelawindia/126930)
-
----
-### 2026-12-16T04:12:59+00:00
-Allahabad High Court Awards ₹1 Lakh Costs To Widow Whose Kisan Bima Claim Remained Unpaid For Over 8 Years
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-awards-costs-widow-kisan-bima-claim-went-unpaid-562749
-
-[Read on Telegram](https://t.me/livelawindia/126931)
+[Read on Telegram](https://t.me/livelawindia/126996)
 
 ---
-### 2026-12-16T04:22:49+00:00
-“Not Practical”: Madras High Court Dismisses Plea Asking ECI To Distribute Pamphlets On Candidates' Criminal Antecedents & Qualifications
-https://www.livelaw.in/high-court/madras-high-court/madras-high-court-eci-pamphlets-candidate-details-dismissed-562750
+### 2026-12-16T10:25:52+00:00
+Maharashtra Local Body Elections | Supreme Court Extends Deadline Till April 30, 2027
+https://www.livelaw.in/top-stories/maharashtra-local-body-elections-supreme-court-extends-deadline-till-april-30-2027-562852
 
-[Read on Telegram](https://t.me/livelawindia/126932)
-
----
-### 2026-12-16T04:32:30+00:00
-Compassionate Appointment Can't Be Transferred Even If Beneficiary Is Unable To Join On Medical Grounds: Chhattisgarh High Court
-https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-compassionate-appointment-granted-one-dependent-family-member-cant-transferred-another-562743
-
-[Read on Telegram](https://t.me/livelawindia/126933)
+[Read on Telegram](https://t.me/livelawindia/126997)
 
 ---
-### 2026-12-16T04:42:30+00:00
-Insurer Liable For Accident Occurring Before Issuance Of Policy If Risk Was Covered From Earlier Specified Time: Rajasthan High Court
-https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-insurer-deny-accident-claim-policy-generated-after-accident-562753
+### 2026-12-16T10:40:32+00:00
+Section 195(1)(b)(ii) CrPC Doesn't Bar Section 340 Proceedings For Forgery Committed Before Production In Court: Supreme Court
+https://www.livelaw.in/top-stories/supreme-court-quashes-forgery-case-property-dispute-562854
 
-[Read on Telegram](https://t.me/livelawindia/126934)
-
----
-### 2026-12-16T04:52:30+00:00
-Pre-Litigation Conciliation Proceedings Before Lok Adalat Can't Be Transferred To Family Court: Allahabad High Court
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-prelitigation-conciliation-case-lok-adalat-transferred-family-court-562751
-
-[Read on Telegram](https://t.me/livelawindia/126935)
+[Read on Telegram](https://t.me/livelawindia/126998)
 
 ---
-### 2026-12-16T05:00:18+00:00
-NUJS To Host 2nd National Trial And Advocacy Competition From January 22–24, 2027
-https://www.livelaw.in/lawschool/competitions/nujs-to-host-2nd-national-trial-and-advocacy-competition-from-january-2224-2027-562758
+### 2026-12-16T10:41:32+00:00
+2026 LiveLaw (SC )1304 | Gurkirpal Singh Chawla (D) & Ors. v Deepa Duggal & Anr.
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1304-gurkirpal-singh-chawla-d-ors-v-deepa-duggal-anr-562855
 
-[Read on Telegram](https://t.me/livelawindia/126936)
-
----
-### 2026-12-16T05:02:50+00:00
-Default Bail | Court Holidays Must Be Included In Computing Statutory Period For Filing Chargesheet: Chhattisgarh High Court
-https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-grants-default-bail-four-ndps-case-court-holidays-counted-computing-statutory-period-filing-chargesheet-562754
-
-[Read on Telegram](https://t.me/livelawindia/126937)
+[Read on Telegram](https://t.me/livelawindia/126999)
 
 ---
-### 2026-12-16T05:05:10+00:00
-Bar On Bypassing Statutory Tribunal Transcends Mere Entertainability of Writ Petition, Borders On Maintainability – Calcutta High Court
-https://www.livelaw.in/law-firms/litigation/bar-on-bypassing-statutory-tribunal-transcends-mere-entertainability-of-writ-petition-borders-on-maintainability-calcutta-high-court-562761
+### 2026-12-16T10:54:22+00:00
+Karnataka High Court Seeks Details Of Measures Taken By Centre & State To Prevent Trains From Hitting Wild Animals In Forest Areas
+https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-directs-union-state-govt-steps-taken-prevent-animals-wildlife-being-overspeeding-trains-562857
 
-[Read on Telegram](https://t.me/livelawindia/126938)
-
----
-### 2026-12-16T05:13:00+00:00
-Challenge To Disciplinary Inquiry Report Premature Until Disciplinary Authority Takes Final Decision: Rajasthan High Court
-https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-challenge-disciplinary-inquiry-report-premature-disciplinary-authority-562756
-
-[Read on Telegram](https://t.me/livelawindia/126939)
+[Read on Telegram](https://t.me/livelawindia/127000)
 
 ---
-### 2026-12-16T05:17:40+00:00
-Plea In Supreme Court Seeks Verification Of 80 Lakh Suspected Duplicate Entries In Uttar Pradesh Draft Voter List
-https://www.livelaw.in/top-stories/plea-in-supreme-court-seeks-verification-of-80-lakh-suspected-duplicate-entries-in-uttar-pradesh-draft-voter-list-562763
+### 2026-12-16T11:01:03+00:00
+Plea In Supreme Court Challenges Constitution 107th Amendment, Delimitation Acts; Alleges Bills Passed Through 'Defections & Coercion'
+https://www.livelaw.in/top-stories/plea-in-supreme-court-challenges-constitution-107th-amendment-delimitation-acts-alleges-bills-passed-through-defections-coercion-562859
 
-[Read on Telegram](https://t.me/livelawindia/126940)
-
----
-### 2026-12-16T05:20:40+00:00
-Actual Sale Not Necessary To Establish Territorial Jurisdiction In Online Trademark Infringement Suits: Delhi High Court Full Bench
-https://www.livelaw.in/high-court/delhi-high-court/actual-sale-not-necessary-to-establish-territorial-jurisdiction-in-online-trademark-infringement-suits-delhi-high-court-full-bench-562764
-
-[Read on Telegram](https://t.me/livelawindia/126941)
+[Read on Telegram](https://t.me/livelawindia/127001)
 
 ---
-### 2026-12-16T05:32:00+00:00
-Madras High Court Grants Bail To TVK MLA In Sexual Harassment Case, Asks Him To Stay Out Of Constituency For 8 Weeks
-https://www.livelaw.in/high-court/madras-high-court/madras-high-court-tvk-mla-sexual-harassment-case-bail-granted-562768
+### 2026-12-16T11:03:13+00:00
+Telangana High Court Orders Release Of BRS Leader Booked Over Post Calling Armed Forces Demonstration At Global Event A 'Circus'
+https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-orders-interim-release-brs-activist-562858
 
-[Read on Telegram](https://t.me/livelawindia/126942)
-
----
-### 2026-12-16T05:33:00+00:00
-Case That India Forgot
-https://www.livelaw.in/articles/case-that-india-forgot-562468
-
-[Read on Telegram](https://t.me/livelawindia/126943)
+[Read on Telegram](https://t.me/livelawindia/127002)
 
 ---
-### 2026-12-16T05:33:10+00:00
-Court Can't Decree A Suit As A Formality Solely Because Proceedings Are Ex Parte: Allahabad High Court
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-court-decree-suit-formality-merely-ex-parte-562757
+### 2026-12-16T11:03:43+00:00
+Supreme Court Dismisses Ex-BJP MLA Yatnal's Plea To Quash Criminal Defamation Case Over 'Pakistan Agent' Remark On Congress MLA
+https://www.livelaw.in/top-stories/supreme-court-dismisses-ex-bjp-mla-yatnals-plea-to-quash-criminal-defamation-case-over-pakistan-agent-remark-on-congress-mla-562860
 
-[Read on Telegram](https://t.me/livelawindia/126944)
-
----
-### 2026-12-16T05:34:20+00:00
-Contractor Must Exhaust Pre-Arbitral Steps Before Seeking Arbitration: Delhi High Court
-https://www.livelaw.in/law-firms/litigation/contractor-must-exhaust-pre-arbitral-steps-before-seeking-arbitration-delhi-high-court-562769
-
-[Read on Telegram](https://t.me/livelawindia/126945)
+[Read on Telegram](https://t.me/livelawindia/127003)
 
 ---
-### 2026-12-16T05:43:00+00:00
-TET Not Mandatory For Special Educators With RCI Qualifications : Supreme Court
-https://www.livelaw.in/top-stories/tet-not-mandatory-for-special-educators-with-rci-qualifications-supreme-court-562771
+### 2026-12-16T11:20:03+00:00
+S.138 NI Act | Prosecution Of Premature Complaint Won't Save Limitation For Fresh Complaint : Supreme Court
+https://www.livelaw.in/top-stories/s138-ni-act-prosecution-of-premature-complaint-wont-save-limitation-for-fresh-complaint-supreme-court-562863
 
-[Read on Telegram](https://t.me/livelawindia/126946)
+[Read on Telegram](https://t.me/livelawindia/127004)
 
 ---
-### 2026-12-16T05:43:11+00:00
-Gossip Silently Kills Reputation: Karnataka High Court Refuses To Stay Suspension Of Cops Accused Of Branding Senior Officer 'Corrupt'
-https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-refuses-stay-constables-suspension-gossiping-about-senior-562760
+### 2026-12-16T11:21:03+00:00
+2026 LiveLaw (SC) 1305 | Ghulam Nabi Kaboo v Sheikh Abdul Rehman
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1305-ghulam-nabi-kaboo-v-sheikh-abdul-rehman-562864
 
-[Read on Telegram](https://t.me/livelawindia/126947)
+[Read on Telegram](https://t.me/livelawindia/127005)
+
+---
+### 2026-12-16T11:52:53+00:00
+Hotels Must Obtain Separate Copyright Licence To Play Music In Guest Rooms Through TVs : Supreme Court
+https://www.livelaw.in/top-stories/hotels-must-obtain-separate-copyright-licence-to-play-music-in-guest-rooms-through-tvs-supreme-court-562869
+
+[Read on Telegram](https://t.me/livelawindia/127006)
+
+---
+### 2026-12-16T11:53:53+00:00
+2026 LiveLaw (SC) 1306 | Hotel Appolo & Tours Private Limited v The Indian Performing Right Society Limited
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1306-hotel-appolo-tours-private-limited-v-the-indian-performing-right-society-limited-562870
+
+[Read on Telegram](https://t.me/livelawindia/127007)
+
+---
+### 2026-12-16T12:31:43+00:00
+UPPSC Quota Row | Migration At Prelims Stage 'Unworkable', Will Make Statutory Provisions 'Redundant': Commission Tells High Court
+https://www.livelaw.in/high-court/allahabad-high-court/uppsc-quota-row-migration-prelims-section-3-6-redundant-allahabad-hc-562876
+
+[Read on Telegram](https://t.me/livelawindia/127008)
+
+---
+### 2026-12-16T12:46:03+00:00
+Take Steps To Simplify eKYC Process For Visually Challenged Persons : Supreme Court Tells Centre
+https://www.livelaw.in/top-stories/take-steps-to-simplify-ekyc-process-for-visually-challenged-persons-supreme-court-tells-centre-562878
+
+[Read on Telegram](https://t.me/livelawindia/127009)
+
+---
+### 2026-12-16T12:54:43+00:00
+Supreme Court Stays Kerala HC Order Allowing Setting Up Of Kiosks At Kochi's Queen's Walkway
+https://www.livelaw.in/top-stories/supreme-court-stays-kerala-hc-order-allowing-setting-up-of-kiosks-at-kochis-queens-walkway-562880
+
+[Read on Telegram](https://t.me/livelawindia/127010)
+
+---
+### 2026-12-16T13:35:13+00:00
+Supreme Court Collegium Recommends P&H CJ Justice Ashwani Kumar Mishra As Judge Of Supreme Court
+https://www.livelaw.in/top-stories/supreme-court-collegium-recommends-ph-cj-justice-ashwani-kumar-mishra-as-judge-of-supreme-court-562885
+
+[Read on Telegram](https://t.me/livelawindia/127011)
+
+---
+### 2026-12-16T14:29:33+00:00
+'What Kind Of Police Is This?' Supreme Court Grills MP Cops Over Medical Records Mismatch In Murder Case
+https://www.livelaw.in/top-stories/what-kind-of-police-is-this-supreme-court-grills-mp-cops-over-medical-records-mismatch-in-murder-case-562892
+
+[Read on Telegram](https://t.me/livelawindia/127012)
+
+---
+### 2026-12-16T14:32:53+00:00
+Difference In Bharatiya Nyaya Sanhita's “Life Imprisonment” Punishment
+https://www.livelaw.in/lawschool/articles/difference-bharatiya-nyaya-sanhita-life-imprisonment-punishment-562660
+
+[Read on Telegram](https://t.me/livelawindia/127013)
+
+---
+### 2026-12-16T16:28:14+00:00
+The Kapila & Nirmal Hingorani Foundation Invites Applications For Pegasus Scholarship 2027; Last Date February 15
+https://www.livelaw.in/lawschool/scholarshipsfellowships/kapila-nirmal-hingorani-foundation-invites-applications-pegasus-scholarship-562899
+
+[Read on Telegram](https://t.me/livelawindia/127014)
 
 ---
