@@ -1,30 +1,9 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-16T09:57:22+00:00*
+*Last Updated: 2026-12-16T10:40:32+00:00*
 
 ---
 
-### 2026-12-16T09:57:22+00:00
-Stricter The Law, Stricter The Requirement To Adhere To Procedure : Supreme Court
-https://www.livelaw.in/top-stories/supreme-court-restores-acquittal-illicit-liquor-case-562844
-
-[Read on Telegram](https://t.me/livelawindia/126995)
-
----
-### 2026-12-16T09:58:02+00:00
-2026 LiveLaw (SC) 1303 | Totu v State of Himachal Pradesh
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1303-totu-v-state-of-himachal-pradesh-562845
-
-[Read on Telegram](https://t.me/livelawindia/126996)
-
----
-### 2026-12-16T10:25:52+00:00
-Maharashtra Local Body Elections | Supreme Court Extends Deadline Till April 30, 2027
-https://www.livelaw.in/top-stories/maharashtra-local-body-elections-supreme-court-extends-deadline-till-april-30-2027-562852
-
-[Read on Telegram](https://t.me/livelawindia/126997)
-
----
 ### 2026-12-16T10:40:32+00:00
 Section 195(1)(b)(ii) CrPC Doesn't Bar Section 340 Proceedings For Forgery Committed Before Production In Court: Supreme Court
 https://www.livelaw.in/top-stories/supreme-court-quashes-forgery-case-property-dispute-562854
@@ -142,5 +121,26 @@ The Kapila & Nirmal Hingorani Foundation Invites Applications For Pegasus Schola
 https://www.livelaw.in/lawschool/scholarshipsfellowships/kapila-nirmal-hingorani-foundation-invites-applications-pegasus-scholarship-562899
 
 [Read on Telegram](https://t.me/livelawindia/127014)
+
+---
+### 2026-12-16T18:18:04+00:00
+LiveLaw High Courts Daily Highlights: December 16, 2026
+https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-16-2026-562906
+
+[Read on Telegram](https://t.me/livelawindia/127015)
+
+---
+### 2026-12-16T18:22:04+00:00
+LiveLaw Daily | Umar Khalid | Abhishek Banerjee | Sukesh Chandrashekhar | Saurav Das & More
+https://www.livelaw.in/podcast/saurav-das-cockroach-janta-party-cjp-cm-vijay-news-cji-netflix-delhi-sir-umar-khalid-sharjeel-imam-india-upsc-judiciary-clat-562908
+
+[Read on Telegram](https://t.me/livelawindia/127016)
+
+---
+### 2026-12-16T18:27:44+00:00
+Supreme Court Daily Round-Up : December 16, 2026
+https://www.livelaw.in/top-stories/supreme-court-daily-round-up-december-16-2026-562893
+
+[Read on Telegram](https://t.me/livelawindia/127017)
 
 ---
