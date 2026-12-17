@@ -1,6 +1,38 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-12-16T16:02:44+00:00*
+*Last Updated: 2026-12-17T06:01:30+00:00*
+
+---
+
+### 2026-12-17T06:01:30+00:00
+Mere Filing Of Chargesheet No Ground To Claim Information When Trial Is Pending: Supreme Court Upholds Rejection Of RTI Application In INX Media Case
+https://www.verdictum.in/supreme-court/union-of-india-v-prabodh-saxena-2026-insc-1371chargesheet-rti-application-inx-media-1627928
+
+[Source Link](https://t.me/verdictumlegalupdates/30855)
+
+---
+
+### 2026-12-17T05:32:09+00:00
+General TET Not Mandatory For Appointment Of Special Educators Over Requisite RCI Qualification: Supreme Court
+https://www.verdictum.in/supreme-court/rajneesh-kumar-pandey-v-union-of-india-2026-insc-1369-general-tet-special-educators-1627925
+
+[Source Link](https://t.me/verdictumlegalupdates/30854)
+
+---
+
+### 2026-12-17T05:06:48+00:00
+Supreme Court Collegium Recommends Appointment Of 40 Advocates & Judicial Officers As Judges For Eight High Courts
+https://www.verdictum.in/supreme-court/appointment-of-40-advocates-judicial-officers-as-judges-for-eight-high-courts-1627924
+
+[Source Link](https://t.me/verdictumlegalupdates/30853)
+
+---
+
+### 2026-12-17T04:32:57+00:00
+Karnataka High Court Quashes Lok Adalat Compromise Decree After Same Advocate Represented Both Sides
+https://www.verdictum.in/karnataka-high-court/mallappa-so-amarappa-meti-v-smt-akhila-do-durgaprasad-and-another-2026khc-d19554-1627902
+
+[Source Link](https://t.me/verdictumlegalupdates/30852)
 
 ---
 
@@ -129,38 +161,6 @@ Written Request For Personal Hearing In Faceless Assessment Cannot Be Disregarde
 https://www.verdictum.in/supreme-court/nem-chand-ghiya-v-deputy-commissioner-of-income-tax-assistant-commissioner-of-income-tax-41-video-conferencing-technology-1627862
 
 [Source Link](https://t.me/verdictumlegalupdates/30836)
-
----
-
-### 2026-12-16T08:12:51+00:00
-Delhi High Court Refuses Z  Security Cover To MP Pappu Yadav
-https://www.verdictum.in/delhi-high-court/delhi-high-court-refuses-z-security-cover-to-mp-pappu-yadav-1627860
-
-[Source Link](https://t.me/verdictumlegalupdates/30835)
-
----
-
-### 2026-12-16T07:42:30+00:00
-Madras High Court Grants Conditional Bail To TVK MLA Arul Vignesh In Woman Officer’s Harassment Case
-https://www.verdictum.in/madras-high-court/madras-high-court-grants-conditional-bail-to-tvk-mla-arul-vignesh-in-woman-officers-harassment-case-1627865
-
-[Source Link](https://t.me/verdictumlegalupdates/30834)
-
----
-
-### 2026-12-16T07:12:29+00:00
-Assessment Of Threat Perception Is Not Judicial Work: Supreme Court To Hear Abhishek Banerjee's Plea Against Security Downgrade Tomorrow
-https://www.verdictum.in/supreme-court/hear-abhishek-banerjee-plea-against-security-downgrade-tomorrow-1627867
-
-[Source Link](https://t.me/verdictumlegalupdates/30833)
-
----
-
-### 2026-12-16T06:42:28+00:00
-No Urgency: Supreme Court Declines Urgent Listing Of Sukesh Chandrashekhar's Plea Against Netflix Documentary
-https://www.verdictum.in/supreme-court/urgent-listing-sukesh-chandrashekhar-against-netflix-documentary-1627863
-
-[Source Link](https://t.me/verdictumlegalupdates/30832)
 
 ---
 
