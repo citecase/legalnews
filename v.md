@@ -1,6 +1,46 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-12-17T13:32:25+00:00*
+*Last Updated: 2026-12-17T16:03:09+00:00*
+
+---
+
+### 2026-12-17T16:03:09+00:00
+Young Professional (Legal) Vacancy At Directorate General of Mines Safety
+https://www.verdictum.in/job-updates/directorate-general-of-mines-safety-1627887
+
+[Source Link](https://t.me/verdictumlegalupdates/30875)
+
+---
+
+### 2026-12-17T15:32:28+00:00
+Yamuna Active Flood Plain Is No Construction Zone: Delhi High Court Directs Action Against Encroachments & Structures
+https://www.verdictum.in/delhi-high-court/vijay-kumar-diwakar-v-south-delhi-municipal-corporation-yamuna-zone-encroachment-1627979
+
+[Source Link](https://t.me/verdictumlegalupdates/30874)
+
+---
+
+### 2026-12-17T15:03:07+00:00
+Restraint In Appreciating Evidence Can't Become Ground For Omission In Considering It: Supreme Court Cancels Bail Of ITBP Constable
+https://www.verdictum.in/supreme-court/restraint-appreciating-evidence-cant-become-ground-omission-considering-it-1627975
+
+[Source Link](https://t.me/verdictumlegalupdates/30873)
+
+---
+
+### 2026-12-17T14:32:46+00:00
+Court Exercising Contempt Jurisdiction Cannot Add To Terms Of A Judgment Or Enlarge Relief Granted Therein: Supreme Court
+https://www.verdictum.in/supreme-court/er-lalit-kumar-mengi-v-atal-dulloo-jk-chief-engineers-parity-with-superintending-engineers-1627971
+
+[Source Link](https://t.me/verdictumlegalupdates/30872)
+
+---
+
+### 2026-12-17T14:02:26+00:00
+Pork Consumption Defence Not Substantiated: Karnataka High Court Upholds 4 Year Dopping Ban Of Basketball Player
+https://www.verdictum.in/karnataka-high-court/national-anti-doping-agency-v-shashank-j-rai-doping-test-pork-meat-athlete-sportsperson-1627970
+
+[Source Link](https://t.me/verdictumlegalupdates/30871)
 
 ---
 
@@ -121,46 +161,6 @@ Supreme Court Declines Pre-Emptive Order Against Netflix Documentary On Sukesh C
 https://www.verdictum.in/supreme-court/declines-pre-emptive-order-netflix-documentary-sukesh-chandrashekhar-1627933
 
 [Source Link](https://t.me/verdictumlegalupdates/30856)
-
----
-
-### 2026-12-17T06:01:30+00:00
-Mere Filing Of Chargesheet No Ground To Claim Information When Trial Is Pending: Supreme Court Upholds Rejection Of RTI Application In INX Media Case
-https://www.verdictum.in/supreme-court/union-of-india-v-prabodh-saxena-2026-insc-1371chargesheet-rti-application-inx-media-1627928
-
-[Source Link](https://t.me/verdictumlegalupdates/30855)
-
----
-
-### 2026-12-17T05:32:09+00:00
-General TET Not Mandatory For Appointment Of Special Educators Over Requisite RCI Qualification: Supreme Court
-https://www.verdictum.in/supreme-court/rajneesh-kumar-pandey-v-union-of-india-2026-insc-1369-general-tet-special-educators-1627925
-
-[Source Link](https://t.me/verdictumlegalupdates/30854)
-
----
-
-### 2026-12-17T05:06:48+00:00
-Supreme Court Collegium Recommends Appointment Of 40 Advocates & Judicial Officers As Judges For Eight High Courts
-https://www.verdictum.in/supreme-court/appointment-of-40-advocates-judicial-officers-as-judges-for-eight-high-courts-1627924
-
-[Source Link](https://t.me/verdictumlegalupdates/30853)
-
----
-
-### 2026-12-17T04:32:57+00:00
-Karnataka High Court Quashes Lok Adalat Compromise Decree After Same Advocate Represented Both Sides
-https://www.verdictum.in/karnataka-high-court/mallappa-so-amarappa-meti-v-smt-akhila-do-durgaprasad-and-another-2026khc-d19554-1627902
-
-[Source Link](https://t.me/verdictumlegalupdates/30852)
-
----
-
-### 2026-12-16T16:02:44+00:00
-Bail To Accused In Anti-National Activities Calls For Utmost Care: Kerala High Court Denies Bail To PFI Members In Sreenivasan Murder Case
-https://www.verdictum.in/kerala-high-court/abdu-rahman-h-v-union-of-india-2026ker96223-sreenivasan-murder-rss-pfi-bail-1627899
-
-[Source Link](https://t.me/verdictumlegalupdates/30851)
 
 ---
 
