@@ -1,6 +1,126 @@
 # Verdictum Legal Updates
 
-*Last Updated: 2026-12-17T06:01:30+00:00*
+*Last Updated: 2026-12-17T13:32:25+00:00*
+
+---
+
+### 2026-12-17T13:32:25+00:00
+Section 105 CrPC Not Attracted To Procedural Notice Issued By Criminal Court Merely Because Addressee Resides Outside India: Supreme Court
+https://www.verdictum.in/supreme-court/ubs-switzerland-ag-formerly-credit-suisse-switzerland-limited-v-state-of-west-bengal-1627969
+
+[Source Link](https://t.me/verdictumlegalupdates/30870)
+
+---
+
+### 2026-12-17T13:02:44+00:00
+Detaining Authority Can’t Prescribe Detention Period Under PITNDPS Act; Only State Can: Madhya Pradesh High Court
+https://www.verdictum.in/madhya-pradesh-high-court/suresh-hakru-bhabor-through-neeru-bhabor-v-union-of-india-ministry-of-home-affairs-2026mphc-ind34549-1627967
+
+[Source Link](https://t.me/verdictumlegalupdates/30869)
+
+---
+
+### 2026-12-17T12:32:43+00:00
+Injunction Excluding Spouse From Matrimonial Home Can Be Granted Only In "Extreme Circumstances": Calcutta High Court
+https://www.verdictum.in/calcutta-high-court/sc-v-uk-hindu-marriage-right-to-residence-spouse-injunction-matrimonial-house-1627966
+
+[Source Link](https://t.me/verdictumlegalupdates/30868)
+
+---
+
+### 2026-12-17T12:02:22+00:00
+Supreme Court Reserves Order On Whether HC & SC Practice Counts Towards One-Year Eligibility For Civil Judge Exams
+https://www.verdictum.in/supreme-court/order-reserved-whether-hc-sc-practice-counts-towards-one-year-eligibility-civil-judge-exams-1627962
+
+[Source Link](https://t.me/verdictumlegalupdates/30867)
+
+---
+
+### 2026-12-17T11:32:21+00:00
+'Rs 370 Biryani' Remark: Supreme Court Transfers Maharashtra FIR Against Comedian Pranit More To Gurugram
+https://www.verdictum.in/supreme-court/transfers-maharashtra-fir-against-comedian-pranit-more-gurugram-370-biryani-remark-1627961
+
+[Source Link](https://t.me/verdictumlegalupdates/30866)
+
+---
+
+### 2026-12-17T11:03:00+00:00
+Want Of Sanctioned Posts Cannot Defeat Regularisation Of Long-Serving Employees Selected Through Process Mirroring Regular Recruitment: Delhi High Court
+https://www.verdictum.in/delhi-high-court/yogesh-kumar-v-vice-chancellor-university-of-delhi-regularisation-of-long-serving-employees-1627959
+
+[Source Link](https://t.me/verdictumlegalupdates/30865)
+
+---
+
+### 2026-12-17T10:33:08+00:00
+Stricter The Law, Stricter The Requirement For Adhering To Prosecutorial Procedure: Supreme Court Restores Acquittal In Illicit Liquor Case
+https://www.verdictum.in/supreme-court/totu-v-state-of-himachal-pradesh-2026-insc-1361-acquittal-illicit-liquor-sample-tamper-1627958
+
+[Source Link](https://t.me/verdictumlegalupdates/30864)
+
+---
+
+### 2026-12-17T10:02:18+00:00
+Policy Ignoring Higher Qualifications Of Backward Class Women In Compassionate Appointment Contrary To Constitutional Requirements: Bombay High Court
+https://www.verdictum.in/bombay-high-court/supriya-ashok-salve-v-the-commissioner-municipal-corporation-for-greater-mumbai-1627957
+
+[Source Link](https://t.me/verdictumlegalupdates/30863)
+
+---
+
+### 2026-12-17T09:33:57+00:00
+Supreme Court Refused To Entertain Akali Dal (Waris Punjab De)'s Plea Seeking Time-Bound Decision On Its Registration As Political Party
+https://www.verdictum.in/supreme-court/akali-dal-waris-punjab-des-plea-seeking-time-bound-decision-on-its-registration-as-political-party-1627956
+
+[Source Link](https://t.me/verdictumlegalupdates/30862)
+
+---
+
+### 2026-12-17T09:02:56+00:00
+Parole Plea On Medical Grounds And To Visit Temple With Wife Mutually Self-Destructive: Delhi High Court In Nitish Katara Murder Case
+https://www.verdictum.in/delhi-high-court/vikas-yadav-v-state-nct-of-delhi-nitish-katara-murder-case-1627951
+
+[Source Link](https://t.me/verdictumlegalupdates/30861)
+
+---
+
+### 2026-12-17T08:32:35+00:00
+HC Broadly Correct, But Better This Court Settles It: Supreme Court Issues Notice On AIADMK Plea Against Resignations Of MLAs Who Joined TVK
+https://www.verdictum.in/supreme-court/issues-notice-on-aiadmk-plea-against-resignations-of-mlas-who-joined-tvk-1627947
+
+[Source Link](https://t.me/verdictumlegalupdates/30860)
+
+---
+
+### 2026-12-17T08:02:14+00:00
+Supreme Court Revives Abhishek Banerjee's Plea Against Security Downgrade Before Calcutta HC After State Agreed To Fresh Threat Assessment
+https://www.verdictum.in/supreme-court/revived-abhishek-banerjee-security-downgrade-calcutta-hc-1627944
+
+[Source Link](https://t.me/verdictumlegalupdates/30859)
+
+---
+
+### 2026-12-17T07:34:53+00:00
+Non-Payment Of Full Sale Consideration Does Not Make Registered Sale Deed Void Where Execution Is Undisputed: Allahabad High Court
+https://www.verdictum.in/allahabad-high-court/veerpal-singh-v-dalveer-singh-suit-for-recovery-cancellation-of-deed-1627940
+
+[Source Link](https://t.me/verdictumlegalupdates/30858)
+
+---
+
+### 2026-12-17T07:02:33+00:00
+State Cannot Extract Work In Prime Years & Discard Individual Without A Safety Net Of Consequential Benefits: Supreme Court Issues Guidelines
+https://www.verdictum.in/supreme-court/ayodhya-sharan-sharma-v-municipal-corporation-gwalior-temporary-engagements-lifeguard-cum-instructor-1627929
+
+[Source Link](https://t.me/verdictumlegalupdates/30857)
+
+---
+
+### 2026-12-17T06:32:51+00:00
+Supreme Court Declines Pre-Emptive Order Against Netflix Documentary On Sukesh Chandrashekhar, Asks Him To Approach High Court Once Ministry Decides
+https://www.verdictum.in/supreme-court/declines-pre-emptive-order-netflix-documentary-sukesh-chandrashekhar-1627933
+
+[Source Link](https://t.me/verdictumlegalupdates/30856)
 
 ---
 
@@ -41,126 +161,6 @@ Bail To Accused In Anti-National Activities Calls For Utmost Care: Kerala High C
 https://www.verdictum.in/kerala-high-court/abdu-rahman-h-v-union-of-india-2026ker96223-sreenivasan-murder-rss-pfi-bail-1627899
 
 [Source Link](https://t.me/verdictumlegalupdates/30851)
-
----
-
-### 2026-12-16T15:33:03+00:00
-Final Report Not Filed For 16 Years: Madras High Court Quashes FIR For Offence U/s. 307 IPC
-https://www.verdictum.in/madras-high-court/thavamani-v-state-of-tamil-nadu-rep-by-inspector-of-police-complainant-injuries-final-report-fir-1627901
-
-[Source Link](https://t.me/verdictumlegalupdates/30850)
-
----
-
-### 2026-12-16T15:02:23+00:00
-Sec. 135 BNSS Inquiry Can’t Be Skipped Based On Unrecorded Admission: Calcutta High Court
-https://www.verdictum.in/calcutta-high-court/satya-ranjan-sil-sona-sil-v-the-state-of-west-bengal-requirement-inquiry-section-135-bnss-1627896
-
-[Source Link](https://t.me/verdictumlegalupdates/30849)
-
----
-
-### 2026-12-16T14:33:02+00:00
-Company Without Existing Industrial Undertaking Can’t Seek Relief U/S 22 SICA Merely Because BIFR Reference Was Registered: Supreme Court
-https://www.verdictum.in/supreme-court/ms-mekaster-telematics-ltd-v-md-pradeshiya-industrial-and-investment-corporation-of-up-2026-insc-1367-1627891
-
-[Source Link](https://t.me/verdictumlegalupdates/30848)
-
----
-
-### 2026-12-16T14:03:01+00:00
-Collegium Recommends Elevation Of Punjab & Haryana HC Chief Justice To Supreme Court
-https://www.verdictum.in/news/supreme-court-collegium-justice-ashwani-kumar-mishra-1627898
-
-[Source Link](https://t.me/verdictumlegalupdates/30847)
-
----
-
-### 2026-12-16T13:32:20+00:00
-Encroachment By Third Parties Can't Be Stopped Without It: Supreme Court Allows Fixing Of Boundaries On 286 Acres Of Land in Kukatpally Village
-https://www.verdictum.in/supreme-court/ms-bhagya-nagar-plot-owners-welfare-association-v-pilli-mallaiah-2026-insc-1357-encroachment-boundary-1627894
-
-[Source Link](https://t.me/verdictumlegalupdates/30846)
-
----
-
-### 2026-12-16T13:02:39+00:00
-Subsequent Events During Pendency Of Suit Cannot Be Considered In Application For Rejection Of Plaint: Supreme Court
-https://www.verdictum.in/supreme-court/pratap-singh-v-ramratan-2026-insc-1360-subsequent-events-pendency-suit-sec151-cpc-order-vii-rule-11-1627890
-
-[Source Link](https://t.me/verdictumlegalupdates/30845)
-
----
-
-### 2026-12-16T12:32:59+00:00
-Breach Of Safeguards I/S 43(5) BNSS For Woman’s Night Arrest Does Not By Itself Warrant Bail: Telangana High Court
-https://www.verdictum.in/telangana-high-court/surekha-ankush-rayndre-v-state-of-telangana-section-435-bnss-night-arrest-women-1627889
-
-[Source Link](https://t.me/verdictumlegalupdates/30844)
-
----
-
-### 2026-12-16T12:02:58+00:00
-Doubtful Presence & Shaky Testimony Of Related Witnesses Makes Them Interested Witnesses: Supreme Court Acquits Murder Accused
-https://www.verdictum.in/supreme-court/pramod-yadav-v-state-of-uttar-pradesh-connected-appeals-2026-insc-1356-1627883
-
-[Source Link](https://t.me/verdictumlegalupdates/30843)
-
----
-
-### 2026-12-16T11:32:17+00:00
-SC Should Not Be Taken So Lightly By Foreigners: Apex Court Slams Viktoriia Basu's Escape To Russia With Son
-https://www.verdictum.in/supreme-court/viktoriia-basus-slammed-escape-russia-with-son-1627882
-
-[Source Link](https://t.me/verdictumlegalupdates/30842)
-
----
-
-### 2026-12-16T11:02:36+00:00
-You Called An Indian A Pakistani, Go Face Trial: Apex Court Refuses To Quash Defamation Case Against BP Yatnal
-https://www.verdictum.in/supreme-court/quash-defamation-case-against-bp-yatnal-1627881
-
-[Source Link](https://t.me/verdictumlegalupdates/30841)
-
----
-
-### 2026-12-16T10:32:55+00:00
-Delhi SIR: Supreme Court Asks EC To Extend Delhi Voter Enumeration Deadline To Dec 31
-https://www.verdictum.in/supreme-court/ec-extend-delhi-voter-enumeration-deadline-dec-31-1627878
-
-[Source Link](https://t.me/verdictumlegalupdates/30840)
-
----
-
-### 2026-12-16T10:02:34+00:00
-"Her Claim Cannot Be Equated With That of Ordinary Stranger": Supreme Court Upholds Non-Party Widow's Right to Seek Recall Of Compromise Decree
-https://www.verdictum.in/supreme-court/sonia-v-gaytri-devi-2026-insc-1351-order-xxiii-rule-3-cpc-litigant-family-properties-compromise-1627877
-
-[Source Link](https://t.me/verdictumlegalupdates/30839)
-
----
-
-### 2026-12-16T09:32:33+00:00
-Assault Allegedly Intensified On Learning Deceased’s Caste: Supreme Court Sets Aside Bail Of Accused In Mob Lynching Case
-https://www.verdictum.in/supreme-court/gangadeen-v-vijay-kumar-maurya-2026-insc-1364-allegation-assault-bail-accused-scst-act-1627869
-
-[Source Link](https://t.me/verdictumlegalupdates/30838)
-
----
-
-### 2026-12-16T09:03:53+00:00
-Supreme Court To Hear Umar Khalid, Sharjeel Imam Bail Pleas On January 8; Says Larger Reference Can Be Decided Later
-https://www.verdictum.in/supreme-court/umar-khalid-sharjeel-imam-bail-plea-on-january-8-larger-reference-can-decided-later-1627875
-
-[Source Link](https://t.me/verdictumlegalupdates/30837)
-
----
-
-### 2026-12-16T08:42:32+00:00
-Written Request For Personal Hearing In Faceless Assessment Cannot Be Disregarded Merely Because "Seek Video Conferencing" Button Was Not Clicked: Supreme Court
-https://www.verdictum.in/supreme-court/nem-chand-ghiya-v-deputy-commissioner-of-income-tax-assistant-commissioner-of-income-tax-41-video-conferencing-technology-1627862
-
-[Source Link](https://t.me/verdictumlegalupdates/30836)
 
 ---
 
