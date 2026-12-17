@@ -1,146 +1,146 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-16T10:40:32+00:00*
+*Last Updated: 2026-12-17T04:34:46+00:00*
 
 ---
 
-### 2026-12-16T10:40:32+00:00
-Section 195(1)(b)(ii) CrPC Doesn't Bar Section 340 Proceedings For Forgery Committed Before Production In Court: Supreme Court
-https://www.livelaw.in/top-stories/supreme-court-quashes-forgery-case-property-dispute-562854
+### 2026-12-17T04:34:46+00:00
+2026 LiveLaw (SC) 1307 | RAJNEESH KUMAR PANDEY Vs UNION OF INDIA
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1307-rajneesh-kumar-pandey-vs-union-of-india-562917
 
-[Read on Telegram](https://t.me/livelawindia/126998)
-
----
-### 2026-12-16T10:41:32+00:00
-2026 LiveLaw (SC )1304 | Gurkirpal Singh Chawla (D) & Ors. v Deepa Duggal & Anr.
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1304-gurkirpal-singh-chawla-d-ors-v-deepa-duggal-anr-562855
-
-[Read on Telegram](https://t.me/livelawindia/126999)
+[Read on Telegram](https://t.me/livelawindia/127031)
 
 ---
-### 2026-12-16T10:54:22+00:00
-Karnataka High Court Seeks Details Of Measures Taken By Centre & State To Prevent Trains From Hitting Wild Animals In Forest Areas
-https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-directs-union-state-govt-steps-taken-prevent-animals-wildlife-being-overspeeding-trains-562857
+### 2026-12-17T04:35:26+00:00
+Supreme Court Collegium Approves Appointment Of Judicial Officer Mohinder Kumar Sharma As J&K&L High Court Judge
+https://www.livelaw.in/high-court/jammu-kashmir/supreme-court-collegium-approves-appointment-of-judicial-officer-mohinder-kumar-sharma-as-jk-and-ladakh-high-court-judge-562918
 
-[Read on Telegram](https://t.me/livelawindia/127000)
-
----
-### 2026-12-16T11:01:03+00:00
-Plea In Supreme Court Challenges Constitution 107th Amendment, Delimitation Acts; Alleges Bills Passed Through 'Defections & Coercion'
-https://www.livelaw.in/top-stories/plea-in-supreme-court-challenges-constitution-107th-amendment-delimitation-acts-alleges-bills-passed-through-defections-coercion-562859
-
-[Read on Telegram](https://t.me/livelawindia/127001)
+[Read on Telegram](https://t.me/livelawindia/127032)
 
 ---
-### 2026-12-16T11:03:13+00:00
-Telangana High Court Orders Release Of BRS Leader Booked Over Post Calling Armed Forces Demonstration At Global Event A 'Circus'
-https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-orders-interim-release-brs-activist-562858
+### 2026-12-17T04:39:26+00:00
+Posts Against Indian Express Are Fair Comment, Not Personal Attack: Mahesh Jethmalani Tells Bombay High Court
+https://www.livelaw.in/high-court/bombay-high-court/posts-against-indian-express-are-fair-comment-not-personal-attack-mahesh-jethmalani-tells-bombay-high-court-562919
 
-[Read on Telegram](https://t.me/livelawindia/127002)
-
----
-### 2026-12-16T11:03:43+00:00
-Supreme Court Dismisses Ex-BJP MLA Yatnal's Plea To Quash Criminal Defamation Case Over 'Pakistan Agent' Remark On Congress MLA
-https://www.livelaw.in/top-stories/supreme-court-dismisses-ex-bjp-mla-yatnals-plea-to-quash-criminal-defamation-case-over-pakistan-agent-remark-on-congress-mla-562860
-
-[Read on Telegram](https://t.me/livelawindia/127003)
+[Read on Telegram](https://t.me/livelawindia/127033)
 
 ---
-### 2026-12-16T11:20:03+00:00
-S.138 NI Act | Prosecution Of Premature Complaint Won't Save Limitation For Fresh Complaint : Supreme Court
-https://www.livelaw.in/top-stories/s138-ni-act-prosecution-of-premature-complaint-wont-save-limitation-for-fresh-complaint-supreme-court-562863
+### 2026-12-17T04:45:26+00:00
+Disputes Over Departmental Promotion Exams Are 'Service Matters'; Civil Services Appellate Tribunal Has Jurisdiction: Rajasthan High Court
+https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-grievances-relating-departmental-exam-conducted-promotion-service-matters-562920
 
-[Read on Telegram](https://t.me/livelawindia/127004)
-
----
-### 2026-12-16T11:21:03+00:00
-2026 LiveLaw (SC) 1305 | Ghulam Nabi Kaboo v Sheikh Abdul Rehman
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1305-ghulam-nabi-kaboo-v-sheikh-abdul-rehman-562864
-
-[Read on Telegram](https://t.me/livelawindia/127005)
+[Read on Telegram](https://t.me/livelawindia/127034)
 
 ---
-### 2026-12-16T11:52:53+00:00
-Hotels Must Obtain Separate Copyright Licence To Play Music In Guest Rooms Through TVs : Supreme Court
-https://www.livelaw.in/top-stories/hotels-must-obtain-separate-copyright-licence-to-play-music-in-guest-rooms-through-tvs-supreme-court-562869
+### 2026-12-17T04:51:06+00:00
+RTI Information Related To Investigation Can Be Denied Even After Chargesheet Is Filed : Supreme Court
+https://www.livelaw.in/top-stories/rti-information-related-to-investigation-can-be-denied-even-after-chargesheet-is-filed-supreme-court-562921
 
-[Read on Telegram](https://t.me/livelawindia/127006)
-
----
-### 2026-12-16T11:53:53+00:00
-2026 LiveLaw (SC) 1306 | Hotel Appolo & Tours Private Limited v The Indian Performing Right Society Limited
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1306-hotel-appolo-tours-private-limited-v-the-indian-performing-right-society-limited-562870
-
-[Read on Telegram](https://t.me/livelawindia/127007)
+[Read on Telegram](https://t.me/livelawindia/127035)
 
 ---
-### 2026-12-16T12:31:43+00:00
-UPPSC Quota Row | Migration At Prelims Stage 'Unworkable', Will Make Statutory Provisions 'Redundant': Commission Tells High Court
-https://www.livelaw.in/high-court/allahabad-high-court/uppsc-quota-row-migration-prelims-section-3-6-redundant-allahabad-hc-562876
+### 2026-12-17T04:51:56+00:00
+Legal Cum Probation Officer Vacancy At District Child Protection Unit, Sakti, Chhattisgarh
+https://www.livelaw.in/job-updates/legal-cum-probation-officer-vacancy-at-district-child-protection-unit-sakti-chhattisgarh-562923
 
-[Read on Telegram](https://t.me/livelawindia/127008)
-
----
-### 2026-12-16T12:46:03+00:00
-Take Steps To Simplify eKYC Process For Visually Challenged Persons : Supreme Court Tells Centre
-https://www.livelaw.in/top-stories/take-steps-to-simplify-ekyc-process-for-visually-challenged-persons-supreme-court-tells-centre-562878
-
-[Read on Telegram](https://t.me/livelawindia/127009)
+[Read on Telegram](https://t.me/livelawindia/127036)
 
 ---
-### 2026-12-16T12:54:43+00:00
-Supreme Court Stays Kerala HC Order Allowing Setting Up Of Kiosks At Kochi's Queen's Walkway
-https://www.livelaw.in/top-stories/supreme-court-stays-kerala-hc-order-allowing-setting-up-of-kiosks-at-kochis-queens-walkway-562880
+### 2026-12-17T04:52:06+00:00
+2026 LiveLaw (SC) 1308 | Union of India v Prabodh Saxena
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1308-union-of-india-v-prabodh-saxena-562924
 
-[Read on Telegram](https://t.me/livelawindia/127010)
-
----
-### 2026-12-16T13:35:13+00:00
-Supreme Court Collegium Recommends P&H CJ Justice Ashwani Kumar Mishra As Judge Of Supreme Court
-https://www.livelaw.in/top-stories/supreme-court-collegium-recommends-ph-cj-justice-ashwani-kumar-mishra-as-judge-of-supreme-court-562885
-
-[Read on Telegram](https://t.me/livelawindia/127011)
+[Read on Telegram](https://t.me/livelawindia/127037)
 
 ---
-### 2026-12-16T14:29:33+00:00
-'What Kind Of Police Is This?' Supreme Court Grills MP Cops Over Medical Records Mismatch In Murder Case
-https://www.livelaw.in/top-stories/what-kind-of-police-is-this-supreme-court-grills-mp-cops-over-medical-records-mismatch-in-murder-case-562892
+### 2026-12-17T04:52:36+00:00
+Additional Director General, Joint Director General, And Deputy Director General Vacancy At Competition Commission Of India
+https://www.livelaw.in/job-updates/additional-director-general-joint-director-general-and-deputy-director-general-vacancy-at-competition-commission-of-india-562925
 
-[Read on Telegram](https://t.me/livelawindia/127012)
-
----
-### 2026-12-16T14:32:53+00:00
-Difference In Bharatiya Nyaya Sanhita's “Life Imprisonment” Punishment
-https://www.livelaw.in/lawschool/articles/difference-bharatiya-nyaya-sanhita-life-imprisonment-punishment-562660
-
-[Read on Telegram](https://t.me/livelawindia/127013)
+[Read on Telegram](https://t.me/livelawindia/127038)
 
 ---
-### 2026-12-16T16:28:14+00:00
-The Kapila & Nirmal Hingorani Foundation Invites Applications For Pegasus Scholarship 2027; Last Date February 15
-https://www.livelaw.in/lawschool/scholarshipsfellowships/kapila-nirmal-hingorani-foundation-invites-applications-pegasus-scholarship-562899
+### 2026-12-17T04:52:46+00:00
+Delhi High Court Issues Notice On PIL Over Shortage Of Prison Welfare Officers In Delhi Prisons
+https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-issues-notice-pil-shortage-prison-welfare-officers-delhi-prisons-562926
 
-[Read on Telegram](https://t.me/livelawindia/127014)
-
----
-### 2026-12-16T18:18:04+00:00
-LiveLaw High Courts Daily Highlights: December 16, 2026
-https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-16-2026-562906
-
-[Read on Telegram](https://t.me/livelawindia/127015)
+[Read on Telegram](https://t.me/livelawindia/127039)
 
 ---
-### 2026-12-16T18:22:04+00:00
-LiveLaw Daily | Umar Khalid | Abhishek Banerjee | Sukesh Chandrashekhar | Saurav Das & More
-https://www.livelaw.in/podcast/saurav-das-cockroach-janta-party-cjp-cm-vijay-news-cji-netflix-delhi-sir-umar-khalid-sharjeel-imam-india-upsc-judiciary-clat-562908
+### 2026-12-17T04:53:16+00:00
+Project Assistant Vacancy At Indian Institute Of Technology, Kanpur
+https://www.livelaw.in/job-updates/project-assistant-vacancy-at-indian-institute-of-technology-kanpur-562927
 
-[Read on Telegram](https://t.me/livelawindia/127016)
+[Read on Telegram](https://t.me/livelawindia/127040)
 
 ---
-### 2026-12-16T18:27:44+00:00
-Supreme Court Daily Round-Up : December 16, 2026
-https://www.livelaw.in/top-stories/supreme-court-daily-round-up-december-16-2026-562893
+### 2026-12-17T04:54:16+00:00
+Social Welfare Member Vacancy At Juvenile Justice Board, Kallakurichi District
+https://www.livelaw.in/job-updates/social-welfare-member-vacancy-at-juvenile-justice-board-kallakurichi-district-562928
 
-[Read on Telegram](https://t.me/livelawindia/127017)
+[Read on Telegram](https://t.me/livelawindia/127041)
+
+---
+### 2026-12-17T04:56:56+00:00
+Smell Of Alcohol Alone Can't Establish Contributory Negligence Of Accident Victim: P&H High Court
+https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-mell-of-alcohol-alone-doesnt-prove-contributory-negligence-without-a-causal-link-to-the-accident-562929
+
+[Read on Telegram](https://t.me/livelawindia/127042)
+
+---
+### 2026-12-17T04:58:36+00:00
+Supreme Court Collegium Recommends Appointment Of Two Judicial Officers As Judges Of Uttarakhand High Court
+https://www.livelaw.in/top-stories/supreme-court-collegium-recommends-appointment-of-two-judicial-officers-as-judges-of-uttarakhand-high-court-562930
+
+[Read on Telegram](https://t.me/livelawindia/127043)
+
+---
+### 2026-12-17T05:00:56+00:00
+Special CBI Court Can Direct Accused To Furnish Voice Samples Under Section 349 BNSS: Rajasthan High Court
+https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-special-judges-cbi-cases-direct-accused-provide-voice-samples-section349-bnss-562931
+
+[Read on Telegram](https://t.me/livelawindia/127044)
+
+---
+### 2026-12-17T05:03:56+00:00
+Order VII Rule 11 CPC | Defence Materials Can't Be Considered While Deciding Plaint Rejection Application: Supreme Court
+https://www.livelaw.in/supreme-court/order-vii-rule-11-cpc-defence-materials-cant-be-considered-while-deciding-plaint-rejection-application-supreme-court-562932
+
+[Read on Telegram](https://t.me/livelawindia/127045)
+
+---
+### 2026-12-17T05:04:56+00:00
+2026 LiveLaw (SC) 1309 |  DELHI INTERNATIONAL AIRPORT LIMITED & ORS. VERSUS ONKAR INFOTECH PRIVATE LIMITED & ANR.
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1309-delhi-international-airport-limited-ors-versus-onkar-infotech-private-limited-anr-562933
+
+[Read on Telegram](https://t.me/livelawindia/127046)
+
+---
+### 2026-12-17T05:05:36+00:00
+Supreme Court Collegium Recommends Appointment Of Two Judicial Officers As Judges Of Gauhati High Court
+https://www.livelaw.in/top-stories/supreme-court-collegium-recommends-appointment-of-two-judicial-officers-as-judges-of-gauhati-high-court-562934
+
+[Read on Telegram](https://t.me/livelawindia/127047)
+
+---
+### 2026-12-17T05:09:16+00:00
+Courts Get Blamed When Shoddy Police Probe Results In Acquittal Of Accused: Supreme Court
+https://www.livelaw.in/top-stories/courts-get-blamed-when-shoddy-police-probe-results-in-acquittal-of-accused-supreme-court-562935
+
+[Read on Telegram](https://t.me/livelawindia/127048)
+
+---
+### 2026-12-17T05:12:56+00:00
+Supreme Court Collegium Recommends Appointment Of Two Women Advocates As Judges Of Patna High Court
+https://www.livelaw.in/top-stories/supreme-court-collegium-recommends-appointment-of-two-women-advocates-as-judges-of-patna-high-court-562936
+
+[Read on Telegram](https://t.me/livelawindia/127049)
+
+---
+### 2026-12-17T05:16:56+00:00
+Supreme Court Collegium Recommends Appointment Of Judicial Officer As Judge Of Jharkhand High Court
+https://www.livelaw.in/top-stories/supreme-court-collegium-recommends-appointment-of-judicial-officer-as-judge-of-jharkhand-high-court-562937
+
+[Read on Telegram](https://t.me/livelawindia/127050)
 
 ---
