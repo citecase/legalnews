@@ -1,146 +1,146 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-17T09:32:18+00:00*
+*Last Updated: 2026-12-17T14:21:00+00:00*
 
 ---
 
-### 2026-12-17T09:32:18+00:00
-Section 9-D Of MMDR Act 1959 - Unconstitutional?
-https://www.livelaw.in/articles/section9d-mmdr-act1959-unconstitutional-562883
+### 2026-12-17T14:21:00+00:00
+'No Work By Bar' Not Sufficient Cause For Failure To File Written Statement; Defendant Could Have Appeared In Person: P&H High Court
+https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-no-work-by-bar-not-sufficient-cause-for-failing-to-file-written-statement-563079
 
-[Read on Telegram](https://t.me/livelawindia/127099)
-
----
-### 2026-12-17T10:05:38+00:00
-Cheque Bounce | Want Of Greater Diligence Alone No Ground To Reject Delayed Plea At Threshold: Gujarat High Court
-https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-condones-delay-in-challenging-acquittal-in-cheque-bounce-cases-563023
-
-[Read on Telegram](https://t.me/livelawindia/127100)
+[Read on Telegram](https://t.me/livelawindia/127130)
 
 ---
-### 2026-12-17T10:17:28+00:00
-Kerala High Court Directs CS Exam Authorities To Allow Visually Impaired Law Student To Use Computer, Screen Reader
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-scribe-computer-visually-impaired-icsi-563024
+### 2026-12-17T14:32:40+00:00
+Karnataka High Court Asks Centre, State To Provide Basic Facilities To Animals Housed Inside Pilikula Biological Park
+https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-state-government-provide-basic-facilities-animals-housed-inside-pilikula-biological-park-563081
 
-[Read on Telegram](https://t.me/livelawindia/127101)
-
----
-### 2026-12-17T10:23:48+00:00
-Maharashtra SIR Deadlines Extended,  ECI Tells Supreme Court
-https://www.livelaw.in/top-stories/supreme-court-maharashtra-sir-time-to-file-enumeration-forms-extended-logical-discrepancy-asdd-voters-further-extension-sought-563028
-
-[Read on Telegram](https://t.me/livelawindia/127102)
+[Read on Telegram](https://t.me/livelawindia/127131)
 
 ---
-### 2026-12-17T10:38:08+00:00
-Kerala High Court Admits Plea By Judges' Chauffeurs Alleging Excessive Working Hours, Denial Of Weekly Offs
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-plea-chauffeurs-high-court-regulated-duty-hours-563033
+### 2026-12-17T14:32:50+00:00
+Second-Order Gerrymandering And Judicial Review: Reevaluating Article 329(a) After Rucho And Kishorchandra
+https://www.livelaw.in/lawschool/articles/second-order-gerrymandering-judicial-review-reevaluating-article329-rucho-dhlkishorchandr9-562898
 
-[Read on Telegram](https://t.me/livelawindia/127103)
-
----
-### 2026-12-17T10:45:08+00:00
-Gauri Lankesh Murder Case : Court Permits 11 Accused To Stay At Home
-https://www.livelaw.in/news-updates/accused-gauri-lankesh-murder-permitted-stay-with-family-members-563034
-
-[Read on Telegram](https://t.me/livelawindia/127104)
+[Read on Telegram](https://t.me/livelawindia/127132)
 
 ---
-### 2026-12-17T10:56:58+00:00
-Retired Employee Can Claim Interest On Delayed Pensionary Benefits Under Constitution If Statutory Rules Absent: Supreme Court
-https://www.livelaw.in/supreme-court/retired-employee-can-claim-interest-on-delayed-pensionary-benefits-under-constitution-if-statutory-rules-absent-supreme-court-563036
+### 2026-12-17T14:43:10+00:00
+'Violates Fundamental Right To Reproduction': MP High Court Permits Couple To Opt For Surrogacy, Cites Daughter's Serious Illness
+https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-allows-surrogacy-despite-bar-on-couples-with-surviving-child-563082
 
-[Read on Telegram](https://t.me/livelawindia/127105)
-
----
-### 2026-12-17T10:58:18+00:00
-2026 LiveLaw (SC) 1311 | SHYAM LAL COLLEGE (M) VERSUS AMAR NATH GUPTA AND OTHERS
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1311-shyam-lal-college-m-versus-amar-nath-gupta-and-others-563039
-
-[Read on Telegram](https://t.me/livelawindia/127106)
+[Read on Telegram](https://t.me/livelawindia/127133)
 
 ---
-### 2026-12-17T10:59:58+00:00
-Order II Rule 2 CPC | Burden To Prove Maintainability Of Second Suit Lies On Plaintiff Who Admits Filing Earlier Suit: Supreme Court
-https://www.livelaw.in/supreme-court/order-ii-rule-2-cpc-burden-to-prove-maintainability-of-second-suit-lies-on-plaintiff-who-admits-filing-earlier-suit-supreme-court-563040
+### 2026-12-17T14:52:30+00:00
+Grazing Land Is Community Resource Not 'Private Bounty' Of State Govt, Can't Be Leased To Charity Institution At Will: Karnataka High Court
+https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-gomal-land-private-bounty-government-distributed-will-563083
 
-[Read on Telegram](https://t.me/livelawindia/127107)
-
----
-### 2026-12-17T11:01:19+00:00
-2026 LiveLaw (SC) 1312 | NISHANT GUPTA & ANR. VERSUS DHANPAT RAI GUPTA & ORS.
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1312-nishant-gupta-anr-versus-dhanpat-rai-gupta-ors-563041
-
-[Read on Telegram](https://t.me/livelawindia/127108)
+[Read on Telegram](https://t.me/livelawindia/127134)
 
 ---
-### 2026-12-17T11:02:19+00:00
-Litigant Who Accepts Costs Under Conditional Court Order Cannot Subsequently Challenge Its Legality: J&K&L High Court
-https://www.livelaw.in/high-court/jammu-kashmir/litigant-who-accepts-costs-through-counsel-cannot-subsequently-challenge-order-conditionally-condoning-written-statement-delay-jkl-high-court-562947
+### 2026-12-17T15:07:30+00:00
+Husband's Withdrawal Of Divorce Plea Doesn't Erase Mental Cruelty Caused To Wife By False Adultery Allegations: Rajasthan High Court
+https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-husband-deserted-wife-live-another-woman-seek-restitution-of-conjugal-rights-563084
 
-[Read on Telegram](https://t.me/livelawindia/127109)
-
----
-### 2026-12-17T11:02:39+00:00
-Article 22(2) & BNSS: Bombay High Court Refers Conflict On Production Before 'Nearest Magistrate' Vs 'Jurisdictional Magistrate' To Larger Bench
-https://www.livelaw.in/high-court/bombay-high-court/bombay-hc-refers-conflict-producing-accused-before-nearest-magistrate-vs-jurisdictional-magistrate-larger-bench-562946
-
-[Read on Telegram](https://t.me/livelawindia/127110)
+[Read on Telegram](https://t.me/livelawindia/127135)
 
 ---
-### 2026-12-17T11:27:59+00:00
-Allegations Of Assault And Molestation By Police Do Not Require Prior Sanction U/S 197 CrPC: Calcutta High Court
-https://www.livelaw.in/high-court/calcutta-high-court/allegations-of-assault-and-molestation-by-police-do-not-require-prior-sanction-us-197-crpc-calcutta-high-court-562958
+### 2026-12-17T15:18:10+00:00
+Pregnancy Doesn't By Itself Rule Out Wife's Possible Role In Abetment Of Husband's Suicide: MP High Court
+https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-charges-framed-under-section-306-ipc-against-wife-intention-to-abet-husbands-suicide-cannot-be-ruled-out-over-her-pregnancy-563086
 
-[Read on Telegram](https://t.me/livelawindia/127111)
-
----
-### 2026-12-17T11:40:10+00:00
-Veeramani POCSO Case | Take Action Against 7 High-Ranking Police Officers For Allegedly Aiding Accused : Madras High Court To State
-https://www.livelaw.in/high-court/madras-high-court/madras-high-court-veeramani-pocso-case-action-top-police-offcers-aiding-accused-563045
-
-[Read on Telegram](https://t.me/livelawindia/127112)
+[Read on Telegram](https://t.me/livelawindia/127136)
 
 ---
-### 2026-12-17T11:41:49+00:00
-Company Cannot Stop Recovery Under SICA After Its Assets Were Sold Before BIFR Reference : Supreme Court
-https://www.livelaw.in/supreme-court/supreme-court-company-cannot-stop-recovery-sica-assets-sold-before-bifr-reference-563046
+### 2026-12-17T15:32:20+00:00
+High Cost Of Living Abroad Doesn't Absolve Husband Of Duty To Maintain Wife In India: Delhi High Court
+https://www.livelaw.in/high-court/delhi-high-court/high-cost-of-living-abroad-doesnt-absolve-husband-of-duty-to-maintain-wife-in-india-delhi-high-court-563077
 
-[Read on Telegram](https://t.me/livelawindia/127113)
-
----
-### 2026-12-17T11:42:29+00:00
-2026 LiveLaw (SC) 1313 | M/s Mekaster Telematics Ltd. (through its Managing Director) v MD, Pradeshiya Industrial and Investment Corporation of UP & Ors
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1313-ms-mekaster-telematics-ltd-through-its-managing-director-v-md-pradeshiya-industrial-and-investment-corporation-of-up-ors-563047
-
-[Read on Telegram](https://t.me/livelawindia/127114)
+[Read on Telegram](https://t.me/livelawindia/127137)
 
 ---
-### 2026-12-17T11:47:09+00:00
-2026 LiveLaw (SC) 1314 | PUNJAB STATE HUMAN RIGHTS COMMISSION Vs JATT RAM
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1314-punjab-state-human-rights-commission-vs-jatt-ram-563050
+### 2026-12-17T15:42:20+00:00
+LiveLaw Delhi High Court Weekly Round-Up: December 07 To December 13, 2026
+https://www.livelaw.in/high-court/delhi-high-court/livelaw-delhi-high-court-weekly-round-up-december-07-to-december-13-2026-563097
 
-[Read on Telegram](https://t.me/livelawindia/127115)
-
----
-### 2026-12-17T11:47:29+00:00
-Digital Arrest Fraud Must Be Dealt With Deterrent Hand: Punjab & Haryana High Court Denies Bail
-https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-denies-bail-to-companys-director-says-cyber-crimes-must-be-dealt-with-deterrent-hand-563049
-
-[Read on Telegram](https://t.me/livelawindia/127116)
+[Read on Telegram](https://t.me/livelawindia/127138)
 
 ---
-### 2026-12-17T12:11:49+00:00
-Madras High Court Questions Police For Not Registering FIR Against Tamil Nadu Deputy Speaker Despite Prima Facie Case
-https://www.livelaw.in/high-court/madras-high-court/madras-high-court-deputy-speaker-why-no-fir-despite-prima-facie-case-563053
+### 2026-12-17T15:46:40+00:00
+'Over 18 Years In Jail, Good Conduct', Supreme Court Reduces Life Sentence To 20 Years In Aggravated Rape Case
+https://www.livelaw.in/supreme-court/over-18-years-in-jail-good-conduct-supreme-court-reduces-life-sentence-to-20-years-in-aggravated-rape-case-563098
 
-[Read on Telegram](https://t.me/livelawindia/127117)
+[Read on Telegram](https://t.me/livelawindia/127139)
 
 ---
-### 2026-12-17T12:23:09+00:00
-Kerala High Court Seeks KSEB's Response In PIL Seeking Time-Bound Action To Prevent Electrocution Deaths
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-ksebs-pil-time-bound-action-prevent-electrocution-deaths-563057
+### 2026-12-17T15:47:20+00:00
+2026 LiveLaw (SC) 1316 | ANJU VERSUS STATE OF MADHYA PRADESH
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1316-anju-versus-state-of-madhya-pradesh-563100
 
-[Read on Telegram](https://t.me/livelawindia/127118)
+[Read on Telegram](https://t.me/livelawindia/127140)
+
+---
+### 2026-12-17T15:49:40+00:00
+Fatal Injuries Cannot Be Attributed To One Accused When Medical Evidence Cannot Distinguish Assailants : Supreme Court
+https://www.livelaw.in/supreme-court/fatal-injuries-cannot-be-attributed-to-one-accused-when-medical-evidence-cannot-distinguish-assailants-supreme-court-563101
+
+[Read on Telegram](https://t.me/livelawindia/127141)
+
+---
+### 2026-12-17T15:53:00+00:00
+2026 LiveLaw (SC) 1317 | DASHRATH VERSUS STATE OF MAHARASHTRA
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1317-dashrath-versus-state-of-maharashtra-563103
+
+[Read on Telegram](https://t.me/livelawindia/127142)
+
+---
+### 2026-12-17T15:56:00+00:00
+State Must Create Regular Posts If Temporary Work Is Perennial, Supreme Court Issues Guidelines For Ad-Hoc Appointments
+https://www.livelaw.in/supreme-court/state-must-create-regular-posts-if-temporary-work-is-perennial-supreme-court-issues-guidelines-for-ad-hoc-appointments-563105
+
+[Read on Telegram](https://t.me/livelawindia/127143)
+
+---
+### 2026-12-17T15:57:40+00:00
+2026 LiveLaw (SC) 1318 | AYODHYA SHARAN SHARMA VERSUS MUNICIPAL CORPORATION GWALIOR AND OTHERS
+https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1318-ayodhya-sharan-sharma-versus-municipal-corporation-gwalior-and-others-563106
+
+[Read on Telegram](https://t.me/livelawindia/127144)
+
+---
+### 2026-12-17T17:03:41+00:00
+UPPSC Quota Row | 'Unreserved Category Is Open To All At Every Stage': Non-Selected Candidates Argue Before Allahabad High Court
+https://www.livelaw.in/high-court/allahabad-high-court/uppsc-quota-row-unreserved-category-open-to-all-every-stage-allahabad-hc-563114
+
+[Read on Telegram](https://t.me/livelawindia/127145)
+
+---
+### 2026-12-17T17:59:51+00:00
+Sidhu Moosewala Murder: P&H High Court Denies Bail To Accused Booked For Conducting Recce Of Slain Singer
+https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-sidhu-moosewala-murder-denies-bail-to-accused-alleged-to-have-done-recce-562904
+
+[Read on Telegram](https://t.me/livelawindia/127146)
+
+---
+### 2026-12-17T18:05:11+00:00
+LiveLaw Daily | Kangana Ranaut | Gauri Lankesh | Mahesh Jethmalani | Gujarat Bulldozers & More
+https://www.livelaw.in/podcast/kangana-ranaut-sudhir-chaudhary-nlu-bci-gauri-lankesh-news-clat-judiciary-upsc-news-india-acp-vivek-bhagat-fir-563116
+
+[Read on Telegram](https://t.me/livelawindia/127147)
+
+---
+### 2026-12-17T18:17:11+00:00
+LiveLaw High Courts Daily Highlights: December 17, 2026
+https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-17-2026-563095
+
+[Read on Telegram](https://t.me/livelawindia/127148)
+
+---
+### 2026-12-17T18:27:11+00:00
+Supreme Court Daily Round-Up : December 17, 2026
+https://www.livelaw.in/top-stories/supreme-court-daily-round-up-december-17-2026-563104
+
+[Read on Telegram](https://t.me/livelawindia/127149)
 
 ---
