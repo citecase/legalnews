@@ -1,58 +1,9 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-17T14:21:00+00:00*
+*Last Updated: 2026-12-17T15:32:20+00:00*
 
 ---
 
-### 2026-12-17T14:21:00+00:00
-'No Work By Bar' Not Sufficient Cause For Failure To File Written Statement; Defendant Could Have Appeared In Person: P&H High Court
-https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-no-work-by-bar-not-sufficient-cause-for-failing-to-file-written-statement-563079
-
-[Read on Telegram](https://t.me/livelawindia/127130)
-
----
-### 2026-12-17T14:32:40+00:00
-Karnataka High Court Asks Centre, State To Provide Basic Facilities To Animals Housed Inside Pilikula Biological Park
-https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-state-government-provide-basic-facilities-animals-housed-inside-pilikula-biological-park-563081
-
-[Read on Telegram](https://t.me/livelawindia/127131)
-
----
-### 2026-12-17T14:32:50+00:00
-Second-Order Gerrymandering And Judicial Review: Reevaluating Article 329(a) After Rucho And Kishorchandra
-https://www.livelaw.in/lawschool/articles/second-order-gerrymandering-judicial-review-reevaluating-article329-rucho-dhlkishorchandr9-562898
-
-[Read on Telegram](https://t.me/livelawindia/127132)
-
----
-### 2026-12-17T14:43:10+00:00
-'Violates Fundamental Right To Reproduction': MP High Court Permits Couple To Opt For Surrogacy, Cites Daughter's Serious Illness
-https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-allows-surrogacy-despite-bar-on-couples-with-surviving-child-563082
-
-[Read on Telegram](https://t.me/livelawindia/127133)
-
----
-### 2026-12-17T14:52:30+00:00
-Grazing Land Is Community Resource Not 'Private Bounty' Of State Govt, Can't Be Leased To Charity Institution At Will: Karnataka High Court
-https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-gomal-land-private-bounty-government-distributed-will-563083
-
-[Read on Telegram](https://t.me/livelawindia/127134)
-
----
-### 2026-12-17T15:07:30+00:00
-Husband's Withdrawal Of Divorce Plea Doesn't Erase Mental Cruelty Caused To Wife By False Adultery Allegations: Rajasthan High Court
-https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-husband-deserted-wife-live-another-woman-seek-restitution-of-conjugal-rights-563084
-
-[Read on Telegram](https://t.me/livelawindia/127135)
-
----
-### 2026-12-17T15:18:10+00:00
-Pregnancy Doesn't By Itself Rule Out Wife's Possible Role In Abetment Of Husband's Suicide: MP High Court
-https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-charges-framed-under-section-306-ipc-against-wife-intention-to-abet-husbands-suicide-cannot-be-ruled-out-over-her-pregnancy-563086
-
-[Read on Telegram](https://t.me/livelawindia/127136)
-
----
 ### 2026-12-17T15:32:20+00:00
 High Cost Of Living Abroad Doesn't Absolve Husband Of Duty To Maintain Wife In India: Delhi High Court
 https://www.livelaw.in/high-court/delhi-high-court/high-cost-of-living-abroad-doesnt-absolve-husband-of-duty-to-maintain-wife-in-india-delhi-high-court-563077
@@ -142,5 +93,54 @@ Supreme Court Daily Round-Up : December 17, 2026
 https://www.livelaw.in/top-stories/supreme-court-daily-round-up-december-17-2026-563104
 
 [Read on Telegram](https://t.me/livelawindia/127149)
+
+---
+### 2026-12-28T09:13:47+00:00
+Courts Summon Senior Officials Not To Humiliate Them But To Ensure Effective Case Dispensation, Says Allahabad High Court
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-courts-summon-senior-officials-effective-case-dispensation-564230
+
+[Read on Telegram](https://t.me/livelawindia/127150)
+
+---
+### 2026-12-28T09:16:06+00:00
+Kerala Court Denies Transit Warrant To MP Police For Kumbh Mela Star's Husband
+https://www.livelaw.in/news-updates/kerala-court-denies-transit-warrant-to-mp-police-after-arrests-kumbh-mela-stars-husband-in-kerala-564235
+
+[Read on Telegram](https://t.me/livelawindia/127151)
+
+---
+### 2026-12-28T11:32:57+00:00
+Loan Recovery: Will New Rules For Recovery Agents Actually Stop Borrower Harassment?
+https://www.livelaw.in/articles/loan-recovery-new-rules-recovery-agents-stop-borrower-harassment-564249
+
+[Read on Telegram](https://t.me/livelawindia/127152)
+
+---
+### 2026-12-28T14:32:17+00:00
+Beyond Physical Consent: Adolescent Digital Intimacy, POCSO And Right To Internet Access
+https://www.livelaw.in/lawschool/articles/beyond-physical-consent-adolescent-digital-intimacy-pocso-internet-access-564250
+
+[Read on Telegram](https://t.me/livelawindia/127153)
+
+---
+### 2026-12-28T14:46:07+00:00
+Centre Notifies Appointment Of 12 Additional Judges To Madhya Pradesh High Court
+https://www.livelaw.in/high-court/madhya-pradesh-high-court/centre-notifies-appointment-of-12-additional-judges-to-madhya-pradesh-high-court-564264
+
+[Read on Telegram](https://t.me/livelawindia/127154)
+
+---
+### 2026-12-28T14:50:47+00:00
+Centre Notifies Appointment Of 6 Judges To Chhattisgarh High Court
+https://www.livelaw.in/top-stories/centre-notifies-appointment-of-6-judges-to-chhattisgarh-high-court-564265
+
+[Read on Telegram](https://t.me/livelawindia/127155)
+
+---
+### 2026-12-28T15:07:27+00:00
+LiveLaw Allahabad High Court Weekly Round-Up: December 21 To December 27, 2026
+https://www.livelaw.in/round-ups/weekly/livelaw-allahabad-high-court-weekly-round-up-december-21-to-december-27-2026-564266
+
+[Read on Telegram](https://t.me/livelawindia/127156)
 
 ---
