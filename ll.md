@@ -1,37 +1,9 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-29T07:47:23+00:00*
+*Last Updated: 2026-12-29T08:25:55+00:00*
 
 ---
 
-### 2026-12-29T07:47:23+00:00
-PIL Moved Before Kerala High Court Challenging Proposal To Reduce Number Of POCSO Courts In State From 55 To 23
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-public-interest-litigation-pocso-courts-reduction-564316
-
-[Read on Telegram](https://t.me/livelawindia/127181)
-
----
-### 2026-12-29T07:53:13+00:00
-Delhi High Court Pulls Up Family Court For 'Vilifying' Wife While Dismissing Maintenance Execution Pleas
-https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-pulls-up-family-court-for-vilifying-wife-while-dismissing-maintenance-execution-pleas-564294
-
-[Read on Telegram](https://t.me/livelawindia/127182)
-
----
-### 2026-12-29T08:02:13+00:00
-Possibility Of Admission Emails Landing In Spam Folder Doesn't Absolve Students Of Responsibility To Pay Fees On Time: Delhi High Court
-https://www.livelaw.in/high-court/delhi-high-court/possibility-of-admission-emails-landing-in-spam-folder-doesnt-absolve-students-of-responsibility-to-pay-fees-on-time-delhi-high-court-564298
-
-[Read on Telegram](https://t.me/livelawindia/127183)
-
----
-### 2026-12-29T08:02:33+00:00
-Karnataka High Court Faults Deputy Commissioner For Invoking SC/ST Land Transfer Law In Mutation Proceedings
-https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-raps-deputy-commissioner-exercising-ptcl-act-564276
-
-[Read on Telegram](https://t.me/livelawindia/127184)
-
----
 ### 2026-12-29T08:25:55+00:00
 Allahabad High Court Acquits Man Sentenced To Death In 2011 Double Murder Case, Holds Prosecution Failed To Prove Guilt
 https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-acquits-death-row-convict-2011-double-murder-564323
@@ -142,5 +114,33 @@ Rethinking 'Goods' In Digital Age: Software-as-a-Service Dilemma
 https://www.livelaw.in/articles/rethinking-goods-digital-age-software-service-dilemma-564304
 
 [Read on Telegram](https://t.me/livelawindia/127200)
+
+---
+### 2026-12-29T15:33:07+00:00
+Man From Affluent Family Can't Escape Maintenance Liability By Creating Façade Of Being Disowned By Parents: Delhi High Court
+https://www.livelaw.in/high-court/delhi-high-court/man-from-affluent-family-cant-escape-maintenance-liability-by-creating-faade-of-being-disowned-by-parents-delhi-high-court-564301
+
+[Read on Telegram](https://t.me/livelawindia/127201)
+
+---
+### 2026-12-29T15:47:37+00:00
+'As If They Were His Friends': Allahabad High Court Slams UP Official Over Reference To Supreme Court Judges Without Honorifics
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-summons-up-official-sc-judges-honorifics-564363
+
+[Read on Telegram](https://t.me/livelawindia/127202)
+
+---
+### 2026-12-29T16:02:57+00:00
+High Court Should Ordinarily Refrain From Exercising Contempt Jurisdiction For Breach Of Injunction When CPC Remedy Exists: Delhi High Court
+https://www.livelaw.in/high-court/delhi-high-court/high-court-should-ordinarily-refrain-from-exercising-contempt-jurisdiction-for-breach-of-injunction-when-cpc-remedy-exists-delhi-high-court-564310
+
+[Read on Telegram](https://t.me/livelawindia/127203)
+
+---
+### 2026-12-29T19:04:59+00:00
+LiveLaw High Courts Daily Highlights: December 29, 2026
+https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-29-2026-564368
+
+[Read on Telegram](https://t.me/livelawindia/127204)
 
 ---
