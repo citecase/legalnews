@@ -1,23 +1,9 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-17T15:32:20+00:00*
+*Last Updated: 2026-12-17T15:46:40+00:00*
 
 ---
 
-### 2026-12-17T15:32:20+00:00
-High Cost Of Living Abroad Doesn't Absolve Husband Of Duty To Maintain Wife In India: Delhi High Court
-https://www.livelaw.in/high-court/delhi-high-court/high-cost-of-living-abroad-doesnt-absolve-husband-of-duty-to-maintain-wife-in-india-delhi-high-court-563077
-
-[Read on Telegram](https://t.me/livelawindia/127137)
-
----
-### 2026-12-17T15:42:20+00:00
-LiveLaw Delhi High Court Weekly Round-Up: December 07 To December 13, 2026
-https://www.livelaw.in/high-court/delhi-high-court/livelaw-delhi-high-court-weekly-round-up-december-07-to-december-13-2026-563097
-
-[Read on Telegram](https://t.me/livelawindia/127138)
-
----
 ### 2026-12-17T15:46:40+00:00
 'Over 18 Years In Jail, Good Conduct', Supreme Court Reduces Life Sentence To 20 Years In Aggravated Rape Case
 https://www.livelaw.in/supreme-court/over-18-years-in-jail-good-conduct-supreme-court-reduces-life-sentence-to-20-years-in-aggravated-rape-case-563098
@@ -142,5 +128,19 @@ LiveLaw Allahabad High Court Weekly Round-Up: December 21 To December 27, 2026
 https://www.livelaw.in/round-ups/weekly/livelaw-allahabad-high-court-weekly-round-up-december-21-to-december-27-2026-564266
 
 [Read on Telegram](https://t.me/livelawindia/127156)
+
+---
+### 2026-12-28T16:22:07+00:00
+UP LT Grade Teacher Recruitment Prima Facie Not In Accordance With Law: Allahabad High Court Puts Result On Hold Over Disability Quota
+https://www.livelaw.in/high-court/allahabad-high-court/up-lt-grade-teacher-recruitment-result-hold-disability-quota-allahabad-hc-564267
+
+[Read on Telegram](https://t.me/livelawindia/127157)
+
+---
+### 2026-12-28T19:57:08+00:00
+LiveLaw High Courts Daily Highlights: December 28, 2026
+https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-28-2026-564268
+
+[Read on Telegram](https://t.me/livelawindia/127158)
 
 ---
