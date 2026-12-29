@@ -1,146 +1,146 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-17T15:46:40+00:00*
+*Last Updated: 2026-12-29T07:47:23+00:00*
 
 ---
 
-### 2026-12-17T15:46:40+00:00
-'Over 18 Years In Jail, Good Conduct', Supreme Court Reduces Life Sentence To 20 Years In Aggravated Rape Case
-https://www.livelaw.in/supreme-court/over-18-years-in-jail-good-conduct-supreme-court-reduces-life-sentence-to-20-years-in-aggravated-rape-case-563098
+### 2026-12-29T07:47:23+00:00
+PIL Moved Before Kerala High Court Challenging Proposal To Reduce Number Of POCSO Courts In State From 55 To 23
+https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-public-interest-litigation-pocso-courts-reduction-564316
 
-[Read on Telegram](https://t.me/livelawindia/127139)
-
----
-### 2026-12-17T15:47:20+00:00
-2026 LiveLaw (SC) 1316 | ANJU VERSUS STATE OF MADHYA PRADESH
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1316-anju-versus-state-of-madhya-pradesh-563100
-
-[Read on Telegram](https://t.me/livelawindia/127140)
+[Read on Telegram](https://t.me/livelawindia/127181)
 
 ---
-### 2026-12-17T15:49:40+00:00
-Fatal Injuries Cannot Be Attributed To One Accused When Medical Evidence Cannot Distinguish Assailants : Supreme Court
-https://www.livelaw.in/supreme-court/fatal-injuries-cannot-be-attributed-to-one-accused-when-medical-evidence-cannot-distinguish-assailants-supreme-court-563101
+### 2026-12-29T07:53:13+00:00
+Delhi High Court Pulls Up Family Court For 'Vilifying' Wife While Dismissing Maintenance Execution Pleas
+https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-pulls-up-family-court-for-vilifying-wife-while-dismissing-maintenance-execution-pleas-564294
 
-[Read on Telegram](https://t.me/livelawindia/127141)
-
----
-### 2026-12-17T15:53:00+00:00
-2026 LiveLaw (SC) 1317 | DASHRATH VERSUS STATE OF MAHARASHTRA
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1317-dashrath-versus-state-of-maharashtra-563103
-
-[Read on Telegram](https://t.me/livelawindia/127142)
+[Read on Telegram](https://t.me/livelawindia/127182)
 
 ---
-### 2026-12-17T15:56:00+00:00
-State Must Create Regular Posts If Temporary Work Is Perennial, Supreme Court Issues Guidelines For Ad-Hoc Appointments
-https://www.livelaw.in/supreme-court/state-must-create-regular-posts-if-temporary-work-is-perennial-supreme-court-issues-guidelines-for-ad-hoc-appointments-563105
+### 2026-12-29T08:02:13+00:00
+Possibility Of Admission Emails Landing In Spam Folder Doesn't Absolve Students Of Responsibility To Pay Fees On Time: Delhi High Court
+https://www.livelaw.in/high-court/delhi-high-court/possibility-of-admission-emails-landing-in-spam-folder-doesnt-absolve-students-of-responsibility-to-pay-fees-on-time-delhi-high-court-564298
 
-[Read on Telegram](https://t.me/livelawindia/127143)
-
----
-### 2026-12-17T15:57:40+00:00
-2026 LiveLaw (SC) 1318 | AYODHYA SHARAN SHARMA VERSUS MUNICIPAL CORPORATION GWALIOR AND OTHERS
-https://www.livelaw.in/sc-judgments/2026-livelaw-sc-1318-ayodhya-sharan-sharma-versus-municipal-corporation-gwalior-and-others-563106
-
-[Read on Telegram](https://t.me/livelawindia/127144)
+[Read on Telegram](https://t.me/livelawindia/127183)
 
 ---
-### 2026-12-17T17:03:41+00:00
-UPPSC Quota Row | 'Unreserved Category Is Open To All At Every Stage': Non-Selected Candidates Argue Before Allahabad High Court
-https://www.livelaw.in/high-court/allahabad-high-court/uppsc-quota-row-unreserved-category-open-to-all-every-stage-allahabad-hc-563114
+### 2026-12-29T08:02:33+00:00
+Karnataka High Court Faults Deputy Commissioner For Invoking SC/ST Land Transfer Law In Mutation Proceedings
+https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-raps-deputy-commissioner-exercising-ptcl-act-564276
 
-[Read on Telegram](https://t.me/livelawindia/127145)
-
----
-### 2026-12-17T17:59:51+00:00
-Sidhu Moosewala Murder: P&H High Court Denies Bail To Accused Booked For Conducting Recce Of Slain Singer
-https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-sidhu-moosewala-murder-denies-bail-to-accused-alleged-to-have-done-recce-562904
-
-[Read on Telegram](https://t.me/livelawindia/127146)
+[Read on Telegram](https://t.me/livelawindia/127184)
 
 ---
-### 2026-12-17T18:05:11+00:00
-LiveLaw Daily | Kangana Ranaut | Gauri Lankesh | Mahesh Jethmalani | Gujarat Bulldozers & More
-https://www.livelaw.in/podcast/kangana-ranaut-sudhir-chaudhary-nlu-bci-gauri-lankesh-news-clat-judiciary-upsc-news-india-acp-vivek-bhagat-fir-563116
+### 2026-12-29T08:25:55+00:00
+Allahabad High Court Acquits Man Sentenced To Death In 2011 Double Murder Case, Holds Prosecution Failed To Prove Guilt
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-acquits-death-row-convict-2011-double-murder-564323
 
-[Read on Telegram](https://t.me/livelawindia/127147)
-
----
-### 2026-12-17T18:17:11+00:00
-LiveLaw High Courts Daily Highlights: December 17, 2026
-https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-17-2026-563095
-
-[Read on Telegram](https://t.me/livelawindia/127148)
+[Read on Telegram](https://t.me/livelawindia/127185)
 
 ---
-### 2026-12-17T18:27:11+00:00
-Supreme Court Daily Round-Up : December 17, 2026
-https://www.livelaw.in/top-stories/supreme-court-daily-round-up-december-17-2026-563104
+### 2026-12-29T08:32:53+00:00
+Dispute Over Installation Of Shivaji Maharaj Statue Doesn't Amount To Promoting Enmity Between Groups: Bombay High Court Quashes FIR
+https://www.livelaw.in/high-court/bombay-high-court/dispute-over-installation-of-shivaji-maharaj-statue-doesnt-amount-to-promoting-enmity-between-groups-bombay-high-court-quashes-fir-564281
 
-[Read on Telegram](https://t.me/livelawindia/127149)
-
----
-### 2026-12-28T09:13:47+00:00
-Courts Summon Senior Officials Not To Humiliate Them But To Ensure Effective Case Dispensation, Says Allahabad High Court
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-courts-summon-senior-officials-effective-case-dispensation-564230
-
-[Read on Telegram](https://t.me/livelawindia/127150)
+[Read on Telegram](https://t.me/livelawindia/127186)
 
 ---
-### 2026-12-28T09:16:06+00:00
-Kerala Court Denies Transit Warrant To MP Police For Kumbh Mela Star's Husband
-https://www.livelaw.in/news-updates/kerala-court-denies-transit-warrant-to-mp-police-after-arrests-kumbh-mela-stars-husband-in-kerala-564235
+### 2026-12-29T09:02:44+00:00
+'Prolonged Incarceration Detrimental To Students': P&H High Court Grants Bail To 4 Accused In Chitkara University Protest Violence
+https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-grants-bail-to-4-accused-in-chitkara-university-protest-violence-564284
 
-[Read on Telegram](https://t.me/livelawindia/127151)
-
----
-### 2026-12-28T11:32:57+00:00
-Loan Recovery: Will New Rules For Recovery Agents Actually Stop Borrower Harassment?
-https://www.livelaw.in/articles/loan-recovery-new-rules-recovery-agents-stop-borrower-harassment-564249
-
-[Read on Telegram](https://t.me/livelawindia/127152)
+[Read on Telegram](https://t.me/livelawindia/127187)
 
 ---
-### 2026-12-28T14:32:17+00:00
-Beyond Physical Consent: Adolescent Digital Intimacy, POCSO And Right To Internet Access
-https://www.livelaw.in/lawschool/articles/beyond-physical-consent-adolescent-digital-intimacy-pocso-internet-access-564250
+### 2026-12-29T09:18:24+00:00
+Plea In Supreme Court Seeks Probe Into West Bengal Encounter Killings
+https://www.livelaw.in/top-stories/plea-in-supreme-court-seeks-probe-into-west-bengal-encounter-killings-564326
 
-[Read on Telegram](https://t.me/livelawindia/127153)
-
----
-### 2026-12-28T14:46:07+00:00
-Centre Notifies Appointment Of 12 Additional Judges To Madhya Pradesh High Court
-https://www.livelaw.in/high-court/madhya-pradesh-high-court/centre-notifies-appointment-of-12-additional-judges-to-madhya-pradesh-high-court-564264
-
-[Read on Telegram](https://t.me/livelawindia/127154)
+[Read on Telegram](https://t.me/livelawindia/127188)
 
 ---
-### 2026-12-28T14:50:47+00:00
-Centre Notifies Appointment Of 6 Judges To Chhattisgarh High Court
-https://www.livelaw.in/top-stories/centre-notifies-appointment-of-6-judges-to-chhattisgarh-high-court-564265
+### 2026-12-29T09:32:54+00:00
+Where India's Data Protection Law Falls Short On CCTV Processing
+https://www.livelaw.in/articles/india-data-protection-law-falls-short-cctv-processing-564303
 
-[Read on Telegram](https://t.me/livelawindia/127155)
-
----
-### 2026-12-28T15:07:27+00:00
-LiveLaw Allahabad High Court Weekly Round-Up: December 21 To December 27, 2026
-https://www.livelaw.in/round-ups/weekly/livelaw-allahabad-high-court-weekly-round-up-december-21-to-december-27-2026-564266
-
-[Read on Telegram](https://t.me/livelawindia/127156)
+[Read on Telegram](https://t.me/livelawindia/127189)
 
 ---
-### 2026-12-28T16:22:07+00:00
-UP LT Grade Teacher Recruitment Prima Facie Not In Accordance With Law: Allahabad High Court Puts Result On Hold Over Disability Quota
-https://www.livelaw.in/high-court/allahabad-high-court/up-lt-grade-teacher-recruitment-result-hold-disability-quota-allahabad-hc-564267
+### 2026-12-29T10:02:54+00:00
+Habeas Corpus Can't Be Used To Secure Presence Of Co-Accused To Assist Defence In Criminal Case: AP High Court
+https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-newspaper-report-habeas-corpus-without-evidence-illegal-detention-564286
 
-[Read on Telegram](https://t.me/livelawindia/127157)
+[Read on Telegram](https://t.me/livelawindia/127190)
 
 ---
-### 2026-12-28T19:57:08+00:00
-LiveLaw High Courts Daily Highlights: December 28, 2026
-https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-28-2026-564268
+### 2026-12-29T10:17:44+00:00
+'Will Take Corrective Steps': State Assures Gujarat High Court In Plea Against Demolition Action After 1-Day Notice To Residents
+https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-demolition-action-notice-1-day-564332
 
-[Read on Telegram](https://t.me/livelawindia/127158)
+[Read on Telegram](https://t.me/livelawindia/127191)
+
+---
+### 2026-12-29T10:33:05+00:00
+Mercilessly Beating Accused Is Not 'Official' Duty Of Police Officer, No Sanction Needed To Prosecute Such Cop: Bombay High Court
+https://www.livelaw.in/high-court/bombay-high-court/mercilessly-beating-accused-is-not-official-duty-of-police-officer-no-sanction-needed-to-prosecute-such-cop-bombay-high-court-564289
+
+[Read on Telegram](https://t.me/livelawindia/127192)
+
+---
+### 2026-12-29T10:47:25+00:00
+Quantum Of Child Maintenance Can't Be Determined In Contempt Proceedings When Settlement Doesn't Specify Amount: Delhi High Court
+https://www.livelaw.in/high-court/delhi-high-court/quantum-of-child-maintenance-cant-be-determined-in-contempt-proceedings-when-settlement-doesnt-specify-amount-delhi-high-court-564297
+
+[Read on Telegram](https://t.me/livelawindia/127193)
+
+---
+### 2026-12-29T11:17:35+00:00
+Section 138 NI Act | Cheque Dishonour Not An Offence If Entire Amount Paid Before Presentation Of Cheque: Gujarat High Court
+https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-cheque-bouncing-suppression-online-receipt-564320
+
+[Read on Telegram](https://t.me/livelawindia/127194)
+
+---
+### 2026-12-29T11:47:25+00:00
+S. 223 BNSS | Notice To Proposed Accused Required After Examination Of Complainant But Before Taking Cognizance: Allahabad High Court
+https://www.livelaw.in/high-court/allahabad-high-court/section-223-bnss-magistrate-hear-proposed-accused-allahabad-hc-564348
+
+[Read on Telegram](https://t.me/livelawindia/127195)
+
+---
+### 2026-12-29T12:03:05+00:00
+Absence Of Rules Cannot Prevent Courts From Granting 'Total Support' Guardianship To Persons With Disabilities: Delhi High Court
+https://www.livelaw.in/high-court/delhi-high-court/absence-of-rules-cannot-prevent-courts-from-granting-total-support-guardianship-to-persons-with-disabilities-delhi-high-court-564308
+
+[Read on Telegram](https://t.me/livelawindia/127196)
+
+---
+### 2026-12-29T12:33:15+00:00
+District Collector Can Act As 'Appropriate Govt' Only After State Issues Land Acquisition Notification: AP High Court Full Bench
+https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-state-govt-issue-preliminary-land-acquisition-notification-564309
+
+[Read on Telegram](https://t.me/livelawindia/127197)
+
+---
+### 2026-12-29T12:47:35+00:00
+'Not A Single Brick Has Been Laid': Delhi High Court Issues Contempt Notice To WCD Director Over Delay In Building Child Care Homes
+https://www.livelaw.in/high-court/delhi-high-court/not-a-single-brick-has-been-laid-delhi-high-court-issues-contempt-notice-to-wcd-director-over-delay-in-building-child-care-homes-564300
+
+[Read on Telegram](https://t.me/livelawindia/127198)
+
+---
+### 2026-12-29T13:33:07+00:00
+Physical Presence Of Abettor At Crime Scene Necessary To Attract Section 114 IPC: Karnataka High Court
+https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-physical-presence-necessary-constitute-abetment-564317
+
+[Read on Telegram](https://t.me/livelawindia/127199)
+
+---
+### 2026-12-29T14:32:17+00:00
+Rethinking 'Goods' In Digital Age: Software-as-a-Service Dilemma
+https://www.livelaw.in/articles/rethinking-goods-digital-age-software-service-dilemma-564304
+
+[Read on Telegram](https://t.me/livelawindia/127200)
 
 ---
