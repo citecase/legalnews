@@ -1,79 +1,9 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-29T08:25:55+00:00*
+*Last Updated: 2026-12-29T11:47:25+00:00*
 
 ---
 
-### 2026-12-29T08:25:55+00:00
-Allahabad High Court Acquits Man Sentenced To Death In 2011 Double Murder Case, Holds Prosecution Failed To Prove Guilt
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-acquits-death-row-convict-2011-double-murder-564323
-
-[Read on Telegram](https://t.me/livelawindia/127185)
-
----
-### 2026-12-29T08:32:53+00:00
-Dispute Over Installation Of Shivaji Maharaj Statue Doesn't Amount To Promoting Enmity Between Groups: Bombay High Court Quashes FIR
-https://www.livelaw.in/high-court/bombay-high-court/dispute-over-installation-of-shivaji-maharaj-statue-doesnt-amount-to-promoting-enmity-between-groups-bombay-high-court-quashes-fir-564281
-
-[Read on Telegram](https://t.me/livelawindia/127186)
-
----
-### 2026-12-29T09:02:44+00:00
-'Prolonged Incarceration Detrimental To Students': P&H High Court Grants Bail To 4 Accused In Chitkara University Protest Violence
-https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-grants-bail-to-4-accused-in-chitkara-university-protest-violence-564284
-
-[Read on Telegram](https://t.me/livelawindia/127187)
-
----
-### 2026-12-29T09:18:24+00:00
-Plea In Supreme Court Seeks Probe Into West Bengal Encounter Killings
-https://www.livelaw.in/top-stories/plea-in-supreme-court-seeks-probe-into-west-bengal-encounter-killings-564326
-
-[Read on Telegram](https://t.me/livelawindia/127188)
-
----
-### 2026-12-29T09:32:54+00:00
-Where India's Data Protection Law Falls Short On CCTV Processing
-https://www.livelaw.in/articles/india-data-protection-law-falls-short-cctv-processing-564303
-
-[Read on Telegram](https://t.me/livelawindia/127189)
-
----
-### 2026-12-29T10:02:54+00:00
-Habeas Corpus Can't Be Used To Secure Presence Of Co-Accused To Assist Defence In Criminal Case: AP High Court
-https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-newspaper-report-habeas-corpus-without-evidence-illegal-detention-564286
-
-[Read on Telegram](https://t.me/livelawindia/127190)
-
----
-### 2026-12-29T10:17:44+00:00
-'Will Take Corrective Steps': State Assures Gujarat High Court In Plea Against Demolition Action After 1-Day Notice To Residents
-https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-demolition-action-notice-1-day-564332
-
-[Read on Telegram](https://t.me/livelawindia/127191)
-
----
-### 2026-12-29T10:33:05+00:00
-Mercilessly Beating Accused Is Not 'Official' Duty Of Police Officer, No Sanction Needed To Prosecute Such Cop: Bombay High Court
-https://www.livelaw.in/high-court/bombay-high-court/mercilessly-beating-accused-is-not-official-duty-of-police-officer-no-sanction-needed-to-prosecute-such-cop-bombay-high-court-564289
-
-[Read on Telegram](https://t.me/livelawindia/127192)
-
----
-### 2026-12-29T10:47:25+00:00
-Quantum Of Child Maintenance Can't Be Determined In Contempt Proceedings When Settlement Doesn't Specify Amount: Delhi High Court
-https://www.livelaw.in/high-court/delhi-high-court/quantum-of-child-maintenance-cant-be-determined-in-contempt-proceedings-when-settlement-doesnt-specify-amount-delhi-high-court-564297
-
-[Read on Telegram](https://t.me/livelawindia/127193)
-
----
-### 2026-12-29T11:17:35+00:00
-Section 138 NI Act | Cheque Dishonour Not An Offence If Entire Amount Paid Before Presentation Of Cheque: Gujarat High Court
-https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-cheque-bouncing-suppression-online-receipt-564320
-
-[Read on Telegram](https://t.me/livelawindia/127194)
-
----
 ### 2026-12-29T11:47:25+00:00
 S. 223 BNSS | Notice To Proposed Accused Required After Examination Of Complainant But Before Taking Cognizance: Allahabad High Court
 https://www.livelaw.in/high-court/allahabad-high-court/section-223-bnss-magistrate-hear-proposed-accused-allahabad-hc-564348
@@ -142,5 +72,75 @@ LiveLaw High Courts Daily Highlights: December 29, 2026
 https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-december-29-2026-564368
 
 [Read on Telegram](https://t.me/livelawindia/127204)
+
+---
+### 2026-12-30T03:32:15+00:00
+Waitlisted Candidate Has No Automatic Right To Appointment If Higher-Ranked Candidate Fails To Join: MP High Court
+https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-non-joining-or-subsequent-resignation-of-candidate-does-not-confer-right-to-appointment-564367
+
+[Read on Telegram](https://t.me/livelawindia/127205)
+
+---
+### 2026-12-30T04:02:55+00:00
+MP High Court Holds Special Night Hearing For Interfaith Couple, Says Police Must Protect Life Irrespective Of 'Moral Standing' Of Relationship
+https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-directs-interfaith-couple-to-approach-police-for-protection-564369
+
+[Read on Telegram](https://t.me/livelawindia/127206)
+
+---
+### 2026-12-30T04:09:26+00:00
+Additional Public Prosecutors And Public Prosecutor Vacancy At Kachchh District, Gujarat
+https://www.livelaw.in/job-updates/additional-public-prosecutors-and-public-prosecutor-vacancy-at-kachchh-district-gujarat-564377
+
+[Read on Telegram](https://t.me/livelawindia/127207)
+
+---
+### 2026-12-30T04:12:26+00:00
+Multiple Vacancies At National Commission For Safai Karamcharis, New Delhi
+https://www.livelaw.in/job-updates/multiple-vacancies-at-national-commission-for-safai-karamcharis-new-delhi-564379
+
+[Read on Telegram](https://t.me/livelawindia/127208)
+
+---
+### 2026-12-30T04:33:06+00:00
+KTR's Wife Failed To Explain Why She Couldn't File Plea Herself: Telangana High Court Dismisses Quashing Petition Filed Through Brother
+https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-dismisses-plea-brs-leader-564370
+
+[Read on Telegram](https://t.me/livelawindia/127209)
+
+---
+### 2026-12-30T05:02:56+00:00
+UP Must Comply With Verdict Against Over 91% Reservation In 4 Medical Colleges; Plan To File SLP No Excuse: Allahabad High Court
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-up-comply-verdict-over-91-percent-reservation-medical-colleges-564384
+
+[Read on Telegram](https://t.me/livelawindia/127210)
+
+---
+### 2026-12-30T05:03:16+00:00
+Vehicle Permit Not Genuine: Chhattisgarh High Court Exonerates Insurer, Directs Truck Owner & Driver To Pay ₹21.78 Lakh Accident Compensation
+https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-exonerate-insurer-shifts-compensation-liability-truck-owner-driver-vehicle-permit-not-genuine-564371
+
+[Read on Telegram](https://t.me/livelawindia/127211)
+
+---
+### 2026-12-30T05:10:56+00:00
+Project Senior Analyst Vacancy At Ernst & Young [Gurugram; Apply Now]
+https://www.livelaw.in/job-updates/project-senior-analyst-vacancy-at-ernst-young-gurugram-564385
+
+[Read on Telegram](https://t.me/livelawindia/127212)
+
+---
+### 2026-12-30T05:25:16+00:00
+Team Member Vacancy At Kotak Mahindra Bank Limited [Mumbai; Apply Now]
+https://www.livelaw.in/job-updates/team-member-vacancy-at-kotak-mahindra-bank-limited-mumbai-564386
+
+[Read on Telegram](https://t.me/livelawindia/127213)
+
+---
+### 2026-12-30T05:32:56+00:00
+Department's Delay In Holding Mandatory Exam For Confirmation Can't Deprive Employee Of Service Benefits: Chhattisgarh High Court
+https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-employee-cant-denied-service-benefits-department-delay-conducting-mandatory-examination-564372
+
+[Read on Telegram](https://t.me/livelawindia/127214)
 
 ---
