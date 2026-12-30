@@ -1,58 +1,9 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-30T07:12:19+00:00*
+*Last Updated: 2026-12-30T08:32:20+00:00*
 
 ---
 
-### 2026-12-30T07:12:19+00:00
-'Judge-In-The-Loop Is Mandatory': Delhi High Court Says Judges Cannot Abdicate Responsibility Of Verifying AI-Assisted Judgments
-https://www.livelaw.in/high-court/delhi-high-court/judge-in-the-loop-is-mandatory-delhi-high-court-says-judges-cannot-abdicate-responsibility-of-verifying-ai-assisted-judgments-564389
-
-[Read on Telegram](https://t.me/livelawindia/127218)
-
----
-### 2026-12-30T07:22:19+00:00
-Criticising Municipal Corporator Over 'Pathetic' Roads Not Defamation, FIR Can't Be Used To Curb Dissent: Gujarat High Court
-https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-fir-public-dissent-grievance-against-municipal-corporator-564390
-
-[Read on Telegram](https://t.me/livelawindia/127219)
-
----
-### 2026-12-30T07:32:29+00:00
-Rubel Sheikh 'Encounter' Death: Calcutta High Court Forms Independent Forensic Team To Examine Post-Mortem Report
-https://www.livelaw.in/top-stories/calcutta-high-court-rubel-sheikh-encounter-death-564395
-
-[Read on Telegram](https://t.me/livelawindia/127220)
-
----
-### 2026-12-30T07:32:49+00:00
-SARFAESI Act | Absence Of Time Limit Doesn't Permit Tehsildars To Sit Over Possession Orders Under Section 14: Chhattisgarh High Court
-https://www.livelaw.in/high-court/chhattisgarh-high-court/chhattisgarh-high-court-absence-time-limit-execution-s14-orders-doesnt-permit-tehsildars-sit-matters-564375
-
-[Read on Telegram](https://t.me/livelawindia/127221)
-
----
-### 2026-12-30T07:43:09+00:00
-Delhi High Court Grants Bail To Advocate Accused Of Creating Ruckus In Supreme Court, Making Allegations Against CJI Surya Kant
-https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-grants-bail-to-advocate-accused-of-creating-ruckus-in-supreme-court-making-allegations-against-cji-surya-kant-564392
-
-[Read on Telegram](https://t.me/livelawindia/127222)
-
----
-### 2026-12-30T08:02:50+00:00
-Delhi High Court Refuses To Restore Advocate's LLB Degree Withdrawn For Securing Admission On False SC Certificate
-https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-refuses-to-restore-advocates-llb-degree-withdrawn-for-securing-admission-on-false-sc-certificate-564312
-
-[Read on Telegram](https://t.me/livelawindia/127223)
-
----
-### 2026-12-30T08:05:49+00:00
-Delay In Trial Cannot Justify Excluding Essential Medical Evidence: J&K&L High Court Directs Doctor's Examination In Attempted Foeticide Case
-https://www.livelaw.in/high-court/jammu-kashmir/delay-in-trial-cannot-justify-excluding-essential-medical-evidence-jkl-high-court-directs-doctors-examination-in-section-315-rpc-case-564399
-
-[Read on Telegram](https://t.me/livelawindia/127224)
-
----
 ### 2026-12-30T08:32:20+00:00
 After Attack On Civil Judge, Rajasthan High Court Directs District-Level Committees To Audit Court Security
 https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-directs-district-level-committees-audit-court-security-564381
@@ -142,5 +93,54 @@ S. 319 CrPC | Persons Exonerated During Investigation Can Be Summoned To Face Tr
 https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-section-319-crpc-persons-exonerated-investigation-summoned-564422
 
 [Read on Telegram](https://t.me/livelawindia/127237)
+
+---
+### 2026-12-30T14:32:42+00:00
+Interest On Interest After Kanhaiya Lal: Why GST Refunds Are Next
+https://www.livelaw.in/articles/interest-kanhaiya-lal-why-gst-refunds-are-next-564425
+
+[Read on Telegram](https://t.me/livelawindia/127238)
+
+---
+### 2026-12-30T15:52:43+00:00
+Mere Expectation Of Higher Bid In Subsequent Auction No Ground To Reject Highest Bid Above Reserve Price: Allahabad High Court
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-highest-bid-above-reserve-price-subsequent-auction-564436
+
+[Read on Telegram](https://t.me/livelawindia/127239)
+
+---
+### 2026-12-30T16:16:23+00:00
+District Magistrates Must Upload Reasoned Decisions Rejecting Farmer Accident Scheme Claims On Official Websites: Allahabad High Court
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-dms-upload-reasoned-decisions-farmer-accident-scheme-564439
+
+[Read on Telegram](https://t.me/livelawindia/127240)
+
+---
+### 2026-12-30T16:22:43+00:00
+J&K&L High Court Issues Notice On Plea Challenging LG's Power To Nominate MLAs Without Cabinet Advice
+https://www.livelaw.in/high-court/jammu-kashmir/jkl-high-court-issues-notice-on-nc-plea-challenging-lgs-power-to-nominate-mlas-without-cabinet-aid-and-advice-564440
+
+[Read on Telegram](https://t.me/livelawindia/127241)
+
+---
+### 2026-12-30T16:35:13+00:00
+Allahabad High Court Asks Its Administrative Side To Examine Plea For Introducing Caveat Mechanism In Criminal Cases
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-plea-caveat-mechanism-criminal-cases-564441
+
+[Read on Telegram](https://t.me/livelawindia/127242)
+
+---
+### 2026-12-30T17:57:04+00:00
+Filing Second Habeas Corpus Plea On Grounds Available During First Petition An Abuse Of Process: Allahabad High Court Imposes ₹20K Costs
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-second-habeas-corpus-plea-abuse-process-rs20k-costs-564442
+
+[Read on Telegram](https://t.me/livelawindia/127243)
+
+---
+### 2026-12-30T19:28:27+00:00
+Centre Appoints Ex-SC Judge Satish Chandra Sharma As Chairperson Of Delimitation Commission
+https://www.livelaw.in/top-stories/centre-appoints-ex-sc-judge-satish-chandra-sharma-as-chairperson-of-delimitation-commission-564443
+
+[Read on Telegram](https://t.me/livelawindia/127244)
 
 ---
