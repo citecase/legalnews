@@ -1,58 +1,9 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-31T06:52:35+00:00*
+*Last Updated: 2026-12-31T08:40:35+00:00*
 
 ---
 
-### 2026-12-31T06:52:35+00:00
-Multiple Vacancies At Coconut Development Board
-https://www.livelaw.in/job-updates/multiple-vacancies-at-coconut-development-board-564468
-
-[Read on Telegram](https://t.me/livelawindia/127259)
-
----
-### 2026-12-31T07:02:55+00:00
-UP Apartment Act | Board Of Management Is Not A Perpetual Body, Elections Must Be Held For All Posts Every Year: Allahabad High Court
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-board-management-perpetual-body-564455
-
-[Read on Telegram](https://t.me/livelawindia/127260)
-
----
-### 2026-12-31T07:04:55+00:00
-Prima Facie Basis For Alleging Mala Fides Not Enough To Quash Rape FIR Unless Proceedings Are Manifestly Malicious: Allahabad High Court
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-mala-fides-plea-quash-rape-fir-564469
-
-[Read on Telegram](https://t.me/livelawindia/127261)
-
----
-### 2026-12-31T07:32:25+00:00
-Karnataka High Court Orders Urgent Clean-Up Of Jigani Lake & Installation Of CCTV Cameras To Check Waste Dumping
-https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-directs-authorities-take-urgent-steps-stop-pollution-jigani-lake-564456
-
-[Read on Telegram](https://t.me/livelawindia/127262)
-
----
-### 2026-12-31T07:41:05+00:00
-LiveLaw Supreme Court Weekly Digest: November 07-25, 2026
-https://www.livelaw.in/supreme-court/supreme-court-judgments-and-orders-weekly-digest-november-2026-564475
-
-[Read on Telegram](https://t.me/livelawindia/127263)
-
----
-### 2026-12-31T08:03:15+00:00
-Cancer Treatment Can't Be Split Into Separate Episodes To Demand Fresh Emergency Certificates For Medical Reimbursement: P&H High Court
-https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-cancer-treatment-is-one-continuous-course-cant-demand-fresh-emergency-certificate-for-each-admission-564457
-
-[Read on Telegram](https://t.me/livelawindia/127264)
-
----
-### 2026-12-31T08:32:35+00:00
-Subsequent Acquittal In 498A Case Can Be Taken As Additional Evidence In Husband's Appeal Against Refusal Of Divorce: Allahabad High Court
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-acquittal-passed-after-divorce-decree-additional-evidence-appeal-564459
-
-[Read on Telegram](https://t.me/livelawindia/127265)
-
----
 ### 2026-12-31T08:40:35+00:00
 CEC Gyanesh Kumar and Justice SC Sharma Now on Delimitation Commission? | Here's What Happened
 https://www.livelaw.in/videos/supreme-court-news-india-election-commission-of-india-gyanesh-kumar-law-legal-news-medha-rupam-justice-satish-chandra-sharma-564479
@@ -142,5 +93,54 @@ Adult Woman Free To Decide Where To Live, Cannot Be Compelled To Disclose Locati
 https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-adult-woman-right-to-privacy-location-parents-564494
 
 [Read on Telegram](https://t.me/livelawindia/127278)
+
+---
+### 2026-12-31T14:09:25+00:00
+'Inequitable': Allahabad High Court Sets Aside Family Court Order Awarding Over 70% Of Husband's Take-Home Salary As Maintenance
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-maintenance-order-over-70-percent-husbands-salary-564501
+
+[Read on Telegram](https://t.me/livelawindia/127279)
+
+---
+### 2026-12-31T14:33:15+00:00
+But Where Is Conciliator? Rethinking Composition Of MSEFCs Under MSMED Amendment
+https://www.livelaw.in/articles/conciliator-rethinking-composition-msefc-under-msmed-amendment-564428
+
+[Read on Telegram](https://t.me/livelawindia/127280)
+
+---
+### 2026-12-31T14:44:16+00:00
+S. 319 CrPC Power Must Be Exercised With Great Caution In Matrimonial Cases To Prevent Harassment Of Relatives: Allahabad High Court
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-section-319-crpc-caution-matrimonial-cases-564504
+
+[Read on Telegram](https://t.me/livelawindia/127281)
+
+---
+### 2026-12-31T15:10:26+00:00
+Bidder Cannot Supplement Tender After Deadline Even With Pre-Existing Documents: J&K&L High Court Explains Procurement Rules
+https://www.livelaw.in/high-court/jammu-kashmir/bidder-cannot-supplement-tender-after-deadline-even-with-pre-existing-documents-jkl-high-court-564505
+
+[Read on Telegram](https://t.me/livelawindia/127282)
+
+---
+### 2026-12-31T15:58:36+00:00
+Centre Clears Appointments Of Justice Vibhu Bakhru As Jharkhand HC Chief Justice, Justice Ramachandra Rao As Karnataka HC Chief Justice
+https://www.livelaw.in/top-stories/centre-clears-appointments-of-justice-vibhu-bakhru-as-jharkhand-hc-chief-justice-justice-ramachandra-rao-as-karnataka-hc-chief-justice-564507
+
+[Read on Telegram](https://t.me/livelawindia/127283)
+
+---
+### 2026-12-31T16:02:56+00:00
+15th Justice P.N. Bhagwati BVDU NLC National Moot Court Competition 2027 | February 25–27 | Register Now
+https://www.livelaw.in/lawschool/competitions/15th-justice-pn-bhagwati-bvdu-nlc-national-moot-court-competition-2027-564508
+
+[Read on Telegram](https://t.me/livelawindia/127284)
+
+---
+### 2026-12-31T16:10:16+00:00
+VIT School of Law To Organise Conclave On Law, Sports And Fashion On January 8, 2027; Register By January 6
+https://www.livelaw.in/lawschool/seminars/vit-school-of-law-to-organise-conclave-on-law-sports-and-fashion-on-january-8-2027-register-by-january-6-564509
+
+[Read on Telegram](https://t.me/livelawindia/127285)
 
 ---
