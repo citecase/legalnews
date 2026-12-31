@@ -1,72 +1,9 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-30T08:32:20+00:00*
+*Last Updated: 2026-12-30T12:02:11+00:00*
 
 ---
 
-### 2026-12-30T08:32:20+00:00
-After Attack On Civil Judge, Rajasthan High Court Directs District-Level Committees To Audit Court Security
-https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-directs-district-level-committees-audit-court-security-564381
-
-[Read on Telegram](https://t.me/livelawindia/127225)
-
----
-### 2026-12-30T09:03:10+00:00
-Compensation To Sexual Assault Survivors Must Be Disbursed In Phases To Safeguard Their Future Needs: Delhi High Court
-https://www.livelaw.in/high-court/delhi-high-court/compensation-to-sexual-assault-survivors-must-be-disbursed-in-phases-to-safeguard-their-future-needs-delhi-high-court-564387
-
-[Read on Telegram](https://t.me/livelawindia/127226)
-
----
-### 2026-12-30T09:32:10+00:00
-Rajasthan High Court Directs Training In CPC & Basics Of Law For Additional District Judge Over Failure To Comply With Its Order
-https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-directs-judicial-academy-train-adj-cpc-564383
-
-[Read on Telegram](https://t.me/livelawindia/127227)
-
----
-### 2026-12-30T10:02:41+00:00
-Muslim Father Liable To Maintain Unmarried Daughter Even After She Attains Majority: Gujarat High Court
-https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-muslim-father-unmarried-daughter-maintenance-564394
-
-[Read on Telegram](https://t.me/livelawindia/127228)
-
----
-### 2026-12-30T10:33:11+00:00
-JJ Act | Kerala High Court Flags Lapses In Juvenile's Release After Alleged Threats To Victim, Seeks Suo Motu Scrutiny
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-child-in-conflict-with-law-release-revisional-powers-564393
-
-[Read on Telegram](https://t.me/livelawindia/127229)
-
----
-### 2026-12-30T10:42:51+00:00
-PCS Recruitment Row: Punjab & Haryana High Court Puts CBI Probe Order In Abeyance Till Next Date
-https://www.livelaw.in/high-court/punjab-and-haryana-high-court/pcs-recruitment-row-punjab-haryana-high-court-puts-cbi-probe-order-in-abeyance-till-next-date-564412
-
-[Read on Telegram](https://t.me/livelawindia/127230)
-
----
-### 2026-12-30T10:52:31+00:00
-Kerala High Court Dismisses PIL Against Lakshadweep Police Order Regulating Public Assemblies, Says Petitioner Lacks Locus
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-pil-lakshadweep-police-order-petitioner-lacks-locus-standii-564413
-
-[Read on Telegram](https://t.me/livelawindia/127231)
-
----
-### 2026-12-30T11:32:21+00:00
-Allahabad High Court Grants Divorce To Couple Who Lived Together For Just 15 Days Without Remitting Case To Family Court
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-grants-divorce-decree-appeal-instead-remitting-matter-family-court-564414
-
-[Read on Telegram](https://t.me/livelawindia/127232)
-
----
-### 2026-12-30T12:01:51+00:00
-Maintenance Tribunal Can't Pass Ex Parte Order Against Senior Citizen's Son Living Abroad Without Serving Summons Through Centre: Kerala High Court
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-maintenance-tribunal-senior-citizens-relatives-living-abroad-564418
-
-[Read on Telegram](https://t.me/livelawindia/127233)
-
----
 ### 2026-12-30T12:02:11+00:00
 POSH Act | Non-Service Of Original Version Of Complaint Causes Prejudice To Accused: Kerala High Court
 https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-posh-non-service-original-complaint-564415
@@ -142,5 +79,68 @@ Centre Appoints Ex-SC Judge Satish Chandra Sharma As Chairperson Of Delimitation
 https://www.livelaw.in/top-stories/centre-appoints-ex-sc-judge-satish-chandra-sharma-as-chairperson-of-delimitation-commission-564443
 
 [Read on Telegram](https://t.me/livelawindia/127244)
+
+---
+### 2026-12-31T04:32:25+00:00
+Kompetenz- Kompetenz Without Remedy? Jurisdictional Challenges To Arbitration In India And Singapore
+https://www.livelaw.in/lawschool/articles/kompetenz-without-remedy-jurisdictional-challenges-arbitration-india-singapore-564426
+
+[Read on Telegram](https://t.me/livelawindia/127245)
+
+---
+### 2026-12-31T04:34:24+00:00
+District Public Prosecutor Vacancy At Kachchh District, Gujarat
+https://www.livelaw.in/job-updates/district-public-prosecutor-vacancy-at-kachchh-district-gujarat-564445
+
+[Read on Telegram](https://t.me/livelawindia/127246)
+
+---
+### 2026-12-31T04:35:24+00:00
+Legal Researcher Vacancy At Rajasthan High Court, Jodhpur
+https://www.livelaw.in/job-updates/legal-researcher-vacancy-at-rajasthan-high-court-jodhpur-564446
+
+[Read on Telegram](https://t.me/livelawindia/127247)
+
+---
+### 2026-12-31T04:36:24+00:00
+Engagement Of Apprentices At NHPC Limited
+https://www.livelaw.in/job-updates/engagement-of-apprentices-at-nhpc-limited-564447
+
+[Read on Telegram](https://t.me/livelawindia/127248)
+
+---
+### 2026-12-31T04:39:04+00:00
+Legal Internship At International Financial Services Centres Authority (IFSCA)
+https://www.livelaw.in/job-updates/legal-internship-at-international-financial-services-centres-authority-ifsca-564448
+
+[Read on Telegram](https://t.me/livelawindia/127249)
+
+---
+### 2026-12-31T04:40:44+00:00
+CLC LEXCELLENCE 2027: Central Law College, Salem To Organise 5-Day National-Level Law Fest; Register By January 20
+https://www.livelaw.in/lawschool/news/clc-lexcellence-2027-central-law-college-salem-to-organise-5-day-national-level-law-fest-register-by-january-20-564449
+
+[Read on Telegram](https://t.me/livelawindia/127250)
+
+---
+### 2026-12-31T05:16:54+00:00
+Revenue Courts Can't Adjourn Cases Solely Due To Lawyers' Strike & Must Hear Parties In Person If Required: Allahabad High Court
+https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-mutation-case-adjourned-lawyers-abstention-presiding-officer-administrative-work-564451
+
+[Read on Telegram](https://t.me/livelawindia/127251)
+
+---
+### 2026-12-31T05:32:34+00:00
+NOC For Prayer Hall Can't Be Denied Solely Because People Of Other Faiths Live & Worship Nearby: Madras High Court
+https://www.livelaw.in/high-court/madras-high-court/madras-high-court-other-religion-existence-no-ground-reject-noc-prayer-hall-564454
+
+[Read on Telegram](https://t.me/livelawindia/127252)
+
+---
+### 2026-12-31T05:36:15+00:00
+Tamil Nadu Moves Supreme Court Against Madras High Court Quashing Backward Class Quota For Christian Communities
+https://www.livelaw.in/top-stories/tamil-nadu-moves-supreme-court-against-madras-high-court-quashing-backward-class-quota-for-christian-communities-564458
+
+[Read on Telegram](https://t.me/livelawindia/127253)
 
 ---
