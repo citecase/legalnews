@@ -1,79 +1,9 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-31T10:02:36+00:00*
+*Last Updated: 2026-12-31T14:44:16+00:00*
 
 ---
 
-### 2026-12-31T10:02:36+00:00
-Punishment In India Is Reformative, Not Corporeal: Allahabad High Court Grants Probation To 72-Year-Old Convict In 29-Year-Old Assault Case
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-releases-first-time-offender-probation-564463
-
-[Read on Telegram](https://t.me/livelawindia/127271)
-
----
-### 2026-12-31T10:32:26+00:00
-Courts Must Proceed Suo Motu Against Witnesses Giving False Evidence Even If Police Or Prosecutors Fail To Act: AP High Court
-https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-upholds-acquittal-bribery-case-564466
-
-[Read on Telegram](https://t.me/livelawindia/127272)
-
----
-### 2026-12-31T11:32:34+00:00
-LiveLaw Karnataka High Court Annual Digest 2026: Part 1 Of 3
-https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-annual-digest2026-564476
-
-[Read on Telegram](https://t.me/livelawindia/127273)
-
----
-### 2026-12-31T12:03:05+00:00
-Justice Without Mercy Is Cruelty: Madras High Court Orders Release Of Sri Lankan Woman From Foreigners Camp
-https://www.livelaw.in/high-court/madras-high-court/madras-high-court-sri-lankan-woman-release-foreigners-camp-564490
-
-[Read on Telegram](https://t.me/livelawindia/127274)
-
----
-### 2026-12-31T12:32:25+00:00
-Police Can't Freeze Bank Account Invoking Sections 94, 106 BNSS: Gujarat High Court
-https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-bank-account-freeze-sections-94-106-bnss-564491
-
-[Read on Telegram](https://t.me/livelawindia/127275)
-
----
-### 2026-12-31T13:02:15+00:00
-Peaceful Dissent Isn't Indiscipline: Telangana High Court Modifies Osmania University's Blanket Ban On Protests Inside Campus
-https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-strikes-down-osmania-university-blanket-ban-agitations-raising-slogans-564492
-
-[Read on Telegram](https://t.me/livelawindia/127276)
-
----
-### 2026-12-31T13:07:55+00:00
-Centre Notifies Appointments Of Chief Justices At Five High Courts
-https://www.livelaw.in/top-stories/centre-notifies-appointments-of-chief-justices-at-five-high-courts-564493
-
-[Read on Telegram](https://t.me/livelawindia/127277)
-
----
-### 2026-12-31T13:26:05+00:00
-Adult Woman Free To Decide Where To Live, Cannot Be Compelled To Disclose Location Even To Parents: Allahabad High Court
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-adult-woman-right-to-privacy-location-parents-564494
-
-[Read on Telegram](https://t.me/livelawindia/127278)
-
----
-### 2026-12-31T14:09:25+00:00
-'Inequitable': Allahabad High Court Sets Aside Family Court Order Awarding Over 70% Of Husband's Take-Home Salary As Maintenance
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-maintenance-order-over-70-percent-husbands-salary-564501
-
-[Read on Telegram](https://t.me/livelawindia/127279)
-
----
-### 2026-12-31T14:33:15+00:00
-But Where Is Conciliator? Rethinking Composition Of MSEFCs Under MSMED Amendment
-https://www.livelaw.in/articles/conciliator-rethinking-composition-msefc-under-msmed-amendment-564428
-
-[Read on Telegram](https://t.me/livelawindia/127280)
-
----
 ### 2026-12-31T14:44:16+00:00
 S. 319 CrPC Power Must Be Exercised With Great Caution In Matrimonial Cases To Prevent Harassment Of Relatives: Allahabad High Court
 https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-section-319-crpc-caution-matrimonial-cases-564504
@@ -142,5 +72,75 @@ Mere Reference To Complainant's Caste During Monetary Dispute Not Enough To Attr
 https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-quashes-scst-case-senior-executive-financial-institution-564514
 
 [Read on Telegram](https://t.me/livelawindia/127290)
+
+---
+### 2027-01-01T06:31:55+00:00
+Professor (Law), Associate Professor (Law), And Assistant Professor (Law) Vacancy At Dharamputra College Of Law
+https://www.livelaw.in/job-updates/professor-law-associate-professor-law-and-assistant-professor-law-vacancy-at-dharamputra-college-of-law-564517
+
+[Read on Telegram](https://t.me/livelawindia/127291)
+
+---
+### 2027-01-01T06:32:55+00:00
+Project Assistant Vacancy At Indian Institute Of Technology, Kanpur
+https://www.livelaw.in/job-updates/project-assistant-vacancy-at-indian-institute-of-technology-kanpur-564518
+
+[Read on Telegram](https://t.me/livelawindia/127292)
+
+---
+### 2027-01-01T06:34:15+00:00
+Legal Researcher Vacancy At Rajasthan High Court, Jodhpur
+https://www.livelaw.in/job-updates/legal-researcher-vacancy-at-rajasthan-high-court-jodhpur-564519
+
+[Read on Telegram](https://t.me/livelawindia/127293)
+
+---
+### 2027-01-01T06:34:55+00:00
+Professor Of Practice Vacancy At Veer Bahadur Singh Purvanchal University, Jaunpur
+https://www.livelaw.in/job-updates/professor-of-practice-vacancy-at-veer-bahadur-singh-purvanchal-university-jaunpur-564520
+
+[Read on Telegram](https://t.me/livelawindia/127294)
+
+---
+### 2027-01-01T07:23:26+00:00
+LiveLaw Calcutta High Court Annual Digest, 2026: Part 1 Of 3
+https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-yearly-digest-2026-564522
+
+[Read on Telegram](https://t.me/livelawindia/127295)
+
+---
+### 2027-01-01T11:28:17+00:00
+Additional Director General, Joint Director General, And Deputy Director General Vacancy At Competition Commission Of India
+https://www.livelaw.in/job-updates/additional-director-general-joint-director-general-and-deputy-director-general-vacancy-at-competition-commission-of-india-564531
+
+[Read on Telegram](https://t.me/livelawindia/127296)
+
+---
+### 2027-01-01T12:11:08+00:00
+Certificate Course on Securities Law, SEBI Regulations & Litigation | LiveLaw Academy
+https://www.livelaw.in/videos/sebi-litigation-certificate-law-students-livelaw-academy-securities-564532
+
+[Read on Telegram](https://t.me/livelawindia/127297)
+
+---
+### 2027-01-01T12:26:28+00:00
+Reporter TV News Channel Moves Kerala High Court Challenging Centre's Cancellation Of Broadcasting License
+https://www.livelaw.in/high-court/kerala-high-court/reporter-tv-moves-kerala-high-court-challenging-centres-cancellation-broadcasting-license-564533
+
+[Read on Telegram](https://t.me/livelawindia/127298)
+
+---
+### 2027-01-01T13:12:19+00:00
+Allahabad High Court Monthly Digest: December 2026 [Citations 1002 - 1100]
+https://www.livelaw.in/round-ups/monthly/allahabad-high-court-monthly-digest-december-2026-citations-1002-1100-564534
+
+[Read on Telegram](https://t.me/livelawindia/127299)
+
+---
+### 2027-01-01T14:47:59+00:00
+100 Important Supreme Court Judgments Of 2026 | Part 2
+https://www.livelaw.in/videos/supreme-court-constitutional-law-waqf-article-19-law-legal-news-clat-judiciary-upsc-news-india-2026-recap-564536
+
+[Read on Telegram](https://t.me/livelawindia/127300)
 
 ---
