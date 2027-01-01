@@ -1,44 +1,9 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-31T08:40:35+00:00*
+*Last Updated: 2026-12-31T10:02:36+00:00*
 
 ---
 
-### 2026-12-31T08:40:35+00:00
-CEC Gyanesh Kumar and Justice SC Sharma Now on Delimitation Commission? | Here's What Happened
-https://www.livelaw.in/videos/supreme-court-news-india-election-commission-of-india-gyanesh-kumar-law-legal-news-medha-rupam-justice-satish-chandra-sharma-564479
-
-[Read on Telegram](https://t.me/livelawindia/127266)
-
----
-### 2026-12-31T09:02:26+00:00
-Telangana High Court Seeks CCTV Footage Of Kamareddy Police Superintendent's Office Over Alleged Abuse Of Advocate & Subsequent FIR Against Him
-https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-seeks-cctv-footage-same-day-fir-lends-credence-allegations-564460
-
-[Read on Telegram](https://t.me/livelawindia/127267)
-
----
-### 2026-12-31T09:32:16+00:00
-Protection From Transfer For Caregivers Of Persons With Disabilities Extends To Transfers On Promotion: Kerala High Court
-https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-transfer-orders-glaring-injustice-caregiver-person-with-disability-564464
-
-[Read on Telegram](https://t.me/livelawindia/127268)
-
----
-### 2026-12-31T09:32:56+00:00
-Transgender Amendment Act; Can legislature, Narrow Right That Supreme Court Has Located?
-https://www.livelaw.in/articles/transgender-amendment-act-can-legislature-narrow-right-supreme-court-located-564427
-
-[Read on Telegram](https://t.me/livelawindia/127269)
-
----
-### 2026-12-31T09:43:16+00:00
-Allahabad High Court Directs All UP District Magistrates To Clear Pending Bills Of Gram Sabha Panel Lawyers
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-up-district-magistrates-clear-gram-sabha-panel-lawyers-pending-bills-564485
-
-[Read on Telegram](https://t.me/livelawindia/127270)
-
----
 ### 2026-12-31T10:02:36+00:00
 Punishment In India Is Reformative, Not Corporeal: Allahabad High Court Grants Probation To 72-Year-Old Convict In 29-Year-Old Assault Case
 https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-releases-first-time-offender-probation-564463
@@ -142,5 +107,40 @@ VIT School of Law To Organise Conclave On Law, Sports And Fashion On January 8, 
 https://www.livelaw.in/lawschool/seminars/vit-school-of-law-to-organise-conclave-on-law-sports-and-fashion-on-january-8-2027-register-by-january-6-564509
 
 [Read on Telegram](https://t.me/livelawindia/127285)
+
+---
+### 2027-01-01T03:32:35+00:00
+Exclusion Of Land From Ceiling Computation Doesn't By Itself Establish Private Ownership: Telangana High Court
+https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-sets-aside-compensation-forest-department-564510
+
+[Read on Telegram](https://t.me/livelawindia/127286)
+
+---
+### 2027-01-01T04:02:56+00:00
+Karnataka State Law University Can't Reject Complaints Of Unfair Marking Solely Because Answer Scripts Were Revalued: High Court
+https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-directs-kslu-conduct-challenge-valuation-revaluation-answer-scripts-564511
+
+[Read on Telegram](https://t.me/livelawindia/127287)
+
+---
+### 2027-01-01T04:33:05+00:00
+Gujarat High Court Denies Anticipatory Bail To Man Accused Of Questioning Fiancée's Character A Day Prior To Her Suicide
+https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-anticipatory-bail-fiance-character-allegations-relevant-564512
+
+[Read on Telegram](https://t.me/livelawindia/127288)
+
+---
+### 2027-01-01T05:02:35+00:00
+'Neither State Nor AAG Office Willing To Improve': MP High Court Slams Failure To Follow SC Directions On Delayed Appeals
+https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-slams-state-for-failure-to-implement-supreme-court-directions-on-government-litigations-564513
+
+[Read on Telegram](https://t.me/livelawindia/127289)
+
+---
+### 2027-01-01T05:32:55+00:00
+Mere Reference To Complainant's Caste During Monetary Dispute Not Enough To Attract SC/ST Act: Karnataka High Court
+https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-quashes-scst-case-senior-executive-financial-institution-564514
+
+[Read on Telegram](https://t.me/livelawindia/127290)
 
 ---
