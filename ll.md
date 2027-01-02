@@ -1,72 +1,9 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2026-12-31T14:44:16+00:00*
+*Last Updated: 2027-01-01T05:32:55+00:00*
 
 ---
 
-### 2026-12-31T14:44:16+00:00
-S. 319 CrPC Power Must Be Exercised With Great Caution In Matrimonial Cases To Prevent Harassment Of Relatives: Allahabad High Court
-https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-section-319-crpc-caution-matrimonial-cases-564504
-
-[Read on Telegram](https://t.me/livelawindia/127281)
-
----
-### 2026-12-31T15:10:26+00:00
-Bidder Cannot Supplement Tender After Deadline Even With Pre-Existing Documents: J&K&L High Court Explains Procurement Rules
-https://www.livelaw.in/high-court/jammu-kashmir/bidder-cannot-supplement-tender-after-deadline-even-with-pre-existing-documents-jkl-high-court-564505
-
-[Read on Telegram](https://t.me/livelawindia/127282)
-
----
-### 2026-12-31T15:58:36+00:00
-Centre Clears Appointments Of Justice Vibhu Bakhru As Jharkhand HC Chief Justice, Justice Ramachandra Rao As Karnataka HC Chief Justice
-https://www.livelaw.in/top-stories/centre-clears-appointments-of-justice-vibhu-bakhru-as-jharkhand-hc-chief-justice-justice-ramachandra-rao-as-karnataka-hc-chief-justice-564507
-
-[Read on Telegram](https://t.me/livelawindia/127283)
-
----
-### 2026-12-31T16:02:56+00:00
-15th Justice P.N. Bhagwati BVDU NLC National Moot Court Competition 2027 | February 25–27 | Register Now
-https://www.livelaw.in/lawschool/competitions/15th-justice-pn-bhagwati-bvdu-nlc-national-moot-court-competition-2027-564508
-
-[Read on Telegram](https://t.me/livelawindia/127284)
-
----
-### 2026-12-31T16:10:16+00:00
-VIT School of Law To Organise Conclave On Law, Sports And Fashion On January 8, 2027; Register By January 6
-https://www.livelaw.in/lawschool/seminars/vit-school-of-law-to-organise-conclave-on-law-sports-and-fashion-on-january-8-2027-register-by-january-6-564509
-
-[Read on Telegram](https://t.me/livelawindia/127285)
-
----
-### 2027-01-01T03:32:35+00:00
-Exclusion Of Land From Ceiling Computation Doesn't By Itself Establish Private Ownership: Telangana High Court
-https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-sets-aside-compensation-forest-department-564510
-
-[Read on Telegram](https://t.me/livelawindia/127286)
-
----
-### 2027-01-01T04:02:56+00:00
-Karnataka State Law University Can't Reject Complaints Of Unfair Marking Solely Because Answer Scripts Were Revalued: High Court
-https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-directs-kslu-conduct-challenge-valuation-revaluation-answer-scripts-564511
-
-[Read on Telegram](https://t.me/livelawindia/127287)
-
----
-### 2027-01-01T04:33:05+00:00
-Gujarat High Court Denies Anticipatory Bail To Man Accused Of Questioning Fiancée's Character A Day Prior To Her Suicide
-https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-anticipatory-bail-fiance-character-allegations-relevant-564512
-
-[Read on Telegram](https://t.me/livelawindia/127288)
-
----
-### 2027-01-01T05:02:35+00:00
-'Neither State Nor AAG Office Willing To Improve': MP High Court Slams Failure To Follow SC Directions On Delayed Appeals
-https://www.livelaw.in/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-slams-state-for-failure-to-implement-supreme-court-directions-on-government-litigations-564513
-
-[Read on Telegram](https://t.me/livelawindia/127289)
-
----
 ### 2027-01-01T05:32:55+00:00
 Mere Reference To Complainant's Caste During Monetary Dispute Not Enough To Attract SC/ST Act: Karnataka High Court
 https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-quashes-scst-case-senior-executive-financial-institution-564514
@@ -142,5 +79,68 @@ https://www.livelaw.in/round-ups/monthly/allahabad-high-court-monthly-digest-dec
 https://www.livelaw.in/videos/supreme-court-constitutional-law-waqf-article-19-law-legal-news-clat-judiciary-upsc-news-india-2026-recap-564536
 
 [Read on Telegram](https://t.me/livelawindia/127300)
+
+---
+### 2027-01-02T04:49:26+00:00
+100 Important Supreme Court Judgments Of 2026 - Part III [51-75]
+https://www.livelaw.in/top-stories/100-important-supreme-court-judgments-of-2026-part-iii-51-75-564566
+
+[Read on Telegram](https://t.me/livelawindia/127301)
+
+---
+### 2027-01-02T04:56:46+00:00
+Assistant Company Secretary Vacancy At Dhanlaxmi Bank Limited
+https://www.livelaw.in/job-updates/assistant-company-secretary-vacancy-at-dhanlaxmi-bank-limited-564567
+
+[Read on Telegram](https://t.me/livelawindia/127302)
+
+---
+### 2027-01-02T04:57:26+00:00
+Para Legal Volunteers Vacancy At District Legal Services Authority, Kalaburagi
+https://www.livelaw.in/job-updates/para-legal-volunteers-vacancy-at-district-legal-services-authority-kalaburagi-564568
+
+[Read on Telegram](https://t.me/livelawindia/127303)
+
+---
+### 2027-01-02T04:59:06+00:00
+Professor of Law (Contractual), Assistant Professor (Law) International Law (Contractual), And Assistant Professor (Law) Taxation Law (Contractual) Vacancy At National University of Study and Research in Law (NUSRL), Ranchi
+https://www.livelaw.in/job-updates/professor-of-law-contractual-assistant-professor-law-international-law-contractual-and-assistant-professor-law-taxation-law-contractual-vacancy-at-national-university-of-study-and-research-in-law-nusrl-ranchi-564570
+
+[Read on Telegram](https://t.me/livelawindia/127304)
+
+---
+### 2027-01-02T05:07:16+00:00
+Legal Researcher Vacancy At Rajasthan High Court, Jodhpur
+https://www.livelaw.in/job-updates/legal-researcher-vacancy-at-rajasthan-high-court-jodhpur-564569
+
+[Read on Telegram](https://t.me/livelawindia/127305)
+
+---
+### 2027-01-02T05:10:36+00:00
+No Chargesheet Even After 12 Years Of FIR: Rajasthan High Court Orders Inquiry Into Inaction Of 10 Police Officers
+https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-directs-jaipur-police-commissioner-enquire-564572
+
+[Read on Telegram](https://t.me/livelawindia/127306)
+
+---
+### 2027-01-02T05:17:36+00:00
+Right To Be Forgotten: P&H High Court Directs Restricted Access To FIRs Ending In Acquittal, Discharge Or Closure
+https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-right-to-be-forgotten-directs-restricted-access-to-criminal-records-of-acquittal-discharged-or-whose-cases-were-closed-564573
+
+[Read on Telegram](https://t.me/livelawindia/127307)
+
+---
+### 2027-01-02T05:24:56+00:00
+Nithyananda Rape Case: Karnataka Court Summons CID SP To Explain Inaction In Securing His Presence
+https://www.livelaw.in/news-updates/sessions-court-directs-cid-sp-remain-present-court-securing-presence-swamy-nityananda-564576
+
+[Read on Telegram](https://t.me/livelawindia/127308)
+
+---
+### 2027-01-02T05:32:56+00:00
+Gujarat High Court Orders Defreezing Of Bank Account Frozen Over Suspicious ₹1 Transaction
+https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-defreeze-womans-bank-account-frozen-over-suspicious-credit-transaction-of-1-564574
+
+[Read on Telegram](https://t.me/livelawindia/127309)
 
 ---
