@@ -1,146 +1,146 @@
 # LiveLaw India Latest Updates
 
-*Last Updated: 2027-01-01T05:32:55+00:00*
+*Last Updated: 2027-01-02T06:27:07+00:00*
 
 ---
 
-### 2027-01-01T05:32:55+00:00
-Mere Reference To Complainant's Caste During Monetary Dispute Not Enough To Attract SC/ST Act: Karnataka High Court
-https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-quashes-scst-case-senior-executive-financial-institution-564514
+### 2027-01-02T06:27:07+00:00
+Uttarakhand High Court Grants Bail To Three Accused In Case Alleging Fake AIIMS Appointment Letters
+https://www.livelaw.in/high-court/uttarakhand-high-court/uttarakhand-high-court-grants-bail-fake-aiims-appointment-letters-564562
 
-[Read on Telegram](https://t.me/livelawindia/127290)
-
----
-### 2027-01-01T06:31:55+00:00
-Professor (Law), Associate Professor (Law), And Assistant Professor (Law) Vacancy At Dharamputra College Of Law
-https://www.livelaw.in/job-updates/professor-law-associate-professor-law-and-assistant-professor-law-vacancy-at-dharamputra-college-of-law-564517
-
-[Read on Telegram](https://t.me/livelawindia/127291)
+[Read on Telegram](https://t.me/livelawindia/127313)
 
 ---
-### 2027-01-01T06:32:55+00:00
-Project Assistant Vacancy At Indian Institute Of Technology, Kanpur
-https://www.livelaw.in/job-updates/project-assistant-vacancy-at-indian-institute-of-technology-kanpur-564518
+### 2027-01-02T07:02:37+00:00
+Punjab & Haryana High Court Orders Digital Custody Certificates With Automated Alerts For Bail Eligibility & Release Of Prisoners
+https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-orders-smart-digital-custody-certificate-with-case-summary-pop-ups-hyperlinked-bail-orders-564578
 
-[Read on Telegram](https://t.me/livelawindia/127292)
-
----
-### 2027-01-01T06:34:15+00:00
-Legal Researcher Vacancy At Rajasthan High Court, Jodhpur
-https://www.livelaw.in/job-updates/legal-researcher-vacancy-at-rajasthan-high-court-jodhpur-564519
-
-[Read on Telegram](https://t.me/livelawindia/127293)
+[Read on Telegram](https://t.me/livelawindia/127314)
 
 ---
-### 2027-01-01T06:34:55+00:00
-Professor Of Practice Vacancy At Veer Bahadur Singh Purvanchal University, Jaunpur
-https://www.livelaw.in/job-updates/professor-of-practice-vacancy-at-veer-bahadur-singh-purvanchal-university-jaunpur-564520
+### 2027-01-02T07:16:17+00:00
+Supreme Court To See 3 New CJIs In 2027, Including India's First Woman CJI; 8 Judges To Retire
+https://www.livelaw.in/top-stories/supreme-court-to-see-3-new-cjis-in-2027-including-indias-first-woman-cji-8-judges-to-retire-564583
 
-[Read on Telegram](https://t.me/livelawindia/127294)
-
----
-### 2027-01-01T07:23:26+00:00
-LiveLaw Calcutta High Court Annual Digest, 2026: Part 1 Of 3
-https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-yearly-digest-2026-564522
-
-[Read on Telegram](https://t.me/livelawindia/127295)
+[Read on Telegram](https://t.me/livelawindia/127315)
 
 ---
-### 2027-01-01T11:28:17+00:00
-Additional Director General, Joint Director General, And Deputy Director General Vacancy At Competition Commission Of India
-https://www.livelaw.in/job-updates/additional-director-general-joint-director-general-and-deputy-director-general-vacancy-at-competition-commission-of-india-564531
+### 2027-01-02T07:47:28+00:00
+Supreme Court's Rebukes To High Courts, Trial Courts & Tribunals In 2026
+https://www.livelaw.in/top-stories/supreme-courts-rebukes-to-high-courts-trial-courts-tribunals-in-2026-564584
 
-[Read on Telegram](https://t.me/livelawindia/127296)
-
----
-### 2027-01-01T12:11:08+00:00
-Certificate Course on Securities Law, SEBI Regulations & Litigation | LiveLaw Academy
-https://www.livelaw.in/videos/sebi-litigation-certificate-law-students-livelaw-academy-securities-564532
-
-[Read on Telegram](https://t.me/livelawindia/127297)
+[Read on Telegram](https://t.me/livelawindia/127316)
 
 ---
-### 2027-01-01T12:26:28+00:00
-Reporter TV News Channel Moves Kerala High Court Challenging Centre's Cancellation Of Broadcasting License
-https://www.livelaw.in/high-court/kerala-high-court/reporter-tv-moves-kerala-high-court-challenging-centres-cancellation-broadcasting-license-564533
+### 2027-01-02T08:02:28+00:00
+Original Hindi Text Of Govt's Industrial Policy Prevails Over Incomplete English Translation: Patna High Court
+https://www.livelaw.in/high-court/patna-high-court/patna-high-court-denies-industrial-incentives-liquor-manufacturer-564540
 
-[Read on Telegram](https://t.me/livelawindia/127298)
-
----
-### 2027-01-01T13:12:19+00:00
-Allahabad High Court Monthly Digest: December 2026 [Citations 1002 - 1100]
-https://www.livelaw.in/round-ups/monthly/allahabad-high-court-monthly-digest-december-2026-citations-1002-1100-564534
-
-[Read on Telegram](https://t.me/livelawindia/127299)
+[Read on Telegram](https://t.me/livelawindia/127317)
 
 ---
-### 2027-01-01T14:47:59+00:00
-100 Important Supreme Court Judgments Of 2026 | Part 2
-https://www.livelaw.in/videos/supreme-court-constitutional-law-waqf-article-19-law-legal-news-clat-judiciary-upsc-news-india-2026-recap-564536
+### 2027-01-02T08:02:48+00:00
+Original Hindi Text Of Govt's Industrial Policy Prevails Over Incomplete English Translation: Patna High Court
+https://www.livelaw.in/high-court/patna-high-court/patna-high-court-denies-industrial-incentives-liquor-manufacturer-564541
 
-[Read on Telegram](https://t.me/livelawindia/127300)
-
----
-### 2027-01-02T04:49:26+00:00
-100 Important Supreme Court Judgments Of 2026 - Part III [51-75]
-https://www.livelaw.in/top-stories/100-important-supreme-court-judgments-of-2026-part-iii-51-75-564566
-
-[Read on Telegram](https://t.me/livelawindia/127301)
+[Read on Telegram](https://t.me/livelawindia/127318)
 
 ---
-### 2027-01-02T04:56:46+00:00
-Assistant Company Secretary Vacancy At Dhanlaxmi Bank Limited
-https://www.livelaw.in/job-updates/assistant-company-secretary-vacancy-at-dhanlaxmi-bank-limited-564567
+### 2027-01-02T08:28:18+00:00
+LiveLaw Supreme Court Annual Digest 2026 - Advocates & Judiciary
+https://www.livelaw.in/supreme-court/supreme-court-judgments-and-orders-annual-digest-advocates-act-and-judiciary-564588
 
-[Read on Telegram](https://t.me/livelawindia/127302)
-
----
-### 2027-01-02T04:57:26+00:00
-Para Legal Volunteers Vacancy At District Legal Services Authority, Kalaburagi
-https://www.livelaw.in/job-updates/para-legal-volunteers-vacancy-at-district-legal-services-authority-kalaburagi-564568
-
-[Read on Telegram](https://t.me/livelawindia/127303)
+[Read on Telegram](https://t.me/livelawindia/127319)
 
 ---
-### 2027-01-02T04:59:06+00:00
-Professor of Law (Contractual), Assistant Professor (Law) International Law (Contractual), And Assistant Professor (Law) Taxation Law (Contractual) Vacancy At National University of Study and Research in Law (NUSRL), Ranchi
-https://www.livelaw.in/job-updates/professor-of-law-contractual-assistant-professor-law-international-law-contractual-and-assistant-professor-law-taxation-law-contractual-vacancy-at-national-university-of-study-and-research-in-law-nusrl-ranchi-564570
+### 2027-01-02T08:32:58+00:00
+Failure To Prove Attempted Rape Does Not Bar Conviction U/ S 354 IPC For Outraging Woman's Modesty: Patna High Court
+https://www.livelaw.in/high-court/patna-high-court/patna-high-court-acquittal-attempted-rape-negate-independent-offence-section354-ipc-564542
 
-[Read on Telegram](https://t.me/livelawindia/127304)
-
----
-### 2027-01-02T05:07:16+00:00
-Legal Researcher Vacancy At Rajasthan High Court, Jodhpur
-https://www.livelaw.in/job-updates/legal-researcher-vacancy-at-rajasthan-high-court-jodhpur-564569
-
-[Read on Telegram](https://t.me/livelawindia/127305)
+[Read on Telegram](https://t.me/livelawindia/127320)
 
 ---
-### 2027-01-02T05:10:36+00:00
-No Chargesheet Even After 12 Years Of FIR: Rajasthan High Court Orders Inquiry Into Inaction Of 10 Police Officers
-https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-directs-jaipur-police-commissioner-enquire-564572
+### 2027-01-02T08:42:58+00:00
+Directly Recruited HC Registry Employees Can't Claim Pay Fixation For Previous District Judiciary Service: HP High Court
+https://www.livelaw.in/high-court/himachal-pradesh-high-court/hp-high-court-employees-appointed-through-direct-recruitment-claim-pay-fixation-benefit-564539
 
-[Read on Telegram](https://t.me/livelawindia/127306)
-
----
-### 2027-01-02T05:17:36+00:00
-Right To Be Forgotten: P&H High Court Directs Restricted Access To FIRs Ending In Acquittal, Discharge Or Closure
-https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-right-to-be-forgotten-directs-restricted-access-to-criminal-records-of-acquittal-discharged-or-whose-cases-were-closed-564573
-
-[Read on Telegram](https://t.me/livelawindia/127307)
+[Read on Telegram](https://t.me/livelawindia/127321)
 
 ---
-### 2027-01-02T05:24:56+00:00
-Nithyananda Rape Case: Karnataka Court Summons CID SP To Explain Inaction In Securing His Presence
-https://www.livelaw.in/news-updates/sessions-court-directs-cid-sp-remain-present-court-securing-presence-swamy-nityananda-564576
+### 2027-01-02T08:56:48+00:00
+SCAORA Urges Centre To Ensure Safety & Safe Return Of Advocates Stranded In UAE Amid US-Iran Conflict
+https://www.livelaw.in/top-stories/scaora-urges-centre-to-ensure-safety-safe-return-of-advocates-stranded-in-uae-amid-us-iran-conflict-564592
 
-[Read on Telegram](https://t.me/livelawindia/127308)
+[Read on Telegram](https://t.me/livelawindia/127322)
 
 ---
-### 2027-01-02T05:32:56+00:00
-Gujarat High Court Orders Defreezing Of Bank Account Frozen Over Suspicious ₹1 Transaction
-https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-defreeze-womans-bank-account-frozen-over-suspicious-credit-transaction-of-1-564574
+### 2027-01-02T09:33:18+00:00
+HP High Court Upholds 10-Year Jail Term In POCSO Case; Says DNA Report Is Admissible Even Without Examining Expert
+https://www.livelaw.in/high-court/himachal-pradesh-high-court/hp-high-court-upholds-jail-term-pocso-case-dna-report-admissible-without-examining-scientific-expert-564545
 
-[Read on Telegram](https://t.me/livelawindia/127309)
+[Read on Telegram](https://t.me/livelawindia/127323)
+
+---
+### 2027-01-02T10:37:30+00:00
+Dismissal Of Complaint Does Not Establish False Prosecution; Previous Enmity Insufficient To Initiate Perjury Proceedings: Patna High Court
+https://www.livelaw.in/high-court/patna-high-court/patna-high-court-holds-past-litigation-establish-deliberate-falsehood-perjury-564546
+
+[Read on Telegram](https://t.me/livelawindia/127324)
+
+---
+### 2027-01-02T10:45:10+00:00
+'Cockroach' Remark, Collegium Row, Contempt Pleas & More: Controversies That Rocked Supreme Court in 2026
+https://www.livelaw.in/top-stories/controversies-that-rocked-supreme-court-in-2026-564594
+
+[Read on Telegram](https://t.me/livelawindia/127325)
+
+---
+### 2027-01-02T10:52:30+00:00
+Seven-Year-Old FIRs Cannot Be Revived As Proof Of Future Threat To Justify Preventive Detention: J&K&L High Court
+https://www.livelaw.in/high-court/jammu-kashmir/seven-year-old-firs-cannot-be-revived-as-proof-of-future-threat-to-justify-preventive-detention-jkl-high-court-564547
+
+[Read on Telegram](https://t.me/livelawindia/127326)
+
+---
+### 2027-01-02T11:32:40+00:00
+J&K&L High Court Sets Aside Rape Conviction, Flags Investigative Lapses In Examining Delayed Disclosure By 10-Year-Old Victim
+https://www.livelaw.in/high-court/jammu-kashmir/investigating-officer-must-probe-delayed-disclosure-and-obtain-further-medical-opinion-where-evidence-requires-correlation-jkl-high-court-564552
+
+[Read on Telegram](https://t.me/livelawindia/127327)
+
+---
+### 2027-01-02T11:56:10+00:00
+Complaint Filed Against Shah Rukh Khan & Makers Of 'King' Movie Over Portrayal Of Burqa-Clad Woman In Terror Attack Scene
+https://www.livelaw.in/news-updates/shahrukh-khan-gauri-makers-king-over-scene-hurting-muslim-community-sentiments-564597
+
+[Read on Telegram](https://t.me/livelawindia/127328)
+
+---
+### 2027-01-02T12:02:30+00:00
+Goa Mutation Delays | Bombay High Court Takes Suo Motu Cognisance Of Authorities' Failure To Implement Procedures Under Land Revenue Code
+https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-suo-motu-cognizance-failure-goa-revenue-mutation-564549
+
+[Read on Telegram](https://t.me/livelawindia/127329)
+
+---
+### 2027-01-02T12:27:50+00:00
+'Last-Seen Evidence Not Put To Accused U/S 313 CrPC Must Be Completely Excluded': Jharkhand High Court Sets Aside Murder Conviction
+https://www.livelaw.in/high-court/jharkhand-high-court/jharkhand-high-court-court-sets-aside-murder-conviction-564554
+
+[Read on Telegram](https://t.me/livelawindia/127330)
+
+---
+### 2027-01-02T12:47:21+00:00
+Dal Lake Conservation: J&K&L High Court Lists Encroachment, Other Concerns; Govt Seeks Time To Prepare Action Plan
+https://www.livelaw.in/high-court/jammu-kashmir/dal-lake-conservation-jkl-high-court-lists-25-concerns-government-seeks-time-to-prepare-comprehensive-action-plan-564564
+
+[Read on Telegram](https://t.me/livelawindia/127331)
+
+---
+### 2027-01-02T12:57:21+00:00
+Hope Of Reconciliation Does Constitute 'Sufficient Cause' For Delay In Filing Matrimonial Appeal: Jharkhand High Court
+https://www.livelaw.in/high-court/jharkhand-high-court/jharkhand-high-court-refuses-condone-3043day-delay-564556
+
+[Read on Telegram](https://t.me/livelawindia/127332)
 
 ---
